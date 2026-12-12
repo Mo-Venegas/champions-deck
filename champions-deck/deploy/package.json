@@ -1,0 +1,14 @@
+{
+  "name": "champions-deck-deploy",
+  "private": true,
+  "description": "Puts the newest Champions Deck pair on dev (the server) or prod (Cloudflare). Run by Claude; the owner only logs in once.",
+  "type": "module",
+  "scripts": {
+    "dev": "node deploy.mjs dev",
+    "prod": "node deploy.mjs prod",
+    "check": "node deploy.mjs check"
+  },
+  "devDependencies": {
+    "wrangler": "^4.152.0"
+  }
+}

@@ -1,0 +1,5619 @@
+{
+ "kind": "champions-format-history",
+ "v": 1,
+ "built": "2026-12-03",
+ "source": "Showdown data/mods/champions, compared before and after each update",
+ "regs": [
+  {
+   "id": "M-A",
+   "name": "Regulation M-A",
+   "updates": [
+    {
+     "name": "Launch",
+     "note": "The game's first regulation: the roster at launch",
+     "date": "2026-04-11",
+     "before": null,
+     "after": "e3a67c978",
+     "roster": 272,
+     "changes": {
+      "species": {
+       "added": [
+        "venusaur",
+        "charizard",
+        "blastoise",
+        "beedrill",
+        "pidgeot",
+        "arbok",
+        "pikachu",
+        "raichu",
+        "raichualola",
+        "clefable",
+        "ninetales",
+        "ninetalesalola",
+        "arcanine",
+        "arcaninehisui",
+        "alakazam",
+        "machamp",
+        "victreebel",
+        "slowbro",
+        "slowbrogalar",
+        "gengar",
+        "kangaskhan",
+        "starmie",
+        "pinsir",
+        "tauros",
+        "taurospaldeacombat",
+        "taurospaldeablaze",
+        "taurospaldeaaqua",
+        "gyarados",
+        "ditto",
+        "vaporeon",
+        "jolteon",
+        "flareon",
+        "aerodactyl",
+        "snorlax",
+        "dragonite",
+        "meganium",
+        "typhlosion",
+        "typhlosionhisui",
+        "feraligatr",
+        "ariados",
+        "ampharos",
+        "azumarill",
+        "politoed",
+        "espeon",
+        "umbreon",
+        "slowking",
+        "slowkinggalar",
+        "forretress",
+        "steelix",
+        "scizor",
+        "heracross",
+        "skarmory",
+        "houndoom",
+        "tyranitar",
+        "pelipper",
+        "gardevoir",
+        "sableye",
+        "aggron",
+        "medicham",
+        "manectric",
+        "sharpedo",
+        "camerupt",
+        "torkoal",
+        "altaria",
+        "milotic",
+        "castform",
+        "banette",
+        "chimecho",
+        "absol",
+        "glalie",
+        "torterra",
+        "infernape",
+        "empoleon",
+        "luxray",
+        "roserade",
+        "rampardos",
+        "bastiodon",
+        "lopunny",
+        "spiritomb",
+        "garchomp",
+        "lucario",
+        "hippowdon",
+        "toxicroak",
+        "abomasnow",
+        "weavile",
+        "rhyperior",
+        "leafeon",
+        "glaceon",
+        "gliscor",
+        "mamoswine",
+        "gallade",
+        "froslass",
+        "rotom",
+        "rotomheat",
+        "rotomwash",
+        "rotomfrost",
+        "rotomfan",
+        "rotommow",
+        "serperior",
+        "emboar",
+        "samurott",
+        "samurotthisui",
+        "watchog",
+        "liepard",
+        "simisage",
+        "simisear",
+        "simipour",
+        "excadrill",
+        "audino",
+        "conkeldurr",
+        "whimsicott",
+        "krookodile",
+        "cofagrigus",
+        "garbodor",
+        "zoroark",
+        "zoroarkhisui",
+        "reuniclus",
+        "vanilluxe",
+        "emolga",
+        "chandelure",
+        "beartic",
+        "stunfisk",
+        "stunfiskgalar",
+        "golurk",
+        "hydreigon",
+        "volcarona",
+        "chesnaught",
+        "delphox",
+        "greninja",
+        "diggersby",
+        "talonflame",
+        "vivillon",
+        "floetteeternal",
+        "florges",
+        "pangoro",
+        "furfrou",
+        "meowstic",
+        "aegislash",
+        "aromatisse",
+        "slurpuff",
+        "clawitzer",
+        "heliolisk",
+        "tyrantrum",
+        "aurorus",
+        "sylveon",
+        "hawlucha",
+        "dedenne",
+        "goodra",
+        "goodrahisui",
+        "klefki",
+        "trevenant",
+        "gourgeist",
+        "gourgeistsmall",
+        "gourgeistlarge",
+        "gourgeistsuper",
+        "avalugg",
+        "avalugghisui",
+        "noivern",
+        "decidueye",
+        "decidueyehisui",
+        "incineroar",
+        "primarina",
+        "toucannon",
+        "crabominable",
+        "lycanroc",
+        "lycanrocmidnight",
+        "lycanrocdusk",
+        "toxapex",
+        "mudsdale",
+        "araquanid",
+        "salazzle",
+        "tsareena",
+        "oranguru",
+        "passimian",
+        "mimikyu",
+        "drampa",
+        "kommoo",
+        "corviknight",
+        "flapple",
+        "appletun",
+        "sandaconda",
+        "polteageist",
+        "hatterene",
+        "mrrime",
+        "runerigus",
+        "alcremie",
+        "morpeko",
+        "dragapult",
+        "wyrdeer",
+        "kleavor",
+        "basculegion",
+        "basculegionf",
+        "sneasler",
+        "meowscarada",
+        "skeledirge",
+        "quaquaval",
+        "maushold",
+        "garganacl",
+        "armarouge",
+        "ceruledge",
+        "bellibolt",
+        "scovillain",
+        "espathra",
+        "tinkaton",
+        "palafin",
+        "orthworm",
+        "glimmora",
+        "farigiraf",
+        "kingambit",
+        "sinistcha",
+        "archaludon",
+        "hydrapple"
+       ],
+       "removed": []
+      },
+      "megas": {
+       "added": [
+        "venusaurmega",
+        "charizardmegax",
+        "charizardmegay",
+        "blastoisemega",
+        "beedrillmega",
+        "pidgeotmega",
+        "clefablemega",
+        "alakazammega",
+        "victreebelmega",
+        "slowbromega",
+        "gengarmega",
+        "kangaskhanmega",
+        "starmiemega",
+        "pinsirmega",
+        "gyaradosmega",
+        "aerodactylmega",
+        "dragonitemega",
+        "meganiummega",
+        "feraligatrmega",
+        "ampharosmega",
+        "steelixmega",
+        "scizormega",
+        "heracrossmega",
+        "skarmorymega",
+        "houndoommega",
+        "tyranitarmega",
+        "gardevoirmega",
+        "sableyemega",
+        "aggronmega",
+        "medichammega",
+        "manectricmega",
+        "sharpedomega",
+        "cameruptmega",
+        "altariamega",
+        "banettemega",
+        "chimechomega",
+        "absolmega",
+        "glaliemega",
+        "lopunnymega",
+        "garchompmega",
+        "lucariomega",
+        "abomasnowmega",
+        "gallademega",
+        "froslassmega",
+        "emboarmega",
+        "excadrillmega",
+        "audinomega",
+        "chandeluremega",
+        "golurkmega",
+        "chesnaughtmega",
+        "delphoxmega",
+        "greninjamega",
+        "floettemega",
+        "meowsticmmega",
+        "meowsticfmega",
+        "hawluchamega",
+        "crabominablemega",
+        "drampamega",
+        "scovillainmega",
+        "glimmoramega"
+       ],
+       "removed": []
+      },
+      "items": {
+       "added": [],
+       "removed": [],
+       "changed": []
+      },
+      "moves": {
+       "added": [],
+       "removed": [],
+       "changed": []
+      },
+      "abilities": {
+       "added": [],
+       "changed": []
+      },
+      "learnsets": []
+     }
+    }
+   ]
+  },
+  {
+   "id": "M-B",
+   "name": "Regulation M-B",
+   "updates": [
+    {
+     "name": "Version 1.1.0",
+     "note": "Added for Regulation M-B, which began July 1 (Showdown had the data from June 20; nothing changed when the regulation switched)",
+     "date": "2026-06-20",
+     "before": "8d3a9807d",
+     "after": "6f42080b9",
+     "roster": 314,
+     "changes": {
+      "species": {
+       "added": [
+        "vileplume",
+        "qwilfish",
+        "sceptile",
+        "blaziken",
+        "swampert",
+        "mawile",
+        "metagross",
+        "staraptor",
+        "musharna",
+        "scolipede",
+        "scrafty",
+        "eelektross",
+        "pyroar",
+        "malamar",
+        "barbaracle",
+        "dragalge",
+        "grimmsnarl",
+        "falinks",
+        "overqwil",
+        "houndstone",
+        "annihilape",
+        "gholdengo"
+       ],
+       "removed": []
+      },
+      "megas": {
+       "added": [
+        "raichumegax",
+        "raichumegay",
+        "sceptilemega",
+        "blazikenmega",
+        "swampertmega",
+        "mawilemega",
+        "metagrossmega",
+        "staraptormega",
+        "scolipedemega",
+        "scraftymega",
+        "eelektrossmega",
+        "pyroarmega",
+        "malamarmega",
+        "barbaraclemega",
+        "dragalgemega",
+        "falinksmega"
+       ],
+       "removed": []
+      },
+      "items": {
+       "added": [
+        "barbaracite",
+        "bigroot",
+        "blazikenite",
+        "damprock",
+        "dragalgite",
+        "eelektrossite",
+        "expertbelt",
+        "falinksite",
+        "heatrock",
+        "icyrock",
+        "ironball",
+        "lifeorb",
+        "lightclay",
+        "malamarite",
+        "mawilite",
+        "metagrossite",
+        "metronome",
+        "muscleband",
+        "pyroarite",
+        "raichunitex",
+        "raichunitey",
+        "sceptilite",
+        "scolipite",
+        "scraftinite",
+        "shedshell",
+        "smoothrock",
+        "staraptite",
+        "swampertite",
+        "widelens",
+        "wiseglasses",
+        "zoomlens"
+       ],
+       "removed": [],
+       "changed": []
+      },
+      "moves": {
+       "added": [
+        "barbbarrage",
+        "makeitrain",
+        "noretreat",
+        "ragefist",
+        "spiritbreak",
+        "topsyturvy"
+       ],
+       "removed": [
+        "milkdrink"
+       ],
+       "changed": [
+        {
+         "id": "upperhand",
+         "fields": {},
+         "desc": [
+          "100% flinch. Fails unless target using priority.",
+          "100% flinch. Fails unless target using priority attack."
+         ]
+        }
+       ]
+      },
+      "abilities": {
+       "added": [
+        "eelevate",
+        "firemane"
+       ],
+       "changed": []
+      },
+      "learnsets": [
+       {
+        "id": "pinsir",
+        "gain": [
+         "stealthrock"
+        ],
+        "lose": []
+       },
+       {
+        "id": "sharpedo",
+        "gain": [
+         "thief"
+        ],
+        "lose": []
+       },
+       {
+        "id": "rotomheat",
+        "gain": [
+         "charge",
+         "chargebeam",
+         "confuseray",
+         "darkpulse",
+         "discharge",
+         "doubleteam",
+         "eerieimpulse",
+         "electricterrain",
+         "electroball",
+         "electroweb",
+         "endure",
+         "facade",
+         "foulplay",
+         "helpinghand",
+         "hex",
+         "hypervoice",
+         "lightscreen",
+         "nastyplot",
+         "nightshade",
+         "painsplit",
+         "poltergeist",
+         "protect",
+         "raindance",
+         "reflect",
+         "rest",
+         "risingvoltage",
+         "round",
+         "shadowball",
+         "sleeptalk",
+         "snore",
+         "spite",
+         "storedpower",
+         "substitute",
+         "sunnyday",
+         "thief",
+         "thunder",
+         "thunderbolt",
+         "thunderwave",
+         "trick",
+         "uproar",
+         "voltswitch",
+         "willowisp"
+        ],
+        "lose": []
+       },
+       {
+        "id": "rotomwash",
+        "gain": [
+         "charge",
+         "chargebeam",
+         "confuseray",
+         "darkpulse",
+         "discharge",
+         "doubleteam",
+         "eerieimpulse",
+         "electricterrain",
+         "electroball",
+         "electroweb",
+         "endure",
+         "facade",
+         "foulplay",
+         "helpinghand",
+         "hex",
+         "hypervoice",
+         "lightscreen",
+         "nastyplot",
+         "nightshade",
+         "painsplit",
+         "poltergeist",
+         "protect",
+         "raindance",
+         "reflect",
+         "rest",
+         "risingvoltage",
+         "round",
+         "shadowball",
+         "sleeptalk",
+         "snore",
+         "spite",
+         "storedpower",
+         "substitute",
+         "sunnyday",
+         "thief",
+         "thunder",
+         "thunderbolt",
+         "thunderwave",
+         "trick",
+         "uproar",
+         "voltswitch",
+         "willowisp"
+        ],
+        "lose": []
+       },
+       {
+        "id": "rotomfrost",
+        "gain": [
+         "charge",
+         "chargebeam",
+         "confuseray",
+         "darkpulse",
+         "discharge",
+         "doubleteam",
+         "eerieimpulse",
+         "electricterrain",
+         "electroball",
+         "electroweb",
+         "endure",
+         "facade",
+         "foulplay",
+         "helpinghand",
+         "hex",
+         "hypervoice",
+         "lightscreen",
+         "nastyplot",
+         "nightshade",
+         "painsplit",
+         "poltergeist",
+         "protect",
+         "raindance",
+         "reflect",
+         "rest",
+         "risingvoltage",
+         "round",
+         "shadowball",
+         "sleeptalk",
+         "snore",
+         "spite",
+         "storedpower",
+         "substitute",
+         "sunnyday",
+         "thief",
+         "thunder",
+         "thunderbolt",
+         "thunderwave",
+         "trick",
+         "uproar",
+         "voltswitch",
+         "willowisp"
+        ],
+        "lose": []
+       },
+       {
+        "id": "rotomfan",
+        "gain": [
+         "charge",
+         "chargebeam",
+         "confuseray",
+         "darkpulse",
+         "discharge",
+         "doubleteam",
+         "eerieimpulse",
+         "electricterrain",
+         "electroball",
+         "electroweb",
+         "endure",
+         "facade",
+         "foulplay",
+         "helpinghand",
+         "hex",
+         "hypervoice",
+         "lightscreen",
+         "nastyplot",
+         "nightshade",
+         "painsplit",
+         "poltergeist",
+         "protect",
+         "raindance",
+         "reflect",
+         "rest",
+         "risingvoltage",
+         "round",
+         "shadowball",
+         "sleeptalk",
+         "snore",
+         "spite",
+         "storedpower",
+         "substitute",
+         "sunnyday",
+         "thief",
+         "thunder",
+         "thunderbolt",
+         "thunderwave",
+         "trick",
+         "uproar",
+         "voltswitch",
+         "willowisp"
+        ],
+        "lose": []
+       },
+       {
+        "id": "rotommow",
+        "gain": [
+         "charge",
+         "chargebeam",
+         "confuseray",
+         "darkpulse",
+         "discharge",
+         "doubleteam",
+         "eerieimpulse",
+         "electricterrain",
+         "electroball",
+         "electroweb",
+         "endure",
+         "facade",
+         "foulplay",
+         "helpinghand",
+         "hex",
+         "hypervoice",
+         "lightscreen",
+         "nastyplot",
+         "nightshade",
+         "painsplit",
+         "poltergeist",
+         "protect",
+         "raindance",
+         "reflect",
+         "rest",
+         "risingvoltage",
+         "round",
+         "shadowball",
+         "sleeptalk",
+         "snore",
+         "spite",
+         "storedpower",
+         "substitute",
+         "sunnyday",
+         "thief",
+         "thunder",
+         "thunderbolt",
+         "thunderwave",
+         "trick",
+         "uproar",
+         "voltswitch",
+         "willowisp"
+        ],
+        "lose": []
+       }
+      ],
+      "code": {
+       "moves": [
+        "doubleshock",
+        "revivalblessing",
+        "milkdrink"
+       ]
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "M-C",
+   "name": "Regulation M-C",
+   "updates": [
+    {
+     "name": "Regulation M-C",
+     "note": "New regulation",
+     "date": "2026-09-09",
+     "before": "81c39fb3f",
+     "after": "7e34f637f",
+     "roster": 349,
+     "changes": {
+      "species": {
+       "added": [
+        "wigglytuff",
+        "persian",
+        "persianalola",
+        "farfetchd",
+        "mrmime",
+        "swalot",
+        "salamence",
+        "gogoat",
+        "golisopod",
+        "rillaboom",
+        "cinderace",
+        "inteleon",
+        "thievul",
+        "toxtricity",
+        "toxtricitylowkey",
+        "grapploct",
+        "perrserker",
+        "sirfetchd",
+        "pincurchin",
+        "indeedee",
+        "indeedeef",
+        "pawmot",
+        "arboliva",
+        "squawkabilly",
+        "squawkabillyblue",
+        "squawkabillyyellow",
+        "squawkabillywhite",
+        "mabosstiff",
+        "baxcalibur"
+       ],
+       "removed": []
+      },
+      "megas": {
+       "added": [
+        "absolmegaz",
+        "salamencemega",
+        "garchompmegaz",
+        "lucariomegaz",
+        "golisopodmega",
+        "baxcaliburmega"
+       ],
+       "removed": []
+      },
+      "items": {
+       "added": [
+        "absolitez",
+        "airballoon",
+        "baxcalibrite",
+        "bindingband",
+        "ejectbutton",
+        "electricseed",
+        "garchompitez",
+        "golisopite",
+        "grassyseed",
+        "leek",
+        "lucarionitez",
+        "mistyseed",
+        "normalgem",
+        "psychicseed",
+        "redcard",
+        "rockyhelmet",
+        "salamencite",
+        "terrainextender"
+       ],
+       "removed": [],
+       "changed": []
+      },
+      "moves": {
+       "added": [
+        "courtchange",
+        "doubleshock",
+        "drumbeating",
+        "glaiverush",
+        "jawlock",
+        "milkdrink",
+        "octolock",
+        "overdrive",
+        "pyroball",
+        "revivalblessing",
+        "shiftgear",
+        "slash",
+        "snipeshot",
+        "zingzap"
+       ],
+       "removed": [],
+       "changed": [
+        {
+         "id": "strengthsap",
+         "fields": {
+          "pp": [
+           10,
+           5
+          ]
+         }
+        },
+        {
+         "id": "wish",
+         "fields": {
+          "pp": [
+           10,
+           5
+          ]
+         }
+        }
+       ]
+      },
+      "abilities": {
+       "added": [],
+       "changed": []
+      },
+      "learnsets": [
+       {
+        "id": "charizard",
+        "gain": [
+         "slash"
+        ],
+        "lose": []
+       },
+       {
+        "id": "pinsir",
+        "gain": [
+         "slash"
+        ],
+        "lose": []
+       },
+       {
+        "id": "feraligatr",
+        "gain": [
+         "slash"
+        ],
+        "lose": []
+       },
+       {
+        "id": "politoed",
+        "gain": [],
+        "lose": [
+         "pound"
+        ]
+       },
+       {
+        "id": "scizor",
+        "gain": [
+         "slash"
+        ],
+        "lose": []
+       },
+       {
+        "id": "skarmory",
+        "gain": [
+         "slash"
+        ],
+        "lose": []
+       },
+       {
+        "id": "sceptile",
+        "gain": [
+         "slash"
+        ],
+        "lose": []
+       },
+       {
+        "id": "blaziken",
+        "gain": [
+         "slash"
+        ],
+        "lose": []
+       },
+       {
+        "id": "sharpedo",
+        "gain": [
+         "slash"
+        ],
+        "lose": []
+       },
+       {
+        "id": "banette",
+        "gain": [
+         "slash"
+        ],
+        "lose": []
+       },
+       {
+        "id": "absol",
+        "gain": [
+         "slash"
+        ],
+        "lose": []
+       },
+       {
+        "id": "garchomp",
+        "gain": [
+         "slash"
+        ],
+        "lose": []
+       },
+       {
+        "id": "weavile",
+        "gain": [
+         "slash"
+        ],
+        "lose": []
+       },
+       {
+        "id": "gliscor",
+        "gain": [
+         "slash"
+        ],
+        "lose": []
+       },
+       {
+        "id": "gallade",
+        "gain": [
+         "slash"
+        ],
+        "lose": []
+       },
+       {
+        "id": "samurott",
+        "gain": [
+         "slash"
+        ],
+        "lose": []
+       },
+       {
+        "id": "samurotthisui",
+        "gain": [
+         "slash"
+        ],
+        "lose": []
+       },
+       {
+        "id": "liepard",
+        "gain": [
+         "slash"
+        ],
+        "lose": []
+       },
+       {
+        "id": "excadrill",
+        "gain": [
+         "slash"
+        ],
+        "lose": []
+       },
+       {
+        "id": "beartic",
+        "gain": [
+         "slash"
+        ],
+        "lose": []
+       },
+       {
+        "id": "pangoro",
+        "gain": [
+         "slash"
+        ],
+        "lose": []
+       },
+       {
+        "id": "aegislash",
+        "gain": [
+         "slash"
+        ],
+        "lose": []
+       },
+       {
+        "id": "malamar",
+        "gain": [
+         "slash"
+        ],
+        "lose": []
+       },
+       {
+        "id": "barbaracle",
+        "gain": [
+         "slash"
+        ],
+        "lose": []
+       },
+       {
+        "id": "mimikyu",
+        "gain": [
+         "slash"
+        ],
+        "lose": []
+       },
+       {
+        "id": "kleavor",
+        "gain": [
+         "slash"
+        ],
+        "lose": []
+       },
+       {
+        "id": "sneasler",
+        "gain": [
+         "slash"
+        ],
+        "lose": []
+       },
+       {
+        "id": "meowscarada",
+        "gain": [
+         "slash"
+        ],
+        "lose": []
+       },
+       {
+        "id": "kingambit",
+        "gain": [
+         "slash"
+        ],
+        "lose": []
+       },
+       {
+        "id": "archaludon",
+        "gain": [
+         "slash"
+        ],
+        "lose": [
+         "metalburst",
+         "mirrorcoat"
+        ]
+       }
+      ],
+      "code": {
+       "moves": [
+        "meteorassault"
+       ]
+      }
+     }
+    }
+   ],
+   "bansNow": [
+    "Cobalion",
+    "Cryogonal",
+    "Dondozo",
+    "Flamigo",
+    "Flygon",
+    "Grafaiai",
+    "Greninja-Bond",
+    "Grumpig",
+    "Heatran",
+    "Kecleon",
+    "Latias",
+    "Latios",
+    "Porygon-Z",
+    "Regice",
+    "Regidrago",
+    "Regieleki",
+    "Regigigas",
+    "Regirock",
+    "Registeel",
+    "Seviper",
+    "Tatsugiri",
+    "Terrakion",
+    "Virizion",
+    "Zangoose",
+    "Adrenaline Orb",
+    "Assault Vest",
+    "Choice Band",
+    "Choice Specs",
+    "Flame Orb",
+    "Heatranite",
+    "Latiasite",
+    "Latiosite",
+    "Mirror Herb",
+    "Tatsugirinite",
+    "Toxic Orb",
+    "Weakness Policy"
+   ]
+  },
+  {
+   "id": "M-D",
+   "name": "Regulation M-D",
+   "updates": [
+    {
+     "name": "Version 1.3.0",
+     "note": "Regulation M-D, with the December 2026 balance changes",
+     "date": "2026-12-03",
+     "before": "75b873fd9",
+     "after": "992df22be",
+     "roster": 381,
+     "changes": {
+      "species": {
+       "added": [
+        "grumpig",
+        "flygon",
+        "zangoose",
+        "seviper",
+        "kecleon",
+        "regirock",
+        "regice",
+        "registeel",
+        "latias",
+        "latios",
+        "porygonz",
+        "heatran",
+        "regigigas",
+        "cryogonal",
+        "cobalion",
+        "terrakion",
+        "virizion",
+        "greninjabond",
+        "regieleki",
+        "regidrago",
+        "grafaiai",
+        "flamigo",
+        "dondozo",
+        "tatsugiri",
+        "tatsugiridroopy",
+        "tatsugiristretchy"
+       ],
+       "removed": []
+      },
+      "megas": {
+       "added": [
+        "latiasmega",
+        "latiosmega",
+        "heatranmega",
+        "tatsugiricurlymega",
+        "tatsugiridroopymega",
+        "tatsugiristretchymega"
+       ],
+       "removed": []
+      },
+      "items": {
+       "added": [
+        "adrenalineorb",
+        "assaultvest",
+        "choiceband",
+        "choicespecs",
+        "flameorb",
+        "heatranite",
+        "latiasite",
+        "latiosite",
+        "mirrorherb",
+        "tatsugirinite",
+        "toxicorb",
+        "weaknesspolicy"
+       ],
+       "removed": [],
+       "changed": []
+      },
+      "moves": {
+       "added": [
+        "conversion",
+        "conversion2",
+        "crushgrip",
+        "doodle",
+        "dragonenergy",
+        "lusterpurge",
+        "magmastorm",
+        "mistball",
+        "orderup",
+        "thundercage"
+       ],
+       "removed": [],
+       "changed": [
+        {
+         "id": "frostbreath",
+         "fields": {
+          "accuracy": [
+           90,
+           100
+          ]
+         }
+        },
+        {
+         "id": "metalsound",
+         "fields": {
+          "accuracy": [
+           85,
+           100
+          ]
+         }
+        },
+        {
+         "id": "rockslide",
+         "fields": {
+          "accuracy": [
+           90,
+           95
+          ],
+          "effectChance": [
+           30,
+           20
+          ]
+         },
+         "desc": [
+          "30% chance to make the foe(s) flinch.",
+          "20% chance to make the foe(s) flinch."
+         ]
+        },
+        {
+         "id": "screech",
+         "fields": {
+          "accuracy": [
+           85,
+           100
+          ]
+         }
+        },
+        {
+         "id": "steelwing",
+         "fields": {
+          "accuracy": [
+           90,
+           100
+          ]
+         }
+        }
+       ]
+      },
+      "abilities": {
+       "added": [],
+       "changed": [
+        {
+         "id": "stalwart",
+         "desc": [
+          "This Pokemon's moves cannot be redirected to a different target by any effect.",
+          "This Pokemon's moves ignore substitutes and cannot be redirected by any effect."
+         ]
+        },
+        {
+         "id": "toxicboost",
+         "desc": [
+          "While this Pokemon is poisoned, its physical attacks have 1.5× power.",
+          "While this Pokemon is poisoned, its physical attacks have 2× power."
+         ]
+        }
+       ]
+      },
+      "learnsets": [
+       {
+        "id": "beedrill",
+        "gain": [
+         "roost"
+        ],
+        "lose": []
+       },
+       {
+        "id": "alakazam",
+        "gain": [
+         "psychup"
+        ],
+        "lose": []
+       },
+       {
+        "id": "starmie",
+        "gain": [
+         "psychup"
+        ],
+        "lose": []
+       },
+       {
+        "id": "mrmime",
+        "gain": [
+         "psychup"
+        ],
+        "lose": []
+       },
+       {
+        "id": "vaporeon",
+        "gain": [
+         "playrough"
+        ],
+        "lose": []
+       },
+       {
+        "id": "jolteon",
+        "gain": [
+         "playrough"
+        ],
+        "lose": []
+       },
+       {
+        "id": "flareon",
+        "gain": [
+         "playrough"
+        ],
+        "lose": []
+       },
+       {
+        "id": "espeon",
+        "gain": [
+         "playrough"
+        ],
+        "lose": []
+       },
+       {
+        "id": "umbreon",
+        "gain": [
+         "playrough",
+         "wonderroom"
+        ],
+        "lose": []
+       },
+       {
+        "id": "mawile",
+        "gain": [
+         "psychup"
+        ],
+        "lose": []
+       },
+       {
+        "id": "altaria",
+        "gain": [
+         "psychup"
+        ],
+        "lose": []
+       },
+       {
+        "id": "castform",
+        "gain": [
+         "psychup"
+        ],
+        "lose": []
+       },
+       {
+        "id": "absol",
+        "gain": [
+         "psychup"
+        ],
+        "lose": []
+       },
+       {
+        "id": "roserade",
+        "gain": [
+         "psychup"
+        ],
+        "lose": []
+       },
+       {
+        "id": "spiritomb",
+        "gain": [
+         "psychup"
+        ],
+        "lose": []
+       },
+       {
+        "id": "weavile",
+        "gain": [
+         "psychup"
+        ],
+        "lose": []
+       },
+       {
+        "id": "leafeon",
+        "gain": [
+         "playrough"
+        ],
+        "lose": []
+       },
+       {
+        "id": "glaceon",
+        "gain": [
+         "playrough"
+        ],
+        "lose": []
+       },
+       {
+        "id": "rotom",
+        "gain": [
+         "psychup"
+        ],
+        "lose": []
+       },
+       {
+        "id": "rotomheat",
+        "gain": [
+         "psychup"
+        ],
+        "lose": []
+       },
+       {
+        "id": "rotomwash",
+        "gain": [
+         "psychup"
+        ],
+        "lose": []
+       },
+       {
+        "id": "rotomfrost",
+        "gain": [
+         "psychup"
+        ],
+        "lose": []
+       },
+       {
+        "id": "rotomfan",
+        "gain": [
+         "psychup"
+        ],
+        "lose": []
+       },
+       {
+        "id": "rotommow",
+        "gain": [
+         "psychup"
+        ],
+        "lose": []
+       },
+       {
+        "id": "emboar",
+        "gain": [
+         "slackoff"
+        ],
+        "lose": []
+       },
+       {
+        "id": "liepard",
+        "gain": [
+         "psychup"
+        ],
+        "lose": []
+       },
+       {
+        "id": "musharna",
+        "gain": [
+         "psychup"
+        ],
+        "lose": []
+       },
+       {
+        "id": "audino",
+        "gain": [
+         "psychup"
+        ],
+        "lose": []
+       },
+       {
+        "id": "cofagrigus",
+        "gain": [
+         "psychup"
+        ],
+        "lose": []
+       },
+       {
+        "id": "emolga",
+        "gain": [
+         "tailwind"
+        ],
+        "lose": []
+       },
+       {
+        "id": "hydreigon",
+        "gain": [
+         "roost"
+        ],
+        "lose": []
+       },
+       {
+        "id": "slurpuff",
+        "gain": [
+         "psychup"
+        ],
+        "lose": []
+       },
+       {
+        "id": "drampa",
+        "gain": [
+         "psychup"
+        ],
+        "lose": []
+       },
+       {
+        "id": "annihilape",
+        "gain": [
+         "psychup"
+        ],
+        "lose": []
+       }
+      ],
+      "code": {
+       "moves": [
+        "meteorassault"
+       ],
+       "abilities": [
+        "flashfire"
+       ]
+      }
+     }
+    }
+   ]
+  }
+ ],
+ "names": {
+  "species": {
+   "venusaur": {
+    "n": "Venusaur",
+    "t": [
+     "Grass",
+     "Poison"
+    ],
+    "num": 3
+   },
+   "charizard": {
+    "n": "Charizard",
+    "t": [
+     "Fire",
+     "Flying"
+    ],
+    "num": 6
+   },
+   "blastoise": {
+    "n": "Blastoise",
+    "t": [
+     "Water"
+    ],
+    "num": 9
+   },
+   "beedrill": {
+    "n": "Beedrill",
+    "t": [
+     "Bug",
+     "Poison"
+    ],
+    "num": 15
+   },
+   "pidgeot": {
+    "n": "Pidgeot",
+    "t": [
+     "Normal",
+     "Flying"
+    ],
+    "num": 18
+   },
+   "arbok": {
+    "n": "Arbok",
+    "t": [
+     "Poison"
+    ],
+    "num": 24
+   },
+   "pikachu": {
+    "n": "Pikachu",
+    "t": [
+     "Electric"
+    ],
+    "num": 25
+   },
+   "raichu": {
+    "n": "Raichu",
+    "t": [
+     "Electric"
+    ],
+    "num": 26
+   },
+   "raichualola": {
+    "n": "Raichu-Alola",
+    "t": [
+     "Electric",
+     "Psychic"
+    ],
+    "num": 26,
+    "b": "Raichu"
+   },
+   "clefable": {
+    "n": "Clefable",
+    "t": [
+     "Fairy"
+    ],
+    "num": 36
+   },
+   "ninetales": {
+    "n": "Ninetales",
+    "t": [
+     "Fire"
+    ],
+    "num": 38
+   },
+   "ninetalesalola": {
+    "n": "Ninetales-Alola",
+    "t": [
+     "Ice",
+     "Fairy"
+    ],
+    "num": 38,
+    "b": "Ninetales"
+   },
+   "arcanine": {
+    "n": "Arcanine",
+    "t": [
+     "Fire"
+    ],
+    "num": 59
+   },
+   "arcaninehisui": {
+    "n": "Arcanine-Hisui",
+    "t": [
+     "Fire",
+     "Rock"
+    ],
+    "num": 59,
+    "b": "Arcanine"
+   },
+   "alakazam": {
+    "n": "Alakazam",
+    "t": [
+     "Psychic"
+    ],
+    "num": 65
+   },
+   "machamp": {
+    "n": "Machamp",
+    "t": [
+     "Fighting"
+    ],
+    "num": 68
+   },
+   "victreebel": {
+    "n": "Victreebel",
+    "t": [
+     "Grass",
+     "Poison"
+    ],
+    "num": 71
+   },
+   "slowbro": {
+    "n": "Slowbro",
+    "t": [
+     "Water",
+     "Psychic"
+    ],
+    "num": 80
+   },
+   "slowbrogalar": {
+    "n": "Slowbro-Galar",
+    "t": [
+     "Poison",
+     "Psychic"
+    ],
+    "num": 80,
+    "b": "Slowbro"
+   },
+   "gengar": {
+    "n": "Gengar",
+    "t": [
+     "Ghost",
+     "Poison"
+    ],
+    "num": 94
+   },
+   "kangaskhan": {
+    "n": "Kangaskhan",
+    "t": [
+     "Normal"
+    ],
+    "num": 115
+   },
+   "starmie": {
+    "n": "Starmie",
+    "t": [
+     "Water",
+     "Psychic"
+    ],
+    "num": 121
+   },
+   "pinsir": {
+    "n": "Pinsir",
+    "t": [
+     "Bug"
+    ],
+    "num": 127
+   },
+   "tauros": {
+    "n": "Tauros",
+    "t": [
+     "Normal"
+    ],
+    "num": 128
+   },
+   "taurospaldeacombat": {
+    "n": "Tauros-Paldea-Combat",
+    "t": [
+     "Fighting"
+    ],
+    "num": 128,
+    "b": "Tauros"
+   },
+   "taurospaldeablaze": {
+    "n": "Tauros-Paldea-Blaze",
+    "t": [
+     "Fighting",
+     "Fire"
+    ],
+    "num": 128,
+    "b": "Tauros"
+   },
+   "taurospaldeaaqua": {
+    "n": "Tauros-Paldea-Aqua",
+    "t": [
+     "Fighting",
+     "Water"
+    ],
+    "num": 128,
+    "b": "Tauros"
+   },
+   "gyarados": {
+    "n": "Gyarados",
+    "t": [
+     "Water",
+     "Flying"
+    ],
+    "num": 130
+   },
+   "ditto": {
+    "n": "Ditto",
+    "t": [
+     "Normal"
+    ],
+    "num": 132
+   },
+   "vaporeon": {
+    "n": "Vaporeon",
+    "t": [
+     "Water"
+    ],
+    "num": 134
+   },
+   "jolteon": {
+    "n": "Jolteon",
+    "t": [
+     "Electric"
+    ],
+    "num": 135
+   },
+   "flareon": {
+    "n": "Flareon",
+    "t": [
+     "Fire"
+    ],
+    "num": 136
+   },
+   "aerodactyl": {
+    "n": "Aerodactyl",
+    "t": [
+     "Rock",
+     "Flying"
+    ],
+    "num": 142
+   },
+   "snorlax": {
+    "n": "Snorlax",
+    "t": [
+     "Normal"
+    ],
+    "num": 143
+   },
+   "dragonite": {
+    "n": "Dragonite",
+    "t": [
+     "Dragon",
+     "Flying"
+    ],
+    "num": 149
+   },
+   "meganium": {
+    "n": "Meganium",
+    "t": [
+     "Grass"
+    ],
+    "num": 154
+   },
+   "typhlosion": {
+    "n": "Typhlosion",
+    "t": [
+     "Fire"
+    ],
+    "num": 157
+   },
+   "typhlosionhisui": {
+    "n": "Typhlosion-Hisui",
+    "t": [
+     "Fire",
+     "Ghost"
+    ],
+    "num": 157,
+    "b": "Typhlosion"
+   },
+   "feraligatr": {
+    "n": "Feraligatr",
+    "t": [
+     "Water"
+    ],
+    "num": 160
+   },
+   "ariados": {
+    "n": "Ariados",
+    "t": [
+     "Bug",
+     "Poison"
+    ],
+    "num": 168
+   },
+   "ampharos": {
+    "n": "Ampharos",
+    "t": [
+     "Electric"
+    ],
+    "num": 181
+   },
+   "azumarill": {
+    "n": "Azumarill",
+    "t": [
+     "Water",
+     "Fairy"
+    ],
+    "num": 184
+   },
+   "politoed": {
+    "n": "Politoed",
+    "t": [
+     "Water"
+    ],
+    "num": 186
+   },
+   "espeon": {
+    "n": "Espeon",
+    "t": [
+     "Psychic"
+    ],
+    "num": 196
+   },
+   "umbreon": {
+    "n": "Umbreon",
+    "t": [
+     "Dark"
+    ],
+    "num": 197
+   },
+   "slowking": {
+    "n": "Slowking",
+    "t": [
+     "Water",
+     "Psychic"
+    ],
+    "num": 199
+   },
+   "slowkinggalar": {
+    "n": "Slowking-Galar",
+    "t": [
+     "Poison",
+     "Psychic"
+    ],
+    "num": 199,
+    "b": "Slowking"
+   },
+   "forretress": {
+    "n": "Forretress",
+    "t": [
+     "Bug",
+     "Steel"
+    ],
+    "num": 205
+   },
+   "steelix": {
+    "n": "Steelix",
+    "t": [
+     "Steel",
+     "Ground"
+    ],
+    "num": 208
+   },
+   "scizor": {
+    "n": "Scizor",
+    "t": [
+     "Bug",
+     "Steel"
+    ],
+    "num": 212
+   },
+   "heracross": {
+    "n": "Heracross",
+    "t": [
+     "Bug",
+     "Fighting"
+    ],
+    "num": 214
+   },
+   "skarmory": {
+    "n": "Skarmory",
+    "t": [
+     "Steel",
+     "Flying"
+    ],
+    "num": 227
+   },
+   "houndoom": {
+    "n": "Houndoom",
+    "t": [
+     "Dark",
+     "Fire"
+    ],
+    "num": 229
+   },
+   "tyranitar": {
+    "n": "Tyranitar",
+    "t": [
+     "Rock",
+     "Dark"
+    ],
+    "num": 248
+   },
+   "pelipper": {
+    "n": "Pelipper",
+    "t": [
+     "Water",
+     "Flying"
+    ],
+    "num": 279
+   },
+   "gardevoir": {
+    "n": "Gardevoir",
+    "t": [
+     "Psychic",
+     "Fairy"
+    ],
+    "num": 282
+   },
+   "sableye": {
+    "n": "Sableye",
+    "t": [
+     "Dark",
+     "Ghost"
+    ],
+    "num": 302
+   },
+   "aggron": {
+    "n": "Aggron",
+    "t": [
+     "Steel",
+     "Rock"
+    ],
+    "num": 306
+   },
+   "medicham": {
+    "n": "Medicham",
+    "t": [
+     "Fighting",
+     "Psychic"
+    ],
+    "num": 308
+   },
+   "manectric": {
+    "n": "Manectric",
+    "t": [
+     "Electric"
+    ],
+    "num": 310
+   },
+   "sharpedo": {
+    "n": "Sharpedo",
+    "t": [
+     "Water",
+     "Dark"
+    ],
+    "num": 319
+   },
+   "camerupt": {
+    "n": "Camerupt",
+    "t": [
+     "Fire",
+     "Ground"
+    ],
+    "num": 323
+   },
+   "torkoal": {
+    "n": "Torkoal",
+    "t": [
+     "Fire"
+    ],
+    "num": 324
+   },
+   "altaria": {
+    "n": "Altaria",
+    "t": [
+     "Dragon",
+     "Flying"
+    ],
+    "num": 334
+   },
+   "milotic": {
+    "n": "Milotic",
+    "t": [
+     "Water"
+    ],
+    "num": 350
+   },
+   "castform": {
+    "n": "Castform",
+    "t": [
+     "Normal"
+    ],
+    "num": 351
+   },
+   "banette": {
+    "n": "Banette",
+    "t": [
+     "Ghost"
+    ],
+    "num": 354
+   },
+   "chimecho": {
+    "n": "Chimecho",
+    "t": [
+     "Psychic"
+    ],
+    "num": 358
+   },
+   "absol": {
+    "n": "Absol",
+    "t": [
+     "Dark"
+    ],
+    "num": 359
+   },
+   "glalie": {
+    "n": "Glalie",
+    "t": [
+     "Ice"
+    ],
+    "num": 362
+   },
+   "torterra": {
+    "n": "Torterra",
+    "t": [
+     "Grass",
+     "Ground"
+    ],
+    "num": 389
+   },
+   "infernape": {
+    "n": "Infernape",
+    "t": [
+     "Fire",
+     "Fighting"
+    ],
+    "num": 392
+   },
+   "empoleon": {
+    "n": "Empoleon",
+    "t": [
+     "Water",
+     "Steel"
+    ],
+    "num": 395
+   },
+   "luxray": {
+    "n": "Luxray",
+    "t": [
+     "Electric"
+    ],
+    "num": 405
+   },
+   "roserade": {
+    "n": "Roserade",
+    "t": [
+     "Grass",
+     "Poison"
+    ],
+    "num": 407
+   },
+   "rampardos": {
+    "n": "Rampardos",
+    "t": [
+     "Rock"
+    ],
+    "num": 409
+   },
+   "bastiodon": {
+    "n": "Bastiodon",
+    "t": [
+     "Rock",
+     "Steel"
+    ],
+    "num": 411
+   },
+   "lopunny": {
+    "n": "Lopunny",
+    "t": [
+     "Normal"
+    ],
+    "num": 428
+   },
+   "spiritomb": {
+    "n": "Spiritomb",
+    "t": [
+     "Ghost",
+     "Dark"
+    ],
+    "num": 442
+   },
+   "garchomp": {
+    "n": "Garchomp",
+    "t": [
+     "Dragon",
+     "Ground"
+    ],
+    "num": 445
+   },
+   "lucario": {
+    "n": "Lucario",
+    "t": [
+     "Fighting",
+     "Steel"
+    ],
+    "num": 448
+   },
+   "hippowdon": {
+    "n": "Hippowdon",
+    "t": [
+     "Ground"
+    ],
+    "num": 450
+   },
+   "toxicroak": {
+    "n": "Toxicroak",
+    "t": [
+     "Poison",
+     "Fighting"
+    ],
+    "num": 454
+   },
+   "abomasnow": {
+    "n": "Abomasnow",
+    "t": [
+     "Grass",
+     "Ice"
+    ],
+    "num": 460
+   },
+   "weavile": {
+    "n": "Weavile",
+    "t": [
+     "Dark",
+     "Ice"
+    ],
+    "num": 461
+   },
+   "rhyperior": {
+    "n": "Rhyperior",
+    "t": [
+     "Ground",
+     "Rock"
+    ],
+    "num": 464
+   },
+   "leafeon": {
+    "n": "Leafeon",
+    "t": [
+     "Grass"
+    ],
+    "num": 470
+   },
+   "glaceon": {
+    "n": "Glaceon",
+    "t": [
+     "Ice"
+    ],
+    "num": 471
+   },
+   "gliscor": {
+    "n": "Gliscor",
+    "t": [
+     "Ground",
+     "Flying"
+    ],
+    "num": 472
+   },
+   "mamoswine": {
+    "n": "Mamoswine",
+    "t": [
+     "Ice",
+     "Ground"
+    ],
+    "num": 473
+   },
+   "gallade": {
+    "n": "Gallade",
+    "t": [
+     "Psychic",
+     "Fighting"
+    ],
+    "num": 475
+   },
+   "froslass": {
+    "n": "Froslass",
+    "t": [
+     "Ice",
+     "Ghost"
+    ],
+    "num": 478
+   },
+   "rotom": {
+    "n": "Rotom",
+    "t": [
+     "Electric",
+     "Ghost"
+    ],
+    "num": 479
+   },
+   "rotomheat": {
+    "n": "Rotom-Heat",
+    "t": [
+     "Electric",
+     "Fire"
+    ],
+    "num": 479,
+    "b": "Rotom"
+   },
+   "rotomwash": {
+    "n": "Rotom-Wash",
+    "t": [
+     "Electric",
+     "Water"
+    ],
+    "num": 479,
+    "b": "Rotom"
+   },
+   "rotomfrost": {
+    "n": "Rotom-Frost",
+    "t": [
+     "Electric",
+     "Ice"
+    ],
+    "num": 479,
+    "b": "Rotom"
+   },
+   "rotomfan": {
+    "n": "Rotom-Fan",
+    "t": [
+     "Electric",
+     "Flying"
+    ],
+    "num": 479,
+    "b": "Rotom"
+   },
+   "rotommow": {
+    "n": "Rotom-Mow",
+    "t": [
+     "Electric",
+     "Grass"
+    ],
+    "num": 479,
+    "b": "Rotom"
+   },
+   "serperior": {
+    "n": "Serperior",
+    "t": [
+     "Grass"
+    ],
+    "num": 497
+   },
+   "emboar": {
+    "n": "Emboar",
+    "t": [
+     "Fire",
+     "Fighting"
+    ],
+    "num": 500
+   },
+   "samurott": {
+    "n": "Samurott",
+    "t": [
+     "Water"
+    ],
+    "num": 503
+   },
+   "samurotthisui": {
+    "n": "Samurott-Hisui",
+    "t": [
+     "Water",
+     "Dark"
+    ],
+    "num": 503,
+    "b": "Samurott"
+   },
+   "watchog": {
+    "n": "Watchog",
+    "t": [
+     "Normal"
+    ],
+    "num": 505
+   },
+   "liepard": {
+    "n": "Liepard",
+    "t": [
+     "Dark"
+    ],
+    "num": 510
+   },
+   "simisage": {
+    "n": "Simisage",
+    "t": [
+     "Grass"
+    ],
+    "num": 512
+   },
+   "simisear": {
+    "n": "Simisear",
+    "t": [
+     "Fire"
+    ],
+    "num": 514
+   },
+   "simipour": {
+    "n": "Simipour",
+    "t": [
+     "Water"
+    ],
+    "num": 516
+   },
+   "excadrill": {
+    "n": "Excadrill",
+    "t": [
+     "Ground",
+     "Steel"
+    ],
+    "num": 530
+   },
+   "audino": {
+    "n": "Audino",
+    "t": [
+     "Normal"
+    ],
+    "num": 531
+   },
+   "conkeldurr": {
+    "n": "Conkeldurr",
+    "t": [
+     "Fighting"
+    ],
+    "num": 534
+   },
+   "whimsicott": {
+    "n": "Whimsicott",
+    "t": [
+     "Grass",
+     "Fairy"
+    ],
+    "num": 547
+   },
+   "krookodile": {
+    "n": "Krookodile",
+    "t": [
+     "Ground",
+     "Dark"
+    ],
+    "num": 553
+   },
+   "cofagrigus": {
+    "n": "Cofagrigus",
+    "t": [
+     "Ghost"
+    ],
+    "num": 563
+   },
+   "garbodor": {
+    "n": "Garbodor",
+    "t": [
+     "Poison"
+    ],
+    "num": 569
+   },
+   "zoroark": {
+    "n": "Zoroark",
+    "t": [
+     "Dark"
+    ],
+    "num": 571
+   },
+   "zoroarkhisui": {
+    "n": "Zoroark-Hisui",
+    "t": [
+     "Normal",
+     "Ghost"
+    ],
+    "num": 571,
+    "b": "Zoroark"
+   },
+   "reuniclus": {
+    "n": "Reuniclus",
+    "t": [
+     "Psychic"
+    ],
+    "num": 579
+   },
+   "vanilluxe": {
+    "n": "Vanilluxe",
+    "t": [
+     "Ice"
+    ],
+    "num": 584
+   },
+   "emolga": {
+    "n": "Emolga",
+    "t": [
+     "Electric",
+     "Flying"
+    ],
+    "num": 587
+   },
+   "chandelure": {
+    "n": "Chandelure",
+    "t": [
+     "Ghost",
+     "Fire"
+    ],
+    "num": 609
+   },
+   "beartic": {
+    "n": "Beartic",
+    "t": [
+     "Ice"
+    ],
+    "num": 614
+   },
+   "stunfisk": {
+    "n": "Stunfisk",
+    "t": [
+     "Ground",
+     "Electric"
+    ],
+    "num": 618
+   },
+   "stunfiskgalar": {
+    "n": "Stunfisk-Galar",
+    "t": [
+     "Ground",
+     "Steel"
+    ],
+    "num": 618,
+    "b": "Stunfisk"
+   },
+   "golurk": {
+    "n": "Golurk",
+    "t": [
+     "Ground",
+     "Ghost"
+    ],
+    "num": 623
+   },
+   "hydreigon": {
+    "n": "Hydreigon",
+    "t": [
+     "Dark",
+     "Dragon"
+    ],
+    "num": 635
+   },
+   "volcarona": {
+    "n": "Volcarona",
+    "t": [
+     "Bug",
+     "Fire"
+    ],
+    "num": 637
+   },
+   "chesnaught": {
+    "n": "Chesnaught",
+    "t": [
+     "Grass",
+     "Fighting"
+    ],
+    "num": 652
+   },
+   "delphox": {
+    "n": "Delphox",
+    "t": [
+     "Fire",
+     "Psychic"
+    ],
+    "num": 655
+   },
+   "greninja": {
+    "n": "Greninja",
+    "t": [
+     "Water",
+     "Dark"
+    ],
+    "num": 658
+   },
+   "diggersby": {
+    "n": "Diggersby",
+    "t": [
+     "Normal",
+     "Ground"
+    ],
+    "num": 660
+   },
+   "talonflame": {
+    "n": "Talonflame",
+    "t": [
+     "Fire",
+     "Flying"
+    ],
+    "num": 663
+   },
+   "vivillon": {
+    "n": "Vivillon",
+    "t": [
+     "Bug",
+     "Flying"
+    ],
+    "num": 666
+   },
+   "floetteeternal": {
+    "n": "Floette-Eternal",
+    "t": [
+     "Fairy"
+    ],
+    "num": 670,
+    "b": "Floette"
+   },
+   "florges": {
+    "n": "Florges",
+    "t": [
+     "Fairy"
+    ],
+    "num": 671
+   },
+   "pangoro": {
+    "n": "Pangoro",
+    "t": [
+     "Fighting",
+     "Dark"
+    ],
+    "num": 675
+   },
+   "furfrou": {
+    "n": "Furfrou",
+    "t": [
+     "Normal"
+    ],
+    "num": 676
+   },
+   "meowstic": {
+    "n": "Meowstic",
+    "t": [
+     "Psychic"
+    ],
+    "num": 678
+   },
+   "aegislash": {
+    "n": "Aegislash",
+    "t": [
+     "Steel",
+     "Ghost"
+    ],
+    "num": 681
+   },
+   "aromatisse": {
+    "n": "Aromatisse",
+    "t": [
+     "Fairy"
+    ],
+    "num": 683
+   },
+   "slurpuff": {
+    "n": "Slurpuff",
+    "t": [
+     "Fairy"
+    ],
+    "num": 685
+   },
+   "clawitzer": {
+    "n": "Clawitzer",
+    "t": [
+     "Water"
+    ],
+    "num": 693
+   },
+   "heliolisk": {
+    "n": "Heliolisk",
+    "t": [
+     "Electric",
+     "Normal"
+    ],
+    "num": 695
+   },
+   "tyrantrum": {
+    "n": "Tyrantrum",
+    "t": [
+     "Rock",
+     "Dragon"
+    ],
+    "num": 697
+   },
+   "aurorus": {
+    "n": "Aurorus",
+    "t": [
+     "Rock",
+     "Ice"
+    ],
+    "num": 699
+   },
+   "sylveon": {
+    "n": "Sylveon",
+    "t": [
+     "Fairy"
+    ],
+    "num": 700
+   },
+   "hawlucha": {
+    "n": "Hawlucha",
+    "t": [
+     "Fighting",
+     "Flying"
+    ],
+    "num": 701
+   },
+   "dedenne": {
+    "n": "Dedenne",
+    "t": [
+     "Electric",
+     "Fairy"
+    ],
+    "num": 702
+   },
+   "goodra": {
+    "n": "Goodra",
+    "t": [
+     "Dragon"
+    ],
+    "num": 706
+   },
+   "goodrahisui": {
+    "n": "Goodra-Hisui",
+    "t": [
+     "Steel",
+     "Dragon"
+    ],
+    "num": 706,
+    "b": "Goodra"
+   },
+   "klefki": {
+    "n": "Klefki",
+    "t": [
+     "Steel",
+     "Fairy"
+    ],
+    "num": 707
+   },
+   "trevenant": {
+    "n": "Trevenant",
+    "t": [
+     "Ghost",
+     "Grass"
+    ],
+    "num": 709
+   },
+   "gourgeist": {
+    "n": "Gourgeist",
+    "t": [
+     "Ghost",
+     "Grass"
+    ],
+    "num": 711
+   },
+   "gourgeistsmall": {
+    "n": "Gourgeist-Small",
+    "t": [
+     "Ghost",
+     "Grass"
+    ],
+    "num": 711,
+    "b": "Gourgeist"
+   },
+   "gourgeistlarge": {
+    "n": "Gourgeist-Large",
+    "t": [
+     "Ghost",
+     "Grass"
+    ],
+    "num": 711,
+    "b": "Gourgeist"
+   },
+   "gourgeistsuper": {
+    "n": "Gourgeist-Super",
+    "t": [
+     "Ghost",
+     "Grass"
+    ],
+    "num": 711,
+    "b": "Gourgeist"
+   },
+   "avalugg": {
+    "n": "Avalugg",
+    "t": [
+     "Ice"
+    ],
+    "num": 713
+   },
+   "avalugghisui": {
+    "n": "Avalugg-Hisui",
+    "t": [
+     "Ice",
+     "Rock"
+    ],
+    "num": 713,
+    "b": "Avalugg"
+   },
+   "noivern": {
+    "n": "Noivern",
+    "t": [
+     "Flying",
+     "Dragon"
+    ],
+    "num": 715
+   },
+   "decidueye": {
+    "n": "Decidueye",
+    "t": [
+     "Grass",
+     "Ghost"
+    ],
+    "num": 724
+   },
+   "decidueyehisui": {
+    "n": "Decidueye-Hisui",
+    "t": [
+     "Grass",
+     "Fighting"
+    ],
+    "num": 724,
+    "b": "Decidueye"
+   },
+   "incineroar": {
+    "n": "Incineroar",
+    "t": [
+     "Fire",
+     "Dark"
+    ],
+    "num": 727
+   },
+   "primarina": {
+    "n": "Primarina",
+    "t": [
+     "Water",
+     "Fairy"
+    ],
+    "num": 730
+   },
+   "toucannon": {
+    "n": "Toucannon",
+    "t": [
+     "Normal",
+     "Flying"
+    ],
+    "num": 733
+   },
+   "crabominable": {
+    "n": "Crabominable",
+    "t": [
+     "Fighting",
+     "Ice"
+    ],
+    "num": 740
+   },
+   "lycanroc": {
+    "n": "Lycanroc",
+    "t": [
+     "Rock"
+    ],
+    "num": 745
+   },
+   "lycanrocmidnight": {
+    "n": "Lycanroc-Midnight",
+    "t": [
+     "Rock"
+    ],
+    "num": 745,
+    "b": "Lycanroc"
+   },
+   "lycanrocdusk": {
+    "n": "Lycanroc-Dusk",
+    "t": [
+     "Rock"
+    ],
+    "num": 745,
+    "b": "Lycanroc"
+   },
+   "toxapex": {
+    "n": "Toxapex",
+    "t": [
+     "Poison",
+     "Water"
+    ],
+    "num": 748
+   },
+   "mudsdale": {
+    "n": "Mudsdale",
+    "t": [
+     "Ground"
+    ],
+    "num": 750
+   },
+   "araquanid": {
+    "n": "Araquanid",
+    "t": [
+     "Water",
+     "Bug"
+    ],
+    "num": 752
+   },
+   "salazzle": {
+    "n": "Salazzle",
+    "t": [
+     "Poison",
+     "Fire"
+    ],
+    "num": 758
+   },
+   "tsareena": {
+    "n": "Tsareena",
+    "t": [
+     "Grass"
+    ],
+    "num": 763
+   },
+   "oranguru": {
+    "n": "Oranguru",
+    "t": [
+     "Normal",
+     "Psychic"
+    ],
+    "num": 765
+   },
+   "passimian": {
+    "n": "Passimian",
+    "t": [
+     "Fighting"
+    ],
+    "num": 766
+   },
+   "mimikyu": {
+    "n": "Mimikyu",
+    "t": [
+     "Ghost",
+     "Fairy"
+    ],
+    "num": 778
+   },
+   "drampa": {
+    "n": "Drampa",
+    "t": [
+     "Normal",
+     "Dragon"
+    ],
+    "num": 780
+   },
+   "kommoo": {
+    "n": "Kommo-o",
+    "t": [
+     "Dragon",
+     "Fighting"
+    ],
+    "num": 784
+   },
+   "corviknight": {
+    "n": "Corviknight",
+    "t": [
+     "Flying",
+     "Steel"
+    ],
+    "num": 823
+   },
+   "flapple": {
+    "n": "Flapple",
+    "t": [
+     "Grass",
+     "Dragon"
+    ],
+    "num": 841
+   },
+   "appletun": {
+    "n": "Appletun",
+    "t": [
+     "Grass",
+     "Dragon"
+    ],
+    "num": 842
+   },
+   "sandaconda": {
+    "n": "Sandaconda",
+    "t": [
+     "Ground"
+    ],
+    "num": 844
+   },
+   "polteageist": {
+    "n": "Polteageist",
+    "t": [
+     "Ghost"
+    ],
+    "num": 855
+   },
+   "hatterene": {
+    "n": "Hatterene",
+    "t": [
+     "Psychic",
+     "Fairy"
+    ],
+    "num": 858
+   },
+   "mrrime": {
+    "n": "Mr. Rime",
+    "t": [
+     "Ice",
+     "Psychic"
+    ],
+    "num": 866
+   },
+   "runerigus": {
+    "n": "Runerigus",
+    "t": [
+     "Ground",
+     "Ghost"
+    ],
+    "num": 867
+   },
+   "alcremie": {
+    "n": "Alcremie",
+    "t": [
+     "Fairy"
+    ],
+    "num": 869
+   },
+   "morpeko": {
+    "n": "Morpeko",
+    "t": [
+     "Electric",
+     "Dark"
+    ],
+    "num": 877
+   },
+   "dragapult": {
+    "n": "Dragapult",
+    "t": [
+     "Dragon",
+     "Ghost"
+    ],
+    "num": 887
+   },
+   "wyrdeer": {
+    "n": "Wyrdeer",
+    "t": [
+     "Normal",
+     "Psychic"
+    ],
+    "num": 899
+   },
+   "kleavor": {
+    "n": "Kleavor",
+    "t": [
+     "Bug",
+     "Rock"
+    ],
+    "num": 900
+   },
+   "basculegion": {
+    "n": "Basculegion",
+    "t": [
+     "Water",
+     "Ghost"
+    ],
+    "num": 902
+   },
+   "basculegionf": {
+    "n": "Basculegion-F",
+    "t": [
+     "Water",
+     "Ghost"
+    ],
+    "num": 902,
+    "b": "Basculegion"
+   },
+   "sneasler": {
+    "n": "Sneasler",
+    "t": [
+     "Fighting",
+     "Poison"
+    ],
+    "num": 903
+   },
+   "meowscarada": {
+    "n": "Meowscarada",
+    "t": [
+     "Grass",
+     "Dark"
+    ],
+    "num": 908
+   },
+   "skeledirge": {
+    "n": "Skeledirge",
+    "t": [
+     "Fire",
+     "Ghost"
+    ],
+    "num": 911
+   },
+   "quaquaval": {
+    "n": "Quaquaval",
+    "t": [
+     "Water",
+     "Fighting"
+    ],
+    "num": 914
+   },
+   "maushold": {
+    "n": "Maushold",
+    "t": [
+     "Normal"
+    ],
+    "num": 925
+   },
+   "garganacl": {
+    "n": "Garganacl",
+    "t": [
+     "Rock"
+    ],
+    "num": 934
+   },
+   "armarouge": {
+    "n": "Armarouge",
+    "t": [
+     "Fire",
+     "Psychic"
+    ],
+    "num": 936
+   },
+   "ceruledge": {
+    "n": "Ceruledge",
+    "t": [
+     "Fire",
+     "Ghost"
+    ],
+    "num": 937
+   },
+   "bellibolt": {
+    "n": "Bellibolt",
+    "t": [
+     "Electric"
+    ],
+    "num": 939
+   },
+   "scovillain": {
+    "n": "Scovillain",
+    "t": [
+     "Grass",
+     "Fire"
+    ],
+    "num": 952
+   },
+   "espathra": {
+    "n": "Espathra",
+    "t": [
+     "Psychic"
+    ],
+    "num": 956
+   },
+   "tinkaton": {
+    "n": "Tinkaton",
+    "t": [
+     "Fairy",
+     "Steel"
+    ],
+    "num": 959
+   },
+   "palafin": {
+    "n": "Palafin",
+    "t": [
+     "Water"
+    ],
+    "num": 964
+   },
+   "orthworm": {
+    "n": "Orthworm",
+    "t": [
+     "Steel"
+    ],
+    "num": 968
+   },
+   "glimmora": {
+    "n": "Glimmora",
+    "t": [
+     "Rock",
+     "Poison"
+    ],
+    "num": 970
+   },
+   "farigiraf": {
+    "n": "Farigiraf",
+    "t": [
+     "Normal",
+     "Psychic"
+    ],
+    "num": 981
+   },
+   "kingambit": {
+    "n": "Kingambit",
+    "t": [
+     "Dark",
+     "Steel"
+    ],
+    "num": 983
+   },
+   "sinistcha": {
+    "n": "Sinistcha",
+    "t": [
+     "Grass",
+     "Ghost"
+    ],
+    "num": 1013
+   },
+   "archaludon": {
+    "n": "Archaludon",
+    "t": [
+     "Steel",
+     "Dragon"
+    ],
+    "num": 1018
+   },
+   "hydrapple": {
+    "n": "Hydrapple",
+    "t": [
+     "Grass",
+     "Dragon"
+    ],
+    "num": 1019
+   },
+   "venusaurmega": {
+    "n": "Venusaur-Mega",
+    "t": [
+     "Grass",
+     "Poison"
+    ],
+    "num": 3,
+    "st": "Venusaurite",
+    "b": "Venusaur"
+   },
+   "charizardmegax": {
+    "n": "Charizard-Mega-X",
+    "t": [
+     "Fire",
+     "Dragon"
+    ],
+    "num": 6,
+    "st": "Charizardite X",
+    "b": "Charizard"
+   },
+   "charizardmegay": {
+    "n": "Charizard-Mega-Y",
+    "t": [
+     "Fire",
+     "Flying"
+    ],
+    "num": 6,
+    "st": "Charizardite Y",
+    "b": "Charizard"
+   },
+   "blastoisemega": {
+    "n": "Blastoise-Mega",
+    "t": [
+     "Water"
+    ],
+    "num": 9,
+    "st": "Blastoisinite",
+    "b": "Blastoise"
+   },
+   "beedrillmega": {
+    "n": "Beedrill-Mega",
+    "t": [
+     "Bug",
+     "Poison"
+    ],
+    "num": 15,
+    "st": "Beedrillite",
+    "b": "Beedrill"
+   },
+   "pidgeotmega": {
+    "n": "Pidgeot-Mega",
+    "t": [
+     "Normal",
+     "Flying"
+    ],
+    "num": 18,
+    "st": "Pidgeotite",
+    "b": "Pidgeot"
+   },
+   "clefablemega": {
+    "n": "Clefable-Mega",
+    "t": [
+     "Fairy",
+     "Flying"
+    ],
+    "num": 36,
+    "st": "Clefablite",
+    "b": "Clefable"
+   },
+   "alakazammega": {
+    "n": "Alakazam-Mega",
+    "t": [
+     "Psychic"
+    ],
+    "num": 65,
+    "st": "Alakazite",
+    "b": "Alakazam"
+   },
+   "victreebelmega": {
+    "n": "Victreebel-Mega",
+    "t": [
+     "Grass",
+     "Poison"
+    ],
+    "num": 71,
+    "st": "Victreebelite",
+    "b": "Victreebel"
+   },
+   "slowbromega": {
+    "n": "Slowbro-Mega",
+    "t": [
+     "Water",
+     "Psychic"
+    ],
+    "num": 80,
+    "st": "Slowbronite",
+    "b": "Slowbro"
+   },
+   "gengarmega": {
+    "n": "Gengar-Mega",
+    "t": [
+     "Ghost",
+     "Poison"
+    ],
+    "num": 94,
+    "st": "Gengarite",
+    "b": "Gengar"
+   },
+   "kangaskhanmega": {
+    "n": "Kangaskhan-Mega",
+    "t": [
+     "Normal"
+    ],
+    "num": 115,
+    "st": "Kangaskhanite",
+    "b": "Kangaskhan"
+   },
+   "starmiemega": {
+    "n": "Starmie-Mega",
+    "t": [
+     "Water",
+     "Psychic"
+    ],
+    "num": 121,
+    "st": "Starminite",
+    "b": "Starmie"
+   },
+   "pinsirmega": {
+    "n": "Pinsir-Mega",
+    "t": [
+     "Bug",
+     "Flying"
+    ],
+    "num": 127,
+    "st": "Pinsirite",
+    "b": "Pinsir"
+   },
+   "gyaradosmega": {
+    "n": "Gyarados-Mega",
+    "t": [
+     "Water",
+     "Dark"
+    ],
+    "num": 130,
+    "st": "Gyaradosite",
+    "b": "Gyarados"
+   },
+   "aerodactylmega": {
+    "n": "Aerodactyl-Mega",
+    "t": [
+     "Rock",
+     "Flying"
+    ],
+    "num": 142,
+    "st": "Aerodactylite",
+    "b": "Aerodactyl"
+   },
+   "dragonitemega": {
+    "n": "Dragonite-Mega",
+    "t": [
+     "Dragon",
+     "Flying"
+    ],
+    "num": 149,
+    "st": "Dragoninite",
+    "b": "Dragonite"
+   },
+   "meganiummega": {
+    "n": "Meganium-Mega",
+    "t": [
+     "Grass",
+     "Fairy"
+    ],
+    "num": 154,
+    "st": "Meganiumite",
+    "b": "Meganium"
+   },
+   "feraligatrmega": {
+    "n": "Feraligatr-Mega",
+    "t": [
+     "Water",
+     "Dragon"
+    ],
+    "num": 160,
+    "st": "Feraligite",
+    "b": "Feraligatr"
+   },
+   "ampharosmega": {
+    "n": "Ampharos-Mega",
+    "t": [
+     "Electric",
+     "Dragon"
+    ],
+    "num": 181,
+    "st": "Ampharosite",
+    "b": "Ampharos"
+   },
+   "steelixmega": {
+    "n": "Steelix-Mega",
+    "t": [
+     "Steel",
+     "Ground"
+    ],
+    "num": 208,
+    "st": "Steelixite",
+    "b": "Steelix"
+   },
+   "scizormega": {
+    "n": "Scizor-Mega",
+    "t": [
+     "Bug",
+     "Steel"
+    ],
+    "num": 212,
+    "st": "Scizorite",
+    "b": "Scizor"
+   },
+   "heracrossmega": {
+    "n": "Heracross-Mega",
+    "t": [
+     "Bug",
+     "Fighting"
+    ],
+    "num": 214,
+    "st": "Heracronite",
+    "b": "Heracross"
+   },
+   "skarmorymega": {
+    "n": "Skarmory-Mega",
+    "t": [
+     "Steel",
+     "Flying"
+    ],
+    "num": 227,
+    "st": "Skarmorite",
+    "b": "Skarmory"
+   },
+   "houndoommega": {
+    "n": "Houndoom-Mega",
+    "t": [
+     "Dark",
+     "Fire"
+    ],
+    "num": 229,
+    "st": "Houndoominite",
+    "b": "Houndoom"
+   },
+   "tyranitarmega": {
+    "n": "Tyranitar-Mega",
+    "t": [
+     "Rock",
+     "Dark"
+    ],
+    "num": 248,
+    "st": "Tyranitarite",
+    "b": "Tyranitar"
+   },
+   "gardevoirmega": {
+    "n": "Gardevoir-Mega",
+    "t": [
+     "Psychic",
+     "Fairy"
+    ],
+    "num": 282,
+    "st": "Gardevoirite",
+    "b": "Gardevoir"
+   },
+   "sableyemega": {
+    "n": "Sableye-Mega",
+    "t": [
+     "Dark",
+     "Ghost"
+    ],
+    "num": 302,
+    "st": "Sablenite",
+    "b": "Sableye"
+   },
+   "aggronmega": {
+    "n": "Aggron-Mega",
+    "t": [
+     "Steel"
+    ],
+    "num": 306,
+    "st": "Aggronite",
+    "b": "Aggron"
+   },
+   "medichammega": {
+    "n": "Medicham-Mega",
+    "t": [
+     "Fighting",
+     "Psychic"
+    ],
+    "num": 308,
+    "st": "Medichamite",
+    "b": "Medicham"
+   },
+   "manectricmega": {
+    "n": "Manectric-Mega",
+    "t": [
+     "Electric"
+    ],
+    "num": 310,
+    "st": "Manectite",
+    "b": "Manectric"
+   },
+   "sharpedomega": {
+    "n": "Sharpedo-Mega",
+    "t": [
+     "Water",
+     "Dark"
+    ],
+    "num": 319,
+    "st": "Sharpedonite",
+    "b": "Sharpedo"
+   },
+   "cameruptmega": {
+    "n": "Camerupt-Mega",
+    "t": [
+     "Fire",
+     "Ground"
+    ],
+    "num": 323,
+    "st": "Cameruptite",
+    "b": "Camerupt"
+   },
+   "altariamega": {
+    "n": "Altaria-Mega",
+    "t": [
+     "Dragon",
+     "Fairy"
+    ],
+    "num": 334,
+    "st": "Altarianite",
+    "b": "Altaria"
+   },
+   "banettemega": {
+    "n": "Banette-Mega",
+    "t": [
+     "Ghost"
+    ],
+    "num": 354,
+    "st": "Banettite",
+    "b": "Banette"
+   },
+   "chimechomega": {
+    "n": "Chimecho-Mega",
+    "t": [
+     "Psychic",
+     "Steel"
+    ],
+    "num": 358,
+    "st": "Chimechite",
+    "b": "Chimecho"
+   },
+   "absolmega": {
+    "n": "Absol-Mega",
+    "t": [
+     "Dark"
+    ],
+    "num": 359,
+    "st": "Absolite",
+    "b": "Absol"
+   },
+   "glaliemega": {
+    "n": "Glalie-Mega",
+    "t": [
+     "Ice"
+    ],
+    "num": 362,
+    "st": "Glalitite",
+    "b": "Glalie"
+   },
+   "lopunnymega": {
+    "n": "Lopunny-Mega",
+    "t": [
+     "Normal",
+     "Fighting"
+    ],
+    "num": 428,
+    "st": "Lopunnite",
+    "b": "Lopunny"
+   },
+   "garchompmega": {
+    "n": "Garchomp-Mega",
+    "t": [
+     "Dragon",
+     "Ground"
+    ],
+    "num": 445,
+    "st": "Garchompite",
+    "b": "Garchomp"
+   },
+   "lucariomega": {
+    "n": "Lucario-Mega",
+    "t": [
+     "Fighting",
+     "Steel"
+    ],
+    "num": 448,
+    "st": "Lucarionite",
+    "b": "Lucario"
+   },
+   "abomasnowmega": {
+    "n": "Abomasnow-Mega",
+    "t": [
+     "Grass",
+     "Ice"
+    ],
+    "num": 460,
+    "st": "Abomasite",
+    "b": "Abomasnow"
+   },
+   "gallademega": {
+    "n": "Gallade-Mega",
+    "t": [
+     "Psychic",
+     "Fighting"
+    ],
+    "num": 475,
+    "st": "Galladite",
+    "b": "Gallade"
+   },
+   "froslassmega": {
+    "n": "Froslass-Mega",
+    "t": [
+     "Ice",
+     "Ghost"
+    ],
+    "num": 478,
+    "st": "Froslassite",
+    "b": "Froslass"
+   },
+   "emboarmega": {
+    "n": "Emboar-Mega",
+    "t": [
+     "Fire",
+     "Fighting"
+    ],
+    "num": 500,
+    "st": "Emboarite",
+    "b": "Emboar"
+   },
+   "excadrillmega": {
+    "n": "Excadrill-Mega",
+    "t": [
+     "Ground",
+     "Steel"
+    ],
+    "num": 530,
+    "st": "Excadrite",
+    "b": "Excadrill"
+   },
+   "audinomega": {
+    "n": "Audino-Mega",
+    "t": [
+     "Normal",
+     "Fairy"
+    ],
+    "num": 531,
+    "st": "Audinite",
+    "b": "Audino"
+   },
+   "chandeluremega": {
+    "n": "Chandelure-Mega",
+    "t": [
+     "Ghost",
+     "Fire"
+    ],
+    "num": 609,
+    "st": "Chandelurite",
+    "b": "Chandelure"
+   },
+   "golurkmega": {
+    "n": "Golurk-Mega",
+    "t": [
+     "Ground",
+     "Ghost"
+    ],
+    "num": 623,
+    "st": "Golurkite",
+    "b": "Golurk"
+   },
+   "chesnaughtmega": {
+    "n": "Chesnaught-Mega",
+    "t": [
+     "Grass",
+     "Fighting"
+    ],
+    "num": 652,
+    "st": "Chesnaughtite",
+    "b": "Chesnaught"
+   },
+   "delphoxmega": {
+    "n": "Delphox-Mega",
+    "t": [
+     "Fire",
+     "Psychic"
+    ],
+    "num": 655,
+    "st": "Delphoxite",
+    "b": "Delphox"
+   },
+   "greninjamega": {
+    "n": "Greninja-Mega",
+    "t": [
+     "Water",
+     "Dark"
+    ],
+    "num": 658,
+    "st": "Greninjite",
+    "b": "Greninja"
+   },
+   "floettemega": {
+    "n": "Floette-Mega",
+    "t": [
+     "Fairy"
+    ],
+    "num": 670,
+    "st": "Floettite",
+    "b": "Floette"
+   },
+   "meowsticmmega": {
+    "n": "Meowstic-M-Mega",
+    "t": [
+     "Psychic"
+    ],
+    "num": 678,
+    "st": "Meowsticite",
+    "b": "Meowstic"
+   },
+   "meowsticfmega": {
+    "n": "Meowstic-F-Mega",
+    "t": [
+     "Psychic"
+    ],
+    "num": 678,
+    "st": "Meowsticite",
+    "b": "Meowstic"
+   },
+   "hawluchamega": {
+    "n": "Hawlucha-Mega",
+    "t": [
+     "Fighting",
+     "Flying"
+    ],
+    "num": 701,
+    "st": "Hawluchanite",
+    "b": "Hawlucha"
+   },
+   "crabominablemega": {
+    "n": "Crabominable-Mega",
+    "t": [
+     "Fighting",
+     "Ice"
+    ],
+    "num": 740,
+    "st": "Crabominite",
+    "b": "Crabominable"
+   },
+   "drampamega": {
+    "n": "Drampa-Mega",
+    "t": [
+     "Normal",
+     "Dragon"
+    ],
+    "num": 780,
+    "st": "Drampanite",
+    "b": "Drampa"
+   },
+   "scovillainmega": {
+    "n": "Scovillain-Mega",
+    "t": [
+     "Grass",
+     "Fire"
+    ],
+    "num": 952,
+    "st": "Scovillainite",
+    "b": "Scovillain"
+   },
+   "glimmoramega": {
+    "n": "Glimmora-Mega",
+    "t": [
+     "Rock",
+     "Poison"
+    ],
+    "num": 970,
+    "st": "Glimmoranite",
+    "b": "Glimmora"
+   },
+   "vileplume": {
+    "n": "Vileplume",
+    "t": [
+     "Grass",
+     "Poison"
+    ],
+    "num": 45
+   },
+   "qwilfish": {
+    "n": "Qwilfish",
+    "t": [
+     "Water",
+     "Poison"
+    ],
+    "num": 211
+   },
+   "sceptile": {
+    "n": "Sceptile",
+    "t": [
+     "Grass"
+    ],
+    "num": 254
+   },
+   "blaziken": {
+    "n": "Blaziken",
+    "t": [
+     "Fire",
+     "Fighting"
+    ],
+    "num": 257
+   },
+   "swampert": {
+    "n": "Swampert",
+    "t": [
+     "Water",
+     "Ground"
+    ],
+    "num": 260
+   },
+   "mawile": {
+    "n": "Mawile",
+    "t": [
+     "Steel",
+     "Fairy"
+    ],
+    "num": 303
+   },
+   "metagross": {
+    "n": "Metagross",
+    "t": [
+     "Steel",
+     "Psychic"
+    ],
+    "num": 376
+   },
+   "staraptor": {
+    "n": "Staraptor",
+    "t": [
+     "Normal",
+     "Flying"
+    ],
+    "num": 398
+   },
+   "musharna": {
+    "n": "Musharna",
+    "t": [
+     "Psychic"
+    ],
+    "num": 518
+   },
+   "scolipede": {
+    "n": "Scolipede",
+    "t": [
+     "Bug",
+     "Poison"
+    ],
+    "num": 545
+   },
+   "scrafty": {
+    "n": "Scrafty",
+    "t": [
+     "Dark",
+     "Fighting"
+    ],
+    "num": 560
+   },
+   "eelektross": {
+    "n": "Eelektross",
+    "t": [
+     "Electric"
+    ],
+    "num": 604
+   },
+   "pyroar": {
+    "n": "Pyroar",
+    "t": [
+     "Fire",
+     "Normal"
+    ],
+    "num": 668
+   },
+   "malamar": {
+    "n": "Malamar",
+    "t": [
+     "Dark",
+     "Psychic"
+    ],
+    "num": 687
+   },
+   "barbaracle": {
+    "n": "Barbaracle",
+    "t": [
+     "Rock",
+     "Water"
+    ],
+    "num": 689
+   },
+   "dragalge": {
+    "n": "Dragalge",
+    "t": [
+     "Poison",
+     "Dragon"
+    ],
+    "num": 691
+   },
+   "grimmsnarl": {
+    "n": "Grimmsnarl",
+    "t": [
+     "Dark",
+     "Fairy"
+    ],
+    "num": 861
+   },
+   "falinks": {
+    "n": "Falinks",
+    "t": [
+     "Fighting"
+    ],
+    "num": 870
+   },
+   "overqwil": {
+    "n": "Overqwil",
+    "t": [
+     "Dark",
+     "Poison"
+    ],
+    "num": 904
+   },
+   "houndstone": {
+    "n": "Houndstone",
+    "t": [
+     "Ghost"
+    ],
+    "num": 972
+   },
+   "annihilape": {
+    "n": "Annihilape",
+    "t": [
+     "Fighting",
+     "Ghost"
+    ],
+    "num": 979
+   },
+   "gholdengo": {
+    "n": "Gholdengo",
+    "t": [
+     "Steel",
+     "Ghost"
+    ],
+    "num": 1000
+   },
+   "raichumegax": {
+    "n": "Raichu-Mega-X",
+    "t": [
+     "Electric"
+    ],
+    "num": 26,
+    "st": "Raichunite X",
+    "b": "Raichu"
+   },
+   "raichumegay": {
+    "n": "Raichu-Mega-Y",
+    "t": [
+     "Electric"
+    ],
+    "num": 26,
+    "st": "Raichunite Y",
+    "b": "Raichu"
+   },
+   "sceptilemega": {
+    "n": "Sceptile-Mega",
+    "t": [
+     "Grass",
+     "Dragon"
+    ],
+    "num": 254,
+    "st": "Sceptilite",
+    "b": "Sceptile"
+   },
+   "blazikenmega": {
+    "n": "Blaziken-Mega",
+    "t": [
+     "Fire",
+     "Fighting"
+    ],
+    "num": 257,
+    "st": "Blazikenite",
+    "b": "Blaziken"
+   },
+   "swampertmega": {
+    "n": "Swampert-Mega",
+    "t": [
+     "Water",
+     "Ground"
+    ],
+    "num": 260,
+    "st": "Swampertite",
+    "b": "Swampert"
+   },
+   "mawilemega": {
+    "n": "Mawile-Mega",
+    "t": [
+     "Steel",
+     "Fairy"
+    ],
+    "num": 303,
+    "st": "Mawilite",
+    "b": "Mawile"
+   },
+   "metagrossmega": {
+    "n": "Metagross-Mega",
+    "t": [
+     "Steel",
+     "Psychic"
+    ],
+    "num": 376,
+    "st": "Metagrossite",
+    "b": "Metagross"
+   },
+   "staraptormega": {
+    "n": "Staraptor-Mega",
+    "t": [
+     "Fighting",
+     "Flying"
+    ],
+    "num": 398,
+    "st": "Staraptite",
+    "b": "Staraptor"
+   },
+   "scolipedemega": {
+    "n": "Scolipede-Mega",
+    "t": [
+     "Bug",
+     "Poison"
+    ],
+    "num": 545,
+    "st": "Scolipite",
+    "b": "Scolipede"
+   },
+   "scraftymega": {
+    "n": "Scrafty-Mega",
+    "t": [
+     "Dark",
+     "Fighting"
+    ],
+    "num": 560,
+    "st": "Scraftinite",
+    "b": "Scrafty"
+   },
+   "eelektrossmega": {
+    "n": "Eelektross-Mega",
+    "t": [
+     "Electric"
+    ],
+    "num": 604,
+    "st": "Eelektrossite",
+    "b": "Eelektross"
+   },
+   "pyroarmega": {
+    "n": "Pyroar-Mega",
+    "t": [
+     "Fire",
+     "Normal"
+    ],
+    "num": 668,
+    "st": "Pyroarite",
+    "b": "Pyroar"
+   },
+   "malamarmega": {
+    "n": "Malamar-Mega",
+    "t": [
+     "Dark",
+     "Psychic"
+    ],
+    "num": 687,
+    "st": "Malamarite",
+    "b": "Malamar"
+   },
+   "barbaraclemega": {
+    "n": "Barbaracle-Mega",
+    "t": [
+     "Rock",
+     "Fighting"
+    ],
+    "num": 689,
+    "st": "Barbaracite",
+    "b": "Barbaracle"
+   },
+   "dragalgemega": {
+    "n": "Dragalge-Mega",
+    "t": [
+     "Poison",
+     "Dragon"
+    ],
+    "num": 691,
+    "st": "Dragalgite",
+    "b": "Dragalge"
+   },
+   "falinksmega": {
+    "n": "Falinks-Mega",
+    "t": [
+     "Fighting"
+    ],
+    "num": 870,
+    "st": "Falinksite",
+    "b": "Falinks"
+   },
+   "wigglytuff": {
+    "n": "Wigglytuff",
+    "t": [
+     "Normal",
+     "Fairy"
+    ],
+    "num": 40
+   },
+   "persian": {
+    "n": "Persian",
+    "t": [
+     "Normal"
+    ],
+    "num": 53
+   },
+   "persianalola": {
+    "n": "Persian-Alola",
+    "t": [
+     "Dark"
+    ],
+    "num": 53,
+    "b": "Persian"
+   },
+   "farfetchd": {
+    "n": "Farfetch’d",
+    "t": [
+     "Normal",
+     "Flying"
+    ],
+    "num": 83
+   },
+   "mrmime": {
+    "n": "Mr. Mime",
+    "t": [
+     "Psychic",
+     "Fairy"
+    ],
+    "num": 122
+   },
+   "swalot": {
+    "n": "Swalot",
+    "t": [
+     "Poison"
+    ],
+    "num": 317
+   },
+   "salamence": {
+    "n": "Salamence",
+    "t": [
+     "Dragon",
+     "Flying"
+    ],
+    "num": 373
+   },
+   "gogoat": {
+    "n": "Gogoat",
+    "t": [
+     "Grass"
+    ],
+    "num": 673
+   },
+   "golisopod": {
+    "n": "Golisopod",
+    "t": [
+     "Bug",
+     "Water"
+    ],
+    "num": 768
+   },
+   "rillaboom": {
+    "n": "Rillaboom",
+    "t": [
+     "Grass"
+    ],
+    "num": 812
+   },
+   "cinderace": {
+    "n": "Cinderace",
+    "t": [
+     "Fire"
+    ],
+    "num": 815
+   },
+   "inteleon": {
+    "n": "Inteleon",
+    "t": [
+     "Water"
+    ],
+    "num": 818
+   },
+   "thievul": {
+    "n": "Thievul",
+    "t": [
+     "Dark"
+    ],
+    "num": 828
+   },
+   "toxtricity": {
+    "n": "Toxtricity",
+    "t": [
+     "Electric",
+     "Poison"
+    ],
+    "num": 849
+   },
+   "toxtricitylowkey": {
+    "n": "Toxtricity-Low-Key",
+    "t": [
+     "Electric",
+     "Poison"
+    ],
+    "num": 849,
+    "b": "Toxtricity"
+   },
+   "grapploct": {
+    "n": "Grapploct",
+    "t": [
+     "Fighting"
+    ],
+    "num": 853
+   },
+   "perrserker": {
+    "n": "Perrserker",
+    "t": [
+     "Steel"
+    ],
+    "num": 863
+   },
+   "sirfetchd": {
+    "n": "Sirfetch’d",
+    "t": [
+     "Fighting"
+    ],
+    "num": 865
+   },
+   "pincurchin": {
+    "n": "Pincurchin",
+    "t": [
+     "Electric"
+    ],
+    "num": 871
+   },
+   "indeedee": {
+    "n": "Indeedee",
+    "t": [
+     "Psychic",
+     "Normal"
+    ],
+    "num": 876
+   },
+   "indeedeef": {
+    "n": "Indeedee-F",
+    "t": [
+     "Psychic",
+     "Normal"
+    ],
+    "num": 876,
+    "b": "Indeedee"
+   },
+   "pawmot": {
+    "n": "Pawmot",
+    "t": [
+     "Electric",
+     "Fighting"
+    ],
+    "num": 923
+   },
+   "arboliva": {
+    "n": "Arboliva",
+    "t": [
+     "Grass",
+     "Normal"
+    ],
+    "num": 930
+   },
+   "squawkabilly": {
+    "n": "Squawkabilly",
+    "t": [
+     "Normal",
+     "Flying"
+    ],
+    "num": 931
+   },
+   "squawkabillyblue": {
+    "n": "Squawkabilly-Blue",
+    "t": [
+     "Normal",
+     "Flying"
+    ],
+    "num": 931,
+    "b": "Squawkabilly"
+   },
+   "squawkabillyyellow": {
+    "n": "Squawkabilly-Yellow",
+    "t": [
+     "Normal",
+     "Flying"
+    ],
+    "num": 931,
+    "b": "Squawkabilly"
+   },
+   "squawkabillywhite": {
+    "n": "Squawkabilly-White",
+    "t": [
+     "Normal",
+     "Flying"
+    ],
+    "num": 931,
+    "b": "Squawkabilly"
+   },
+   "mabosstiff": {
+    "n": "Mabosstiff",
+    "t": [
+     "Dark"
+    ],
+    "num": 943
+   },
+   "baxcalibur": {
+    "n": "Baxcalibur",
+    "t": [
+     "Dragon",
+     "Ice"
+    ],
+    "num": 998
+   },
+   "absolmegaz": {
+    "n": "Absol-Mega-Z",
+    "t": [
+     "Dark",
+     "Ghost"
+    ],
+    "num": 359,
+    "st": "Absolite Z",
+    "b": "Absol"
+   },
+   "salamencemega": {
+    "n": "Salamence-Mega",
+    "t": [
+     "Dragon",
+     "Flying"
+    ],
+    "num": 373,
+    "st": "Salamencite",
+    "b": "Salamence"
+   },
+   "garchompmegaz": {
+    "n": "Garchomp-Mega-Z",
+    "t": [
+     "Dragon"
+    ],
+    "num": 445,
+    "st": "Garchompite Z",
+    "b": "Garchomp"
+   },
+   "lucariomegaz": {
+    "n": "Lucario-Mega-Z",
+    "t": [
+     "Fighting",
+     "Steel"
+    ],
+    "num": 448,
+    "st": "Lucarionite Z",
+    "b": "Lucario"
+   },
+   "golisopodmega": {
+    "n": "Golisopod-Mega",
+    "t": [
+     "Bug",
+     "Steel"
+    ],
+    "num": 768,
+    "st": "Golisopite",
+    "b": "Golisopod"
+   },
+   "baxcaliburmega": {
+    "n": "Baxcalibur-Mega",
+    "t": [
+     "Dragon",
+     "Ice"
+    ],
+    "num": 998,
+    "st": "Baxcalibrite",
+    "b": "Baxcalibur"
+   },
+   "grumpig": {
+    "n": "Grumpig",
+    "t": [
+     "Psychic"
+    ],
+    "num": 326
+   },
+   "flygon": {
+    "n": "Flygon",
+    "t": [
+     "Ground",
+     "Dragon"
+    ],
+    "num": 330
+   },
+   "zangoose": {
+    "n": "Zangoose",
+    "t": [
+     "Normal"
+    ],
+    "num": 335
+   },
+   "seviper": {
+    "n": "Seviper",
+    "t": [
+     "Poison"
+    ],
+    "num": 336
+   },
+   "kecleon": {
+    "n": "Kecleon",
+    "t": [
+     "Normal"
+    ],
+    "num": 352
+   },
+   "regirock": {
+    "n": "Regirock",
+    "t": [
+     "Rock"
+    ],
+    "num": 377
+   },
+   "regice": {
+    "n": "Regice",
+    "t": [
+     "Ice"
+    ],
+    "num": 378
+   },
+   "registeel": {
+    "n": "Registeel",
+    "t": [
+     "Steel"
+    ],
+    "num": 379
+   },
+   "latias": {
+    "n": "Latias",
+    "t": [
+     "Dragon",
+     "Psychic"
+    ],
+    "num": 380
+   },
+   "latios": {
+    "n": "Latios",
+    "t": [
+     "Dragon",
+     "Psychic"
+    ],
+    "num": 381
+   },
+   "porygonz": {
+    "n": "Porygon-Z",
+    "t": [
+     "Normal"
+    ],
+    "num": 474
+   },
+   "heatran": {
+    "n": "Heatran",
+    "t": [
+     "Fire",
+     "Steel"
+    ],
+    "num": 485
+   },
+   "regigigas": {
+    "n": "Regigigas",
+    "t": [
+     "Normal"
+    ],
+    "num": 486
+   },
+   "cryogonal": {
+    "n": "Cryogonal",
+    "t": [
+     "Ice"
+    ],
+    "num": 615
+   },
+   "cobalion": {
+    "n": "Cobalion",
+    "t": [
+     "Steel",
+     "Fighting"
+    ],
+    "num": 638
+   },
+   "terrakion": {
+    "n": "Terrakion",
+    "t": [
+     "Rock",
+     "Fighting"
+    ],
+    "num": 639
+   },
+   "virizion": {
+    "n": "Virizion",
+    "t": [
+     "Grass",
+     "Fighting"
+    ],
+    "num": 640
+   },
+   "greninjabond": {
+    "n": "Greninja-Bond",
+    "t": [
+     "Water",
+     "Dark"
+    ],
+    "num": 658,
+    "b": "Greninja"
+   },
+   "regieleki": {
+    "n": "Regieleki",
+    "t": [
+     "Electric"
+    ],
+    "num": 894
+   },
+   "regidrago": {
+    "n": "Regidrago",
+    "t": [
+     "Dragon"
+    ],
+    "num": 895
+   },
+   "grafaiai": {
+    "n": "Grafaiai",
+    "t": [
+     "Poison",
+     "Normal"
+    ],
+    "num": 945
+   },
+   "flamigo": {
+    "n": "Flamigo",
+    "t": [
+     "Flying",
+     "Fighting"
+    ],
+    "num": 973
+   },
+   "dondozo": {
+    "n": "Dondozo",
+    "t": [
+     "Water"
+    ],
+    "num": 977
+   },
+   "tatsugiri": {
+    "n": "Tatsugiri",
+    "t": [
+     "Dragon",
+     "Water"
+    ],
+    "num": 978
+   },
+   "tatsugiridroopy": {
+    "n": "Tatsugiri-Droopy",
+    "t": [
+     "Dragon",
+     "Water"
+    ],
+    "num": 978,
+    "b": "Tatsugiri"
+   },
+   "tatsugiristretchy": {
+    "n": "Tatsugiri-Stretchy",
+    "t": [
+     "Dragon",
+     "Water"
+    ],
+    "num": 978,
+    "b": "Tatsugiri"
+   },
+   "latiasmega": {
+    "n": "Latias-Mega",
+    "t": [
+     "Dragon",
+     "Psychic"
+    ],
+    "num": 380,
+    "st": "Latiasite",
+    "b": "Latias"
+   },
+   "latiosmega": {
+    "n": "Latios-Mega",
+    "t": [
+     "Dragon",
+     "Psychic"
+    ],
+    "num": 381,
+    "st": "Latiosite",
+    "b": "Latios"
+   },
+   "heatranmega": {
+    "n": "Heatran-Mega",
+    "t": [
+     "Fire",
+     "Steel"
+    ],
+    "num": 485,
+    "st": "Heatranite",
+    "b": "Heatran"
+   },
+   "tatsugiricurlymega": {
+    "n": "Tatsugiri-Curly-Mega",
+    "t": [
+     "Dragon",
+     "Water"
+    ],
+    "num": 978,
+    "st": "Tatsugirinite",
+    "b": "Tatsugiri"
+   },
+   "tatsugiridroopymega": {
+    "n": "Tatsugiri-Droopy-Mega",
+    "t": [
+     "Dragon",
+     "Water"
+    ],
+    "num": 978,
+    "st": "Tatsugirinite",
+    "b": "Tatsugiri"
+   },
+   "tatsugiristretchymega": {
+    "n": "Tatsugiri-Stretchy-Mega",
+    "t": [
+     "Dragon",
+     "Water"
+    ],
+    "num": 978,
+    "st": "Tatsugirinite",
+    "b": "Tatsugiri"
+   }
+  },
+  "items": {
+   "barbaracite": {
+    "n": "Barbaracite",
+    "d": "If held by a Barbaracle, this item allows it to Mega Evolve in battle."
+   },
+   "bigroot": {
+    "n": "Big Root",
+    "d": "Holder gains 1.3× HP from draining/Aqua Ring/Ingrain/Leech Seed/Strength Sap."
+   },
+   "blazikenite": {
+    "n": "Blazikenite",
+    "d": "If held by a Blaziken, this item allows it to Mega Evolve in battle."
+   },
+   "damprock": {
+    "n": "Damp Rock",
+    "d": "Holder's use of Rain Dance lasts 8 turns instead of 5."
+   },
+   "dragalgite": {
+    "n": "Dragalgite",
+    "d": "If held by a Dragalge, this item allows it to Mega Evolve in battle."
+   },
+   "eelektrossite": {
+    "n": "Eelektrossite",
+    "d": "If held by an Eelektross, this item allows it to Mega Evolve in battle."
+   },
+   "expertbelt": {
+    "n": "Expert Belt",
+    "d": "Holder's attacks that are super effective against the target do 1.2× damage."
+   },
+   "falinksite": {
+    "n": "Falinksite",
+    "d": "If held by a Falinks, this item allows it to Mega Evolve in battle."
+   },
+   "heatrock": {
+    "n": "Heat Rock",
+    "d": "Holder's use of Sunny Day lasts 8 turns instead of 5."
+   },
+   "icyrock": {
+    "n": "Icy Rock",
+    "d": "Holder's use of Snowscape lasts 8 turns instead of 5."
+   },
+   "ironball": {
+    "n": "Iron Ball",
+    "d": "Holder is grounded, Speed halved. If Flying type, takes neutral Ground damage."
+   },
+   "lifeorb": {
+    "n": "Life Orb",
+    "d": "Holder's attacks do 1.3× damage, and it loses 1/10 its max HP after the attack."
+   },
+   "lightclay": {
+    "n": "Light Clay",
+    "d": "Holder's use of Aurora Veil, Light Screen, or Reflect lasts 8 turns instead of 5."
+   },
+   "malamarite": {
+    "n": "Malamarite",
+    "d": "If held by a Malamar, this item allows it to Mega Evolve in battle."
+   },
+   "mawilite": {
+    "n": "Mawilite",
+    "d": "If held by a Mawile, this item allows it to Mega Evolve in battle."
+   },
+   "metagrossite": {
+    "n": "Metagrossite",
+    "d": "If held by a Metagross, this item allows it to Mega Evolve in battle."
+   },
+   "metronome": {
+    "n": "Metronome",
+    "d": "Damage of moves used on consecutive turns is increased. Max 2× after 5 turns."
+   },
+   "muscleband": {
+    "n": "Muscle Band",
+    "d": "Holder's physical attacks have 1.1× power."
+   },
+   "pyroarite": {
+    "n": "Pyroarite",
+    "d": "If held by a Pyroar, this item allows it to Mega Evolve in battle."
+   },
+   "raichunitex": {
+    "n": "Raichunite X",
+    "d": "If held by a Raichu, this item allows it to Mega Evolve into Mega Raichu X in battle."
+   },
+   "raichunitey": {
+    "n": "Raichunite Y",
+    "d": "If held by a Raichu, this item allows it to Mega Evolve into Mega Raichu Y in battle."
+   },
+   "sceptilite": {
+    "n": "Sceptilite",
+    "d": "If held by a Sceptile, this item allows it to Mega Evolve in battle."
+   },
+   "scolipite": {
+    "n": "Scolipite",
+    "d": "If held by a Scolipede, this item allows it to Mega Evolve in battle."
+   },
+   "scraftinite": {
+    "n": "Scraftinite",
+    "d": "If held by a Scrafty, this item allows it to Mega Evolve in battle."
+   },
+   "shedshell": {
+    "n": "Shed Shell",
+    "d": "Holder cannot be prevented from choosing to switch out by any effect."
+   },
+   "smoothrock": {
+    "n": "Smooth Rock",
+    "d": "Holder's use of Sandstorm lasts 8 turns instead of 5."
+   },
+   "staraptite": {
+    "n": "Staraptite",
+    "d": "If held by a Staraptor, this item allows it to Mega Evolve in battle."
+   },
+   "swampertite": {
+    "n": "Swampertite",
+    "d": "If held by a Swampert, this item allows it to Mega Evolve in battle."
+   },
+   "widelens": {
+    "n": "Wide Lens",
+    "d": "The accuracy of attacks by the holder is 1.1×."
+   },
+   "wiseglasses": {
+    "n": "Wise Glasses",
+    "d": "Holder's special attacks have 1.1× power."
+   },
+   "zoomlens": {
+    "n": "Zoom Lens",
+    "d": "The accuracy of attacks by the holder is 1.2× if it moves after its target."
+   },
+   "absolitez": {
+    "n": "Absolite Z",
+    "d": "If held by an Absol, this item allows it to Mega Evolve into Mega Absol Z in battle."
+   },
+   "airballoon": {
+    "n": "Air Balloon",
+    "d": "Holder is immune to Ground-type attacks. Pops when holder is hit."
+   },
+   "baxcalibrite": {
+    "n": "Baxcalibrite",
+    "d": "If held by a Baxcalibur, this item allows it to Mega Evolve in battle."
+   },
+   "bindingband": {
+    "n": "Binding Band",
+    "d": "Holder's partial-trapping moves deal 1/6 max HP per turn instead of 1/8."
+   },
+   "ejectbutton": {
+    "n": "Eject Button",
+    "d": "If holder survives a hit, it immediately switches out to a chosen ally. Single use."
+   },
+   "electricseed": {
+    "n": "Electric Seed",
+    "d": "If the terrain is Electric Terrain, raises holder's Defense by 1 stage. Single use."
+   },
+   "garchompitez": {
+    "n": "Garchompite Z",
+    "d": "If held by a Garchomp, this item allows it to Mega Evolve into Mega Garchomp Z."
+   },
+   "golisopite": {
+    "n": "Golisopite",
+    "d": "If held by a Golisopod, this item allows it to Mega Evolve in battle."
+   },
+   "grassyseed": {
+    "n": "Grassy Seed",
+    "d": "If the terrain is Grassy Terrain, raises holder's Defense by 1 stage. Single use."
+   },
+   "leek": {
+    "n": "Leek",
+    "d": "If held by a Farfetch’d or Sirfetch’d, its critical hit ratio is raised by 2 stages."
+   },
+   "lucarionitez": {
+    "n": "Lucarionite Z",
+    "d": "If held by a Lucario, this item allows it to Mega Evolve into Mega Lucario Z in battle."
+   },
+   "mistyseed": {
+    "n": "Misty Seed",
+    "d": "If the terrain is Misty Terrain, raises holder's Sp. Def by 1 stage. Single use."
+   },
+   "normalgem": {
+    "n": "Normal Gem",
+    "d": "Holder's first successful Normal-type attack will have 1.3× power. Single use."
+   },
+   "psychicseed": {
+    "n": "Psychic Seed",
+    "d": "If the terrain is Psychic Terrain, raises holder's Sp. Def by 1 stage. Single use."
+   },
+   "redcard": {
+    "n": "Red Card",
+    "d": "If holder survives a hit, attacker is forced to switch to a random ally. Single use."
+   },
+   "rockyhelmet": {
+    "n": "Rocky Helmet",
+    "d": "If holder is hit by a contact move, the attacker loses 1/6 of its max HP."
+   },
+   "salamencite": {
+    "n": "Salamencite",
+    "d": "If held by a Salamence, this item allows it to Mega Evolve in battle."
+   },
+   "terrainextender": {
+    "n": "Terrain Extender",
+    "d": "Holder's use of Electric/Grassy/Misty/Psychic Terrain lasts 8 turns instead of 5."
+   },
+   "adrenalineorb": {
+    "n": "Adrenaline Orb",
+    "d": "Raises holder's Speed by 1 stage if it gets affected by Intimidate. Single use."
+   },
+   "assaultvest": {
+    "n": "Assault Vest",
+    "d": "Holder's Sp. Def is 1.5×, but it can only select damaging moves."
+   },
+   "choiceband": {
+    "n": "Choice Band",
+    "d": "Holder's Attack is 1.5×, but it can only select the first move it executes."
+   },
+   "choicespecs": {
+    "n": "Choice Specs",
+    "d": "Holder's Sp. Atk is 1.5×, but it can only select the first move it executes."
+   },
+   "flameorb": {
+    "n": "Flame Orb",
+    "d": "At the end of every turn, this item attempts to burn the holder."
+   },
+   "heatranite": {
+    "n": "Heatranite",
+    "d": "If held by a Heatran, this item allows it to Mega Evolve in battle."
+   },
+   "latiasite": {
+    "n": "Latiasite",
+    "d": "If held by a Latias, this item allows it to Mega Evolve in battle."
+   },
+   "latiosite": {
+    "n": "Latiosite",
+    "d": "If held by a Latios, this item allows it to Mega Evolve in battle."
+   },
+   "mirrorherb": {
+    "n": "Mirror Herb",
+    "d": "When an opposing Pokemon raises a stat stage, the holder copies it. Single use."
+   },
+   "tatsugirinite": {
+    "n": "Tatsugirinite",
+    "d": "If held by a Tatsugiri, this item allows it to Mega Evolve in battle."
+   },
+   "toxicorb": {
+    "n": "Toxic Orb",
+    "d": "At the end of every turn, this item attempts to badly poison the holder."
+   },
+   "weaknesspolicy": {
+    "n": "Weakness Policy",
+    "d": "If holder is hit super effectively, raises Attack, Sp. Atk by 2 stages. Single use."
+   }
+  },
+  "moves": {
+   "barbbarrage": {
+    "n": "Barb Barrage",
+    "t": "Poison",
+    "c": "Physical",
+    "bp": 60,
+    "a": 100,
+    "d": "50% psn. 2× power if target already poisoned."
+   },
+   "makeitrain": {
+    "n": "Make It Rain",
+    "t": "Steel",
+    "c": "Special",
+    "bp": 120,
+    "a": 95,
+    "d": "Lowers the user's Sp. Atk by 2. Hits foe(s)."
+   },
+   "noretreat": {
+    "n": "No Retreat",
+    "t": "Fighting",
+    "c": "Status",
+    "bp": 0,
+    "a": true,
+    "d": "Raises all stats by 1 (not acc/eva). Traps user."
+   },
+   "ragefist": {
+    "n": "Rage Fist",
+    "t": "Ghost",
+    "c": "Physical",
+    "bp": 50,
+    "a": 100,
+    "d": "+50 BP/hit on user. Max 6 hits. Resets on switch-out."
+   },
+   "spiritbreak": {
+    "n": "Spirit Break",
+    "t": "Fairy",
+    "c": "Physical",
+    "bp": 75,
+    "a": 100,
+    "d": "100% chance to lower the target's Sp. Atk by 1."
+   },
+   "topsyturvy": {
+    "n": "Topsy-Turvy",
+    "t": "Dark",
+    "c": "Status",
+    "bp": 0,
+    "a": true,
+    "d": "Inverts the target's stat stages."
+   },
+   "milkdrink": {
+    "n": "Milk Drink",
+    "t": "Normal",
+    "c": "Status",
+    "bp": 0,
+    "a": true,
+    "d": "Heals the user by 50% of its max HP."
+   },
+   "upperhand": {
+    "n": "Upper Hand",
+    "t": "Fighting",
+    "c": "Physical",
+    "bp": 65,
+    "a": 100,
+    "d": "100% flinch. Fails unless target using priority attack."
+   },
+   "doubleshock": {
+    "n": "Double Shock",
+    "t": "Electric",
+    "c": "Physical",
+    "bp": 120,
+    "a": 100,
+    "d": "User's Electric type: typeless; must be Electric."
+   },
+   "revivalblessing": {
+    "n": "Revival Blessing",
+    "t": "Normal",
+    "c": "Status",
+    "bp": 0,
+    "a": true,
+    "d": "Revives a fainted Pokemon to 50% HP."
+   },
+   "stealthrock": {
+    "n": "Stealth Rock",
+    "t": "Rock",
+    "c": "Status",
+    "bp": 0,
+    "a": true,
+    "d": "Hurts foes on switch-in. Factors Rock weakness."
+   },
+   "thief": {
+    "n": "Thief",
+    "t": "Dark",
+    "c": "Physical",
+    "bp": 60,
+    "a": 100,
+    "d": "If the user has no item, it steals the target's."
+   },
+   "charge": {
+    "n": "Charge",
+    "t": "Electric",
+    "c": "Status",
+    "bp": 0,
+    "a": true,
+    "d": "+1 SpD, user's next Electric move 2× power."
+   },
+   "chargebeam": {
+    "n": "Charge Beam",
+    "t": "Electric",
+    "c": "Special",
+    "bp": 50,
+    "a": 90,
+    "d": "70% chance to raise the user's Sp. Atk by 1."
+   },
+   "confuseray": {
+    "n": "Confuse Ray",
+    "t": "Ghost",
+    "c": "Status",
+    "bp": 0,
+    "a": 100,
+    "d": "Confuses the target."
+   },
+   "darkpulse": {
+    "n": "Dark Pulse",
+    "t": "Dark",
+    "c": "Special",
+    "bp": 80,
+    "a": 100,
+    "d": "20% chance to make the target flinch."
+   },
+   "discharge": {
+    "n": "Discharge",
+    "t": "Electric",
+    "c": "Special",
+    "bp": 80,
+    "a": 100,
+    "d": "30% chance to paralyze adjacent Pokemon."
+   },
+   "doubleteam": {
+    "n": "Double Team",
+    "t": "Normal",
+    "c": "Status",
+    "bp": 0,
+    "a": true,
+    "d": "Raises the user's evasiveness by 1."
+   },
+   "eerieimpulse": {
+    "n": "Eerie Impulse",
+    "t": "Electric",
+    "c": "Status",
+    "bp": 0,
+    "a": 100,
+    "d": "Lowers the target's Sp. Atk by 2."
+   },
+   "electricterrain": {
+    "n": "Electric Terrain",
+    "t": "Electric",
+    "c": "Status",
+    "bp": 0,
+    "a": true,
+    "d": "5 turns. Grounded: +Electric power, can't sleep."
+   },
+   "electroball": {
+    "n": "Electro Ball",
+    "t": "Electric",
+    "c": "Special",
+    "bp": 0,
+    "a": 100,
+    "d": "More power the faster the user is than the target."
+   },
+   "electroweb": {
+    "n": "Electroweb",
+    "t": "Electric",
+    "c": "Special",
+    "bp": 55,
+    "a": 95,
+    "d": "100% chance to lower the foe(s) Speed by 1."
+   },
+   "endure": {
+    "n": "Endure",
+    "t": "Normal",
+    "c": "Status",
+    "bp": 0,
+    "a": true,
+    "d": "User survives attacks this turn with at least 1 HP."
+   },
+   "facade": {
+    "n": "Facade",
+    "t": "Normal",
+    "c": "Physical",
+    "bp": 70,
+    "a": 100,
+    "d": "Power doubles if user is burn/poison/paralyzed."
+   },
+   "foulplay": {
+    "n": "Foul Play",
+    "t": "Dark",
+    "c": "Physical",
+    "bp": 95,
+    "a": 100,
+    "d": "Uses target's Attack stat in damage calculation."
+   },
+   "helpinghand": {
+    "n": "Helping Hand",
+    "t": "Normal",
+    "c": "Status",
+    "bp": 0,
+    "a": true,
+    "d": "One adjacent ally's move power is 1.5× this turn."
+   },
+   "hex": {
+    "n": "Hex",
+    "t": "Ghost",
+    "c": "Special",
+    "bp": 65,
+    "a": 100,
+    "d": "Power doubles if the target has a status ailment."
+   },
+   "hypervoice": {
+    "n": "Hyper Voice",
+    "t": "Normal",
+    "c": "Special",
+    "bp": 90,
+    "a": 100,
+    "d": "No additional effect. Hits adjacent foes."
+   },
+   "lightscreen": {
+    "n": "Light Screen",
+    "t": "Psychic",
+    "c": "Status",
+    "bp": 0,
+    "a": true,
+    "d": "For 5 turns, special damage to allies is halved."
+   },
+   "nastyplot": {
+    "n": "Nasty Plot",
+    "t": "Dark",
+    "c": "Status",
+    "bp": 0,
+    "a": true,
+    "d": "Raises the user's Sp. Atk by 2."
+   },
+   "nightshade": {
+    "n": "Night Shade",
+    "t": "Ghost",
+    "c": "Special",
+    "bp": 0,
+    "a": 100,
+    "d": "Does damage equal to the user's level."
+   },
+   "painsplit": {
+    "n": "Pain Split",
+    "t": "Normal",
+    "c": "Status",
+    "bp": 0,
+    "a": true,
+    "d": "Shares HP of user and target equally."
+   },
+   "poltergeist": {
+    "n": "Poltergeist",
+    "t": "Ghost",
+    "c": "Physical",
+    "bp": 110,
+    "a": 90,
+    "d": "Fails if the target has no held item."
+   },
+   "protect": {
+    "n": "Protect",
+    "t": "Normal",
+    "c": "Status",
+    "bp": 0,
+    "a": true,
+    "d": "Prevents moves from affecting the user this turn."
+   },
+   "raindance": {
+    "n": "Rain Dance",
+    "t": "Water",
+    "c": "Status",
+    "bp": 0,
+    "a": true,
+    "d": "For 5 turns, heavy rain powers Water moves."
+   },
+   "reflect": {
+    "n": "Reflect",
+    "t": "Psychic",
+    "c": "Status",
+    "bp": 0,
+    "a": true,
+    "d": "For 5 turns, physical damage to allies is halved."
+   },
+   "rest": {
+    "n": "Rest",
+    "t": "Psychic",
+    "c": "Status",
+    "bp": 0,
+    "a": true,
+    "d": "User sleeps 2 turns and restores HP and status."
+   },
+   "risingvoltage": {
+    "n": "Rising Voltage",
+    "t": "Electric",
+    "c": "Special",
+    "bp": 70,
+    "a": 100,
+    "d": "2× power if target is grounded in Electric Terrain."
+   },
+   "round": {
+    "n": "Round",
+    "t": "Normal",
+    "c": "Special",
+    "bp": 60,
+    "a": 100,
+    "d": "Power doubles if others used Round this turn."
+   },
+   "shadowball": {
+    "n": "Shadow Ball",
+    "t": "Ghost",
+    "c": "Special",
+    "bp": 80,
+    "a": 100,
+    "d": "20% chance to lower the target's Sp. Def by 1."
+   },
+   "sleeptalk": {
+    "n": "Sleep Talk",
+    "t": "Normal",
+    "c": "Status",
+    "bp": 0,
+    "a": true,
+    "d": "User must be asleep. Uses another known move."
+   },
+   "snore": {
+    "n": "Snore",
+    "t": "Normal",
+    "c": "Special",
+    "bp": 50,
+    "a": 100,
+    "d": "User must be asleep. 30% chance to flinch target."
+   },
+   "spite": {
+    "n": "Spite",
+    "t": "Ghost",
+    "c": "Status",
+    "bp": 0,
+    "a": 100,
+    "d": "Lowers the PP of the target's last move by 4."
+   },
+   "storedpower": {
+    "n": "Stored Power",
+    "t": "Psychic",
+    "c": "Special",
+    "bp": 20,
+    "a": 100,
+    "d": " + 20 power for each of the user's stat boosts."
+   },
+   "substitute": {
+    "n": "Substitute",
+    "t": "Normal",
+    "c": "Status",
+    "bp": 0,
+    "a": true,
+    "d": "User takes 1/4 its max HP to put in a substitute."
+   },
+   "sunnyday": {
+    "n": "Sunny Day",
+    "t": "Fire",
+    "c": "Status",
+    "bp": 0,
+    "a": true,
+    "d": "For 5 turns, intense sunlight powers Fire moves."
+   },
+   "thunder": {
+    "n": "Thunder",
+    "t": "Electric",
+    "c": "Special",
+    "bp": 110,
+    "a": 70,
+    "d": "30% chance to paralyze. Can't miss in rain."
+   },
+   "thunderbolt": {
+    "n": "Thunderbolt",
+    "t": "Electric",
+    "c": "Special",
+    "bp": 90,
+    "a": 100,
+    "d": "10% chance to paralyze the target."
+   },
+   "thunderwave": {
+    "n": "Thunder Wave",
+    "t": "Electric",
+    "c": "Status",
+    "bp": 0,
+    "a": 90,
+    "d": "Paralyzes the target."
+   },
+   "trick": {
+    "n": "Trick",
+    "t": "Psychic",
+    "c": "Status",
+    "bp": 0,
+    "a": 100,
+    "d": "User switches its held item with the target's."
+   },
+   "uproar": {
+    "n": "Uproar",
+    "t": "Normal",
+    "c": "Special",
+    "bp": 90,
+    "a": 100,
+    "d": "Lasts 3 turns. Active Pokemon cannot fall asleep."
+   },
+   "voltswitch": {
+    "n": "Volt Switch",
+    "t": "Electric",
+    "c": "Special",
+    "bp": 70,
+    "a": 100,
+    "d": "User switches out after damaging the target."
+   },
+   "willowisp": {
+    "n": "Will-O-Wisp",
+    "t": "Fire",
+    "c": "Status",
+    "bp": 0,
+    "a": 85,
+    "d": "Burns the target."
+   },
+   "courtchange": {
+    "n": "Court Change",
+    "t": "Normal",
+    "c": "Status",
+    "bp": 0,
+    "a": 100,
+    "d": "Swaps user's field effects with the opposing side."
+   },
+   "drumbeating": {
+    "n": "Drum Beating",
+    "t": "Grass",
+    "c": "Physical",
+    "bp": 80,
+    "a": 100,
+    "d": "100% chance to lower the target's Speed by 1."
+   },
+   "glaiverush": {
+    "n": "Glaive Rush",
+    "t": "Dragon",
+    "c": "Physical",
+    "bp": 120,
+    "a": 100,
+    "d": "User takes sure-hit 2× damage until its next turn."
+   },
+   "jawlock": {
+    "n": "Jaw Lock",
+    "t": "Dark",
+    "c": "Physical",
+    "bp": 80,
+    "a": 100,
+    "d": "Prevents both user and target from switching out."
+   },
+   "octolock": {
+    "n": "Octolock",
+    "t": "Fighting",
+    "c": "Status",
+    "bp": 0,
+    "a": 100,
+    "d": "Traps target, lowers Def and SpD by 1 each turn."
+   },
+   "overdrive": {
+    "n": "Overdrive",
+    "t": "Electric",
+    "c": "Special",
+    "bp": 80,
+    "a": 100,
+    "d": "No additional effect. Hits foe(s)."
+   },
+   "pyroball": {
+    "n": "Pyro Ball",
+    "t": "Fire",
+    "c": "Physical",
+    "bp": 120,
+    "a": 90,
+    "d": "10% chance to burn the target. Thaws user."
+   },
+   "shiftgear": {
+    "n": "Shift Gear",
+    "t": "Steel",
+    "c": "Status",
+    "bp": 0,
+    "a": true,
+    "d": "Raises the user's Speed by 2 and Attack by 1."
+   },
+   "slash": {
+    "n": "Slash",
+    "t": "Normal",
+    "c": "Physical",
+    "bp": 80,
+    "a": 100,
+    "d": "High critical hit ratio."
+   },
+   "snipeshot": {
+    "n": "Snipe Shot",
+    "t": "Water",
+    "c": "Special",
+    "bp": 85,
+    "a": 100,
+    "d": "High critical hit ratio. Cannot be redirected."
+   },
+   "zingzap": {
+    "n": "Zing Zap",
+    "t": "Electric",
+    "c": "Physical",
+    "bp": 80,
+    "a": 100,
+    "d": "30% chance to make the target flinch."
+   },
+   "strengthsap": {
+    "n": "Strength Sap",
+    "t": "Grass",
+    "c": "Status",
+    "bp": 0,
+    "a": 100,
+    "d": "User heals HP=target's Atk stat. Lowers Atk by 1."
+   },
+   "wish": {
+    "n": "Wish",
+    "t": "Normal",
+    "c": "Status",
+    "bp": 0,
+    "a": true,
+    "d": "Next turn, 50% of the user's max HP is restored."
+   },
+   "meteorassault": {
+    "n": "Meteor Assault",
+    "t": "Fighting",
+    "c": "Physical",
+    "bp": 170,
+    "a": 100,
+    "d": "User cannot move next turn."
+   },
+   "pound": {
+    "n": "Pound",
+    "t": "Normal",
+    "c": "Physical",
+    "bp": 40,
+    "a": 100,
+    "d": "No additional effect."
+   },
+   "metalburst": {
+    "n": "Metal Burst",
+    "t": "Steel",
+    "c": "Physical",
+    "bp": 0,
+    "a": 100,
+    "d": "If hit by an attack, returns 1.5× damage."
+   },
+   "mirrorcoat": {
+    "n": "Mirror Coat",
+    "t": "Psychic",
+    "c": "Special",
+    "bp": 0,
+    "a": 100,
+    "d": "If hit by special attack, returns double damage."
+   },
+   "conversion": {
+    "n": "Conversion",
+    "t": "Normal",
+    "c": "Status",
+    "bp": 0,
+    "a": true,
+    "d": "Changes user's type to match its first move."
+   },
+   "conversion2": {
+    "n": "Conversion 2",
+    "t": "Normal",
+    "c": "Status",
+    "bp": 0,
+    "a": true,
+    "d": "Changes user's type to resist target's last move."
+   },
+   "crushgrip": {
+    "n": "Crush Grip",
+    "t": "Normal",
+    "c": "Physical",
+    "bp": 0,
+    "a": 100,
+    "d": "More power the more HP the target has left."
+   },
+   "doodle": {
+    "n": "Doodle",
+    "t": "Normal",
+    "c": "Status",
+    "bp": 0,
+    "a": 100,
+    "d": "User and ally's Abilities become target's Ability."
+   },
+   "dragonenergy": {
+    "n": "Dragon Energy",
+    "t": "Dragon",
+    "c": "Special",
+    "bp": 150,
+    "a": 100,
+    "d": "Less power as user's HP decreases. Hits foe(s)."
+   },
+   "lusterpurge": {
+    "n": "Luster Purge",
+    "t": "Psychic",
+    "c": "Special",
+    "bp": 95,
+    "a": 100,
+    "d": "50% chance to lower the target's Sp. Def by 1."
+   },
+   "magmastorm": {
+    "n": "Magma Storm",
+    "t": "Fire",
+    "c": "Special",
+    "bp": 100,
+    "a": 75,
+    "d": "Traps and damages the target for 4-5 turns."
+   },
+   "mistball": {
+    "n": "Mist Ball",
+    "t": "Psychic",
+    "c": "Special",
+    "bp": 95,
+    "a": 100,
+    "d": "50% chance to lower the target's Sp. Atk by 1."
+   },
+   "orderup": {
+    "n": "Order Up",
+    "t": "Dragon",
+    "c": "Physical",
+    "bp": 80,
+    "a": 100,
+    "d": "Curly|Droopy|Stretchy eaten: +1 Atk|Def|Spe."
+   },
+   "thundercage": {
+    "n": "Thunder Cage",
+    "t": "Electric",
+    "c": "Special",
+    "bp": 80,
+    "a": 90,
+    "d": "Traps and damages the target for 4-5 turns."
+   },
+   "frostbreath": {
+    "n": "Frost Breath",
+    "t": "Ice",
+    "c": "Special",
+    "bp": 60,
+    "a": 100,
+    "d": "Always results in a critical hit."
+   },
+   "metalsound": {
+    "n": "Metal Sound",
+    "t": "Steel",
+    "c": "Status",
+    "bp": 0,
+    "a": 100,
+    "d": "Lowers the target's Sp. Def by 2."
+   },
+   "rockslide": {
+    "n": "Rock Slide",
+    "t": "Rock",
+    "c": "Physical",
+    "bp": 75,
+    "a": 95,
+    "d": "20% chance to make the foe(s) flinch."
+   },
+   "screech": {
+    "n": "Screech",
+    "t": "Normal",
+    "c": "Status",
+    "bp": 0,
+    "a": 100,
+    "d": "Lowers the target's Defense by 2."
+   },
+   "steelwing": {
+    "n": "Steel Wing",
+    "t": "Steel",
+    "c": "Physical",
+    "bp": 70,
+    "a": 100,
+    "d": "10% chance to raise the user's Defense by 1."
+   },
+   "roost": {
+    "n": "Roost",
+    "t": "Flying",
+    "c": "Status",
+    "bp": 0,
+    "a": true,
+    "d": "Heals 50% HP. Flying-type removed 'til turn ends."
+   },
+   "psychup": {
+    "n": "Psych Up",
+    "t": "Normal",
+    "c": "Status",
+    "bp": 0,
+    "a": true,
+    "d": "Copies the target's current stat stages."
+   },
+   "playrough": {
+    "n": "Play Rough",
+    "t": "Fairy",
+    "c": "Physical",
+    "bp": 90,
+    "a": 90,
+    "d": "10% chance to lower the target's Attack by 1."
+   },
+   "wonderroom": {
+    "n": "Wonder Room",
+    "t": "Psychic",
+    "c": "Status",
+    "bp": 0,
+    "a": true,
+    "d": "For 5 turns, all Defense and Sp. Def stats switch."
+   },
+   "slackoff": {
+    "n": "Slack Off",
+    "t": "Normal",
+    "c": "Status",
+    "bp": 0,
+    "a": true,
+    "d": "Heals the user by 50% of its max HP."
+   },
+   "tailwind": {
+    "n": "Tailwind",
+    "t": "Flying",
+    "c": "Status",
+    "bp": 0,
+    "a": true,
+    "d": "For 4 turns, allies' Speed is doubled."
+   }
+  },
+  "abilities": {
+   "eelevate": {
+    "n": "Eelevate",
+    "d": "This Pokemon is immune to Ground; +1 to highest stat if it KOes another Pokemon."
+   },
+   "firemane": {
+    "n": "Fire Mane",
+    "d": "This Pokemon's offensive stat is multiplied by 1.5 while using a Fire-type attack."
+   },
+   "stalwart": {
+    "n": "Stalwart",
+    "d": "This Pokemon's moves ignore substitutes and cannot be redirected by any effect."
+   },
+   "toxicboost": {
+    "n": "Toxic Boost",
+    "d": "While this Pokemon is poisoned, its physical attacks have 2× power."
+   },
+   "flashfire": {
+    "n": "Flash Fire",
+    "d": "This Pokemon's Fire attacks do 1.5× damage if hit by one Fire move; Fire immunity."
+   }
+  }
+ }
+}

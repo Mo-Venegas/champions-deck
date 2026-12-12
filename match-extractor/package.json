@@ -1,0 +1,19 @@
+{
+  "name": "champions-match-extract",
+  "version": "1.3.2",
+  "private": true,
+  "description": "Turns Pok\u00e9mon Champions screen recordings, screenshots and Showdown replays into a full game log, a Champions Deck battle record and a Showdown replay. Runs locally, no LLM.",
+  "scripts": {
+    "setup": "npm install && node tools/build-lexicon.js && node tools/fetch-champions-icons.js && node tools/fetch-sprites.js",
+    "lexicon": "node tools/build-lexicon.js",
+    "icons": "node tools/fetch-champions-icons.js",
+    "sprites": "node tools/fetch-sprites.js",
+    "start": "node server.js",
+    "test": "node test/run.js"
+  },
+  "dependencies": {
+    "@tesseract.js-data/eng": "^1.0.0",
+    "mp4box": "^2.4.1",
+    "tesseract.js": "^7.0.0"
+  }
+}

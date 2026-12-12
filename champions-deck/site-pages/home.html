@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Champions Hub</title>
+<meta name="theme-color" content="#091116">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Cpolygon points='256,56 429.2,156 429.2,356 256,456 82.8,356 82.8,156' fill='%230b1f33'/%3E%3Cpolyline points='429.2,156 256,56 82.8,156 82.8,356 256,456 429.2,356' fill='none' stroke='%2318b4c4' stroke-width='30'/%3E%3Cpolygon points='256,158.6 346.4,220.5 346.4,291.5 256,351.1' fill='%23f2b538'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="/site.css">
+<script src="/cdtheme.js"></script>
+<script>/* 6.9.0: the suite's Theme (pokemon/shared/CDTheme.js, copied here by the deploy) */ CDTheme.init('hub');</script>
+<style>
+/* Champions Hub (2026-12-05; 2026-12-06 the owner: "call it Champions Hub for now", "the mobile version isn't its own app
+   ... it shouldn't have its own card, I was thinking 3 tall cards side by side").
+   One card per app, all built the same way: a coloured band with the name, the app's pages to flip through, what it
+   does, and the ways in at the bottom. Each app keeps one hue (Deck teal, Meta violet, Extract gold).
+   7.6.0 (the owner, 2026-12-07): "make the sections wider and the pictures a bit shorter so you can get full pictures in there,
+   and you can give them show-on-hover arrows on each side to flip through pictures so they can each start on their home
+   page and go page by page. And can you try to size it so that the page doesn't have a scroll". So: the page uses the
+   window's width, the pictures are whole 16:9 screenshots (shorter on short windows, never cropped) and nothing
+   below them grows the page past the window. */
+html, body { height: 100%; }
+body { overflow-y: auto; }
+main.home { max-width: 2000px; min-height: 100%; display: flex; flex-direction: column; padding: 18px 32px 14px; }
+.homeHead { display: flex; align-items: center; gap: 14px; }
+.homeHead .mark { flex: 0 0 auto; width: 42px; height: 42px; background: center/contain no-repeat url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Cpolygon points='256,56 429.2,156 429.2,356 256,456 82.8,356 82.8,156' fill='%230b1f33'/%3E%3Cpolyline points='429.2,156 256,56 82.8,156 82.8,356 256,456 429.2,356' fill='none' stroke='%2318b4c4' stroke-width='30'/%3E%3Cpolygon points='256,158.6 346.4,220.5 346.4,291.5 256,351.1' fill='%23f2b538'/%3E%3C/svg%3E"); }
+.homeHead h1 { margin: 0; font-size: 1.9rem; line-height: 1.1; }
+.homeHead p { margin: 0; color: var(--muted); font-size: .95rem; }
+.hubTheme { margin-left: auto; }
+.hubTheme .btn { cursor: pointer; font: inherit; font-weight: 700; font-size: .92rem; }
+.news { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; margin: 14px 0 0; padding: 0; border: 1px solid #5a4a26;
+  border-radius: 8px; background: #1d1f1c; overflow: hidden; }
+.news .tag { align-self: stretch; display: flex; align-items: center; padding: 7px 14px; background: #3d3320; font: 700 .8rem 'Plus Jakarta Sans', system-ui;
+  letter-spacing: .06em; text-transform: uppercase; color: #f0cf8a; }
+.news b { font-family: 'Baloo 2', system-ui, sans-serif; color: #e2b04f; font-size: 1.05rem; }
+.news span.what { color: var(--muted); font-size: .95rem; }
+.news a { margin-left: auto; margin-right: 14px; font-weight: 600; }
+.news:empty { display: none; }
+.cards { flex: 0 0 auto; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 22px; margin: 16px 0 16px; align-items: stretch; }
+.card { --hue: #38b8c7; display: flex; flex-direction: column; border: 1px solid #2a3c49; border-radius: 8px; background: #14222c;
+  overflow: hidden; box-shadow: 0 1px 0 rgba(255,255,255,.04) inset, 0 8px 24px rgba(0,0,0,.28); }
+.card.meta { --hue: #8b7cf0; } .card.extract { --hue: #e2b04f; }
+/* Classic: the band is the section's colour, darker under the name (the apps' Classic headers) */
+.band { display: flex; align-items: center; gap: 10px; padding: 8px 12px; min-height: 44px;
+  background: linear-gradient(90deg, color-mix(in srgb, var(--hue) 30%, #14222c), color-mix(in srgb, var(--hue) 38%, #14222c) 40%, color-mix(in srgb, var(--hue) 58%, #14222c)); }
+.band .name { color: #fff; font: 700 1.2rem/1.2 'Baloo 2', system-ui, sans-serif; text-decoration: none; text-shadow: 0 1px 2px rgba(0,0,0,.35); }
+.band .where { margin-left: auto; font-size: .78rem; font-weight: 600; color: #08121a; background: rgba(255,255,255,.78); border-radius: 4px; padding: 1px 8px; }
+/* the pictures: one per page of the app, Home first; arrows show on hover (always on touch screens) */
+.shot { position: relative; aspect-ratio: 16 / 9; max-height: var(--shotMax, none); background: #05090c; border-bottom: 1px solid #2a3c49; overflow: hidden; }
+.shot a.open { position: absolute; inset: 0; }
+.shot img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; opacity: 0; transition: opacity .25s; }
+.shot img.on { opacity: 1; }
+.shot .phone { position: absolute; right: 14px; bottom: -1px; width: 22%; aspect-ratio: 390 / 640; background: #05090c center top / cover no-repeat;
+  border: 2px solid #3a5060; border-bottom: 0; border-radius: 10px 10px 0 0; box-shadow: -8px -4px 24px rgba(0,0,0,.55); transition: opacity .25s; pointer-events: none; }
+.shot:not(.first) .phone { opacity: 0; }
+.shot .arw { position: absolute; top: 50%; translate: 0 -50%; width: 40px; height: 64px; border: 0; border-radius: 8px; cursor: pointer;
+  background: rgba(5,9,12,.72); color: #fff; font: 700 1.6rem/1 system-ui; opacity: 0; transition: opacity .15s, background .15s; z-index: 2; }
+.shot .arw.l { left: 8px; } .shot .arw.r { right: 8px; }
+.shot:hover .arw, .shot .arw:focus-visible { opacity: 1; }
+.shot .arw:hover { background: color-mix(in srgb, var(--hue) 70%, #05090c); }
+.shot .arw:focus-visible { outline: 2px solid var(--hue); outline-offset: 2px; }
+.shot .cap { position: absolute; left: 10px; bottom: 10px; z-index: 2; display: flex; align-items: center; gap: 8px; padding: 3px 10px; border-radius: 5px;
+  background: rgba(5,9,12,.78); color: #fff; font-size: .82rem; font-weight: 700; pointer-events: none; }
+.shot .cap i { display: inline-flex; gap: 4px; } .shot .cap i b { width: 6px; height: 6px; border-radius: 50%; background: rgba(255,255,255,.35); }
+.shot .cap i b.on { background: var(--hue); }
+@media (hover: none) { .shot .arw { opacity: .85; } }
+.body { flex: 1; padding: 14px 18px 4px; min-height: 0; display: flex; flex-direction: column; gap: 8px; }
+.body p { margin: 0; color: var(--text); font-size: 1rem; font-weight: 600; }
+.body ul { margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 5px; font-size: .9rem; color: var(--muted); }
+.body li { margin: 0; padding-left: 16px; position: relative; line-height: 1.4; }
+.body li::before { content: ''; position: absolute; left: 2px; top: .6em; width: 6px; height: 6px; border-radius: 2px; background: var(--hue); }
+.ways { display: flex; gap: 8px; flex-wrap: wrap; padding: 12px 18px 16px; }
+.btn { display: inline-flex; align-items: center; gap: 6px; padding: 8px 14px; border-radius: 5px; font-weight: 700; font-size: .92rem; text-decoration: none;
+  border: 1px solid #3a5060; background: #1b2e3b; color: var(--text); }
+.btn.go { background: var(--hue); border-color: var(--hue); color: #08121a; }
+.btn:hover { filter: brightness(1.12); }
+.foot { margin-top: auto; display: flex; gap: 18px; flex-wrap: wrap; font-size: .85rem; color: var(--muted); border-top: 1px solid var(--line); padding-top: 10px; }
+@media (max-width: 980px) { .cards { grid-template-columns: 1fr; max-width: 620px; } .homeHead h1 { font-size: 1.6rem; } .homeHead p { display: none; } .news { gap: 6px 12px; } .news .what { padding: 0 14px; } .news a { margin: 0 14px 12px; } }
+</style>
+</head>
+<body>
+<main class="home">
+<div class="homeHead"><span class="mark" aria-hidden="true"></span><div><h1>Champions Hub</h1><p>Free fan tools for Pokémon Champions. Everything runs in your browser; your data stays on your device or in your own Google Drive.</p></div><span class="hubTheme" id="hubTheme"></span></div>
+
+<div class="news" id="news"></div>
+
+<div class="cards">
+<article class="card deck">
+  <div class="band"><a class="name" href="/">Champions Deck</a><span class="where">Team builder</span></div>
+  <div class="shot" data-app="deck" data-href="/"><span class="phone" style="background-image:url(/home-mobile.jpg)"></span></div>
+  <div class="body"><p>Build and test teams with the Pokémon you own.</p>
+  <ul><li>Boxes, builds and saved teams, with every move, item and ability explained</li><li>Type coverage, speed tiers and a damage calculator with Champions rules</li><li>Battles: your results by team, opponent and lead</li><li>On a phone: a browser for Pokémon, moves, items and the meta, with your team in a drawer, on the same Google Drive saves</li></ul></div>
+  <div class="ways"><a class="btn go" href="/">Open the Deck</a><a class="btn" href="/mobile">Phone version</a></div>
+</article>
+<article class="card meta">
+  <div class="band"><a class="name" href="/meta">Champions Meta</a><span class="where">Meta analyzer</span></div>
+  <div class="shot" data-app="meta" data-href="/meta"></div>
+  <div class="body"><p>What the top players bring, and why it works.</p>
+  <ul><li>Usage, win rates and partners from thousands of tournament teams</li><li>Counters and team plans; send any team to the Deck in one click</li><li>Formats: what every regulation and update added and changed</li></ul></div>
+  <div class="ways"><a class="btn go" href="/meta">Open Meta</a><a class="btn" href="/meta#/formats">Formats</a></div>
+</article>
+<article class="card extract">
+  <div class="band"><a class="name" href="/extract/">Match Extract</a><span class="where">Recordings into records</span></div>
+  <div class="shot" data-app="extract" data-href="/extract/"></div>
+  <div class="body"><p>Turn your game recordings and Showdown replays into game logs.</p>
+  <ul><li>Reads teams, leads and results from a video, right in the browser</li><li>Records land in the Deck's Battles</li><li>For long recordings there is also a Windows app, a download on the Deck's Data page</li></ul></div>
+  <div class="ways"><a class="btn go" href="/extract/">Open Extract</a></div>
+</article>
+</div>
+
+<div class="foot"><a href="/about">About and credits</a><a href="/privacy">Privacy</a><a href="/data/champions-latest.json">Data pack (JSON)</a><span>Unofficial fan tools, not affiliated with Nintendo, Creatures, Game Freak or The Pokémon Company.</span></div>
+</main>
+<script>
+/* 7.6.0: each app's pages, Home first (pictures made by the release from the built apps: hub-<app>-<n>.jpg) */
+const HUB_SHOTS = {
+  deck: ['Home', 'Pool Lens', 'Box', 'Collection', 'Team Builder', 'Stat Chart', 'Data'],
+  meta: ['Overview', 'Pokémon', 'Strategies', 'Counter', 'Formats'],
+  extract: ['New Game', 'All Games', 'Settings']
+};
+for (const el of document.querySelectorAll('.shot[data-app]')) {
+  const app = el.dataset.app, names = HUB_SHOTS[app], open = document.createElement('a');
+  open.className = 'open'; open.href = el.dataset.href;   /* 2026-12-11 (the owner): apps open in this tab; Ctrl or middle click for a new one */
+  open.setAttribute('aria-label', 'Open ' + el.closest('.card').querySelector('.name').textContent);
+  open.innerHTML = names.map((n, i) => `<img src="/hub-${app}-${i + 1}.jpg" alt="${n}" ${i ? 'loading="lazy"' : ''} class="${i ? '' : 'on'}">`).join('');
+  el.prepend(open);
+  el.insertAdjacentHTML('beforeend', `<button class="arw l" type="button" aria-label="Previous page">‹</button><button class="arw r" type="button" aria-label="Next page">›</button><span class="cap"><span class="nm">${names[0]}</span><i>${names.map((n, i) => `<b class="${i ? '' : 'on'}"></b>`).join('')}</i></span>`);
+  el.classList.add('first');
+  let at = 0; const imgs = open.querySelectorAll('img'), dots = el.querySelectorAll('.cap i b');
+  const go = d => { at = (at + d + names.length) % names.length;
+    imgs.forEach((im, i) => { im.classList.toggle('on', i === at); if (Math.abs(i - at) <= 1) im.loading = 'eager'; });
+    dots.forEach((b, i) => b.classList.toggle('on', i === at)); el.querySelector('.nm').textContent = names[at]; el.classList.toggle('first', at === 0); };
+  el.querySelector('.arw.l').onclick = () => go(-1); el.querySelector('.arw.r').onclick = () => go(1);
+  el.addEventListener('keydown', e => { if (e.key === 'ArrowLeft') { go(-1); e.preventDefault(); } if (e.key === 'ArrowRight') { go(1); e.preventDefault(); } });
+}
+/* no page scroll: the pictures give up height on short windows (letterboxed, never cropped) */
+const fit = () => { document.documentElement.style.removeProperty('--shotMax'); const over = document.documentElement.scrollHeight - innerHeight;
+  if (over > 0) { const s = document.querySelector('.shot'); document.documentElement.style.setProperty('--shotMax', Math.max(160, s.offsetHeight - over - 1) + 'px'); } };
+addEventListener('resize', fit); addEventListener('load', fit); fit();
+document.getElementById('hubTheme').innerHTML = CDTheme.button('btn', false);
+/* The newest regulation, from the data pack's format history (the same file Meta's Formats page reads) */
+fetch('/data/formats-history.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : null).then(h => {
+  if (!h || !h.regs || !h.regs.length) return;
+  const r = h.regs[h.regs.length - 1], u = r.updates[r.updates.length - 1], c = u.changes;
+  const d = new Date(u.date + 'T12:00:00Z').toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' });
+  const bits = [c.species.added.length && `${c.species.added.length} new Pokémon`, c.megas.added.length && `${c.megas.added.length} new Megas`,
+    c.items.added.length && `${c.items.added.length} new items`, (c.moves.changed.length + c.abilities.changed.length) && `${c.moves.changed.length + c.abilities.changed.length} balance changes`].filter(Boolean);
+  const n = document.getElementById('news');
+  n.innerHTML = `<span class="tag">Newest</span><b>${r.name}</b><span class="what">${u.name} · ${d} · ${bits.join(', ')}</span><a href="/meta#/formats">See what changed ›</a>`;
+  fit();
+}).catch(() => {});
+</script>
+</body>
+</html>

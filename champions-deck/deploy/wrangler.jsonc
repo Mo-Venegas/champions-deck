@@ -1,0 +1,32 @@
+{
+  // The production Worker, at champions-deck.com (its workers.dev address forwards there). The site is static files from
+  // ./site (desktop as index.html, phone as mobile.html, meta.html, about, privacy...), served free
+  // by the asset handler. Since v7 (2026-12-05) a small script, worker.js, answers /api/* and forwards old page addresses
+  // (a caching relay for the public Pokémon data sites, and an hourly refresh of their index lists).
+  "name": "champions-deck",
+  "compatibility_date": "2026-10-01",
+  "main": "worker.js",
+  // no usage reports to Cloudflare from this machine
+  "send_metrics": false,
+  // only the one public address; no per-upload preview links (Google sign-in wouldn't work there anyway)
+  "workers_dev": true,
+  "preview_urls": false,
+  // the domain, a Cloudflare Custom Domain on this Worker
+  // 2026-12-12: www too, so it exists; worker.js forwards it (and the workers.dev address, and http) to https://champions-deck.com
+  "routes": [{ "pattern": "champions-deck.com", "custom_domain": true }, { "pattern": "www.champions-deck.com", "custom_domain": true }],
+  "assets": {
+    // filled by deploy.mjs from the versioned files one folder up; never edited by hand
+    "directory": "./site",
+    "binding": "ASSETS",
+    // The script runs first only for /api/* and the page addresses (so it can forward old addresses to the domain).
+    // Everything else (pictures, data, scripts) is a static file: free and unlimited. Free plan: 100,000 script
+    // runs a day; past that these paths answer 429 until midnight UTC, and nothing is ever billed.
+    "run_worker_first": ["/api/*", "/", "/index.html", "/mobile", "/mobile.html", "/meta", "/meta.html",
+      "/home", "/home.html", "/about", "/about.html", "/privacy", "/privacy.html",
+      "/extract", "/extract/", "/extract/index.html", "/extract/app.html"]
+  },
+  // last good copies of the relay's index lists (free plan: stops at its limits, never bills)
+  "kv_namespaces": [{ "binding": "KEEP", "id": "<your KV namespace id: npx wrangler kv namespace create KEEP>" }],
+  // hourly, at minute 17
+  "triggers": { "crons": ["17 * * * *"] }
+}

@@ -1,0 +1,15 @@
+node_modules/
+champions-deck/deploy/site/
+champions-deck/deploy/site-dev/
+champions-deck/deploy/.wrangler/
+champions-deck/deploy/dev.local.json
+match-extractor/data/
+match-extractor/exports/
+match-extractor/config.json
+match-extractor/install.json
+match-extractor/app/data/icons-champs/
+match-extractor/app/data/sprites/
+match-extractor/installer/out/
+pack/out/itemicons-sheet.png
+pack/.cache/
+*.log

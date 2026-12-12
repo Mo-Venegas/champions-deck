@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Champions Match Extract</title>
+<style>
+  html{background:#091116;color:#f4f9ff;font:16px/1.6 'Plus Jakarta Sans',system-ui,sans-serif}
+  main{max-width:60ch;margin:12vh auto;padding:0 16px}
+  h1{font-family:'Baloo 2',system-ui,sans-serif;margin:0 0 .3em}
+  p{color:#a9bccf} a{color:#38b8c7}
+</style>
+</head>
+<body>
+<main>
+<h1>Champions Match Extract</h1>
+<p id="msg">Starting…</p>
+</main>
+<script>
+/* The app answers its own data requests in this browser through a service worker (sw.js). It has to
+   be installed before the app page loads, so this page installs it, then opens the app. */
+(async function () {
+  const msg = t => { document.getElementById('msg').innerHTML = t; };
+  if (!('serviceWorker' in navigator)) {
+    msg('This browser can\'t run Match Extract from the website (no service workers). In Firefox and Waterfox that means a private window: open it in a normal window. Or use the Windows app (Champions Deck → Data → Match Extract).');
+    return;
+  }
+  /* 0.8.1 (the owner, 2026-12-07: "said it couldn't start the first time"): after a release the new worker was still
+     installing when the app page opened under the old one. Now: wait until the newest worker is running, and try the
+     registration again before giving up (a dropped download of one of its files fails it). */
+  const settle = w => new Promise(ok => { if (!w || w.state === 'activated') return ok(); w.addEventListener('statechange', () => { if (w.state === 'activated' || w.state === 'redundant') ok(); }); setTimeout(ok, 10000); });
+  let err = null;
+  for (let i = 0; i < 3; i++) {
+    try {
+      const reg = await navigator.serviceWorker.register('/extract/sw.js?b=__CME_BUILD__', { scope: '/extract/' });
+      await settle(reg.installing || reg.waiting);
+      await navigator.serviceWorker.ready;
+      location.replace('/extract/app.html' + location.hash);
+      return;
+    } catch (e) { err = e; if (i < 2) { msg('Starting… (trying again)'); await new Promise(r => setTimeout(r, 800 * (i + 1))); } }
+  }
+  try { throw err; } catch (e) {
+    msg('Could not start: ' + (e && e.message || e) + '. In a private window, open a normal one instead.');
+  }
+})();
+</script>
+</body>
+</html>
