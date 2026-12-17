@@ -7,9 +7,12 @@
                        GET only, cached at Cloudflare's edge, so every visitor shares one download and
                        the sources see far fewer requests. For the few "index" lists, the last good
                        copy is also kept in KV and served when the source is down.
+   /mcp                The Claude connector: read-only game data, calc, team check and meta (mcp/server.js).
    /api/health         What this Worker is and when the scheduled job last ran.
    scheduled (cron)    Hourly: refresh those index lists into KV, so Meta sees a new regulation's
                        events even when a source is slow. Writes stay far under the free 1,000 a day. */
+
+import { handleMcp } from './mcp/server.js';
 
 const HOSTS = {
   // host: seconds a copy stays fresh at the edge
@@ -36,7 +39,7 @@ const PREFETCH = [
 ];
 const UA = 'ChampionsDeck/7 (+https://champions-deck.com/about)';
 
-const cors = h => { h.set('Access-Control-Allow-Origin', '*'); h.set('Access-Control-Expose-Headers', 'X-Relay'); return h; };
+const cors = h => { h.set('Access-Control-Allow-Origin', '*'); h.set('Access-Control-Expose-Headers', 'X-Relay'); h.set('X-Robots-Tag', 'noindex'); return h; };   /* 2026-12-17: /api answers are not pages; keeps them out of Search Console */
 const say = (status, msg) => new Response(msg, { status, headers: cors(new Headers({ 'content-type': 'text/plain; charset=utf-8' })) });
 
 async function relay(request, env, ctx) {
@@ -81,7 +84,7 @@ async function relay(request, env, ctx) {
    data files and scripts stay static and free. */
 const HOME = 'champions-deck.com';
 function forward(url, env) {
-  if (env.DEV_KEY || url.pathname.startsWith('/api/') || url.searchParams.has('stay')) return null;
+  if (env.DEV_KEY || url.pathname.startsWith('/api/') || url.pathname === '/mcp' || url.searchParams.has('stay')) return null;
   const h = url.hostname;
   const moved = h.endsWith('.workers.dev') || h === 'www.' + HOME || (h === HOME && url.protocol === 'http:');
   return moved ? Response.redirect('https://' + HOME + url.pathname + url.search, 301) : null;
@@ -110,6 +113,8 @@ export default {
     const fw = forward(url0, env); if (fw) return fw;
     const { pathname } = url0;
     if (request.method === 'OPTIONS') return new Response(null, { headers: cors(new Headers({ 'Access-Control-Allow-Methods': 'GET', 'Access-Control-Allow-Headers': '*' })) });
+    /* 2026-12-16: the Claude connector (read-only MCP server, mcp/server.js) */
+    if (pathname === '/mcp') return handleMcp(request);
     if (pathname === '/api/fetch' && request.method === 'GET') return relay(request, env, ctx);
     if (pathname === '/api/health') {
       const last = env.KEEP ? await env.KEEP.get('_cron') : null;

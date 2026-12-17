@@ -118,6 +118,11 @@ function buildSite(dir, p) {
       writeFileSync(join(dir, 'data', f), readFileSync(join(PACK, f)));
     writeFileSync(join(dir, 'data', 'champions-latest.json'), readFileSync(join(PACK, readFileSync(join(PACK, 'latest.txt'), 'utf8').trim())));
   }
+  /* 2026-12-16: the connector's data (mcp/gen/), from the same pack, Deck tags and Meta snapshot; bundled into worker.js */
+  execSync(`node "${join(HERE, 'mcp', 'build-data.mjs')}"`, { stdio: 'inherit' });
+  /* 2026-12-17: the common builds the Deck's damage tab offers (built by the same script) */
+  mkdirSync(join(dir, 'data'), { recursive: true });
+  copyFileSync(join(HERE, 'mcp', 'gen', 'builds.json'), join(dir, 'data', 'builds.json'));
   /* v7: Match Extract on the website, built from match-extractor/ into /extract/. */
   execSync(`node "${join(HERE, '..', '..', 'match-extractor', 'web', 'build.mjs')}" --out "${join(dir, 'extract')}"`, { stdio: 'inherit' });
 }
@@ -141,6 +146,8 @@ if (cmd === 'check') {
   const d = await liveState(DEV_URL, p);
   if (!opt('skip-dev-check') && d !== same(p)) fail('dev is not serving this set yet (' + d + '); run dev first');
   buildSite(SITE, p);
+  /* 2026-12-17: the data pack and the Extract download info are files, not pages: keep them out of search results */
+  writeFileSync(join(SITE, '_headers'), '/data/*\n  X-Robots-Tag: noindex\n  Access-Control-Allow-Origin: *\n/extract.json\n  X-Robots-Tag: noindex\n');
   execSync('npx wrangler deploy', { cwd: HERE, stdio: 'inherit' });
   const s = await liveState(PROD_URL, p, 8);
   if (s.includes('differs') || s.includes('unreachable')) fail('prod did not verify: ' + s);

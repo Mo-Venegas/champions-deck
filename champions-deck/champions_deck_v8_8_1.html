@@ -5071,6 +5071,72 @@ html body .expandFixedHeight>.row>.scoutFilterShell{flex:2 1 420px;margin:0;min-
 .itemBar .cdItemIcon{margin:0 -2px 0 2px}
 .tlMonId .cdItemIcon{margin:-3px 3px -3px 0}
 .teamXBox b .cdItemIcon{margin:-4px 4px -4px 0}
+.statSingleTable td.baseCol{opacity:1;font-size:inherit;color:inherit}   /* 8.6.0: the base column reads like the rest */
+/* 8.7.0 - the Stats Lab Expand (fixed over the window, the page dimmed behind it) and the Smogon set picker */
+/* 8.7.1 - The owner: "Not full screen, a bigger popup like the expanded picker": the expanded picker's window size, centred */
+.panel.statsPanel.slExpandedV87{position:fixed;top:calc(5*var(--vhu,1vh));bottom:auto;left:0;right:0;margin:0 auto;width:min(1400px,calc(96*var(--vwu,1vw)));max-width:none;max-height:calc(90*var(--vhu,1vh));z-index:150;border-radius:var(--th-cardr,14px);box-shadow:0 0 0 100vmax rgba(0,0,0,.62),0 24px 80px rgba(0,0,0,.6)}
+.slExpBtnV87{margin-left:8px;flex:0 0 auto}
+/* opaque like every floating layer (CDTheme's rule: anything over the page is never see-through): the window colour in Classic, the palette's layer colour under a theme */
+.panel.statsPanel.slExpandedV87{background:linear-gradient(180deg,#1b2d39,#111d26)}
+html:is([data-t-pal],[data-t-surf]) .panel.statsPanel.slExpandedV87{background:var(--th-sec);background-image:none}
+.dmgBuildHead .dmgSetPickV87{text-transform:none;letter-spacing:0;font-weight:600;font-size:12px;max-width:62%;padding:4px 6px}
+.dmgOvV87{display:grid;gap:4px;padding:8px;border:1px solid color-mix(in srgb,var(--gold) 40%,transparent);border-radius:var(--th-tiler,10px);background:color-mix(in srgb,var(--gold) 7%,transparent);margin-bottom:8px}
+.dmgOvV87 .tiny b{color:var(--gold)}
+.dmgOvBtnsV87{display:flex;gap:6px;flex-wrap:wrap;margin-top:2px}
+.dmgBoxSp[readonly]{opacity:.6;cursor:default}
+/* 8.8.1 - the build list under the name (opaque: a floating layer) */
+.dmgCardV89{position:relative}
+.dmgNameRowV89{display:flex;align-items:center;gap:8px;flex-wrap:wrap;min-width:0}
+.dmgPresetBtnV89{font-size:11px;font-weight:700;padding:3px 8px;border-radius:999px;border:1px solid color-mix(in srgb,var(--gold) 45%,transparent);background:color-mix(in srgb,var(--gold) 10%,transparent);color:var(--gold);cursor:pointer;max-width:100%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.dmgPresetBtnV89.on{background:color-mix(in srgb,var(--gold) 22%,transparent)}
+.dpcShadeV89{position:fixed;inset:0;z-index:40;background:transparent}
+.dpcPopV89{position:fixed;z-index:41;width:min(560px,calc(90*var(--vwu,1vw)));max-height:min(520px,calc(70*var(--vhu,1vh)));overflow:auto;padding:10px;border:1px solid var(--line2);border-radius:var(--th-cardr,12px);background:linear-gradient(180deg,#1b2d39,#111d26);box-shadow:0 24px 70px rgba(0,0,0,.6)}
+html:is([data-t-pal],[data-t-surf]) .dpcPopV89{background:var(--th-sec);background-image:none}
+.dpcGrpV89{font-size:10px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--dim);margin:10px 2px 6px}
+.dpcGridV89{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:6px}
+.dpcV89{display:grid;gap:4px;text-align:left;padding:8px;border:1px solid var(--line);border-radius:var(--th-tiler,10px);background:rgba(255,255,255,.035);color:inherit;cursor:pointer;min-width:0}
+.dpcV89.on{border-color:color-mix(in srgb,var(--gold) 60%,transparent);background:color-mix(in srgb,var(--gold) 9%,transparent)}
+.dpcTopV89{display:flex;gap:6px;align-items:baseline;justify-content:space-between;min-width:0}
+.dpcTopV89 b{font-size:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.dpcStatsV89{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:3px}
+.dpcStatsV89>span{display:flex;flex-direction:column;align-items:center;padding:2px 0;border:1px solid var(--line);border-radius:6px;font-size:12px;font-weight:700;font-variant-numeric:tabular-nums}
+.dpcStatsV89 em{font-style:normal;font-size:9px;font-weight:600;color:var(--dim)}
+.dpcStatsV89 .up{border-color:color-mix(in srgb,#5bd47b 55%,transparent)}.dpcStatsV89 .dn{border-color:color-mix(in srgb,#f0656b 55%,transparent)}
+.dpcMovesV89{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+/* 8.8.0 - the expanded calc's extras */
+.slExpandedV87 .dmgSide .spritePickRow{grid-template-columns:repeat(6,minmax(0,64px))}
+@media(min-width:1200px){.statsPanel.slExpandedV87 .dmgThreeCol{grid-template-columns:minmax(0,.85fr) minmax(300px,1.15fr) minmax(0,.85fr)}
+  .statsPanel.slExpandedV87 .dmgThreeCol .dmgMiddleCol{grid-column:auto;order:1}
+  .statsPanel.slExpandedV87 .dmgThreeCol .dmgSide:last-child{order:2}}
+.dmgBattleV88{display:grid;gap:6px;margin-top:8px}
+.dmgBattleRowV88{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr) 74px;gap:6px}
+.dmgBattleRowV88 label,.dmgStgGridV88 label{display:flex;flex-direction:column;gap:2px;min-width:0}
+.dmgBattleRowV88 select,.dmgBattleRowV88 input,.dmgStgGridV88 select{width:100%;min-width:0;padding:4px 6px;font-size:12px}
+.dmgStgGridV88{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px}
+.dmgXFieldV88{display:flex;flex-wrap:wrap;gap:4px 14px;align-items:center;margin-top:8px;padding-top:8px;border-top:1px solid var(--line)}
+.dmgXFieldV88>.tiny{flex-basis:100%}
+.dmgXOnV88{margin-top:6px;color:var(--gold)}
+.dmgDetailV88{border:1px solid var(--line);border-radius:var(--th-tiler,10px);padding:8px 10px;margin:8px 0;display:grid;gap:4px;background:rgba(0,0,0,.12)}
+.dmgDescV88{font-size:12px;line-height:1.45;color:#e8f3ff}
+.dmgRollsV88{font-size:11px;font-variant-numeric:tabular-nums;color:var(--muted);word-break:break-word}
+.dmgDetailV88 .dmgBuildHead{align-items:center}
+.dmgVsV88{margin-top:12px;border-top:1px solid var(--line2);padding-top:10px}
+.dmgVsHeadV88{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;margin-bottom:8px}
+.dmgVsHeadV88 .btSeg.sm{margin-left:0}
+.dmgVsHeadV88 select{width:auto;padding:4px 6px;font-size:12px}
+.dmgVsHeadV88>.tiny{flex-basis:100%;opacity:.75}
+.dmgVsTableV88{width:100%;border-collapse:collapse;font-size:12px;font-variant-numeric:tabular-nums}
+.dmgVsTableV88 th{text-align:left;font-size:10px;letter-spacing:.06em;text-transform:uppercase;color:var(--dim);padding:6px 8px;border-bottom:1px solid var(--line)}
+.dmgVsTableV88 td{text-align:left;padding:4px 8px;border-bottom:1px solid rgba(255,255,255,.05);white-space:nowrap}
+.dmgVsTableV88 td img{width:28px;height:28px;vertical-align:middle;object-fit:contain}
+.dmgVsTableV88 tbody tr{cursor:pointer}
+.dmgVsTableV88 td.good b,.dmgVsTableV88 .good{color:var(--good,#5bd47b)}
+.dmgVsTableV88 td.bad b,.dmgVsTableV88 .bad{color:var(--bad,#f0656b)}
+.statBar>.statTabs{flex:0 0 auto}
+.statBar>.statTabs button,.statBar>.lv50Chip{height:36px;box-sizing:border-box}
+/* 8.6.0 - Stat Chart: Base | Mega | All in the place of the one Mega button */
+.scoutFilterShell.sfRowV41>.sfMegaSegV86{margin-left:0;align-self:stretch;align-items:stretch}
+.sfMegaSegV86 .btSegBtn{display:inline-flex;align-items:center}
 </style><script>const CDTheme=(()=>{
   /* 6.7.0 / Meta 2.7.0: looks as options. One copy in pokemon/shared, built into the Deck, the phone and Meta.
      Classic is no attribute at all, so Classic is the app exactly as it was built. Every option is a data-t-<key>
@@ -6446,7 +6512,7 @@ const CDEnv=(()=>{
   if(/^#./.test(location.hash||''))fresh=false;
   return {dev,name,site,fresh};
 })();
-const APP_VERSION='8.5.1';/* v1.11.2: the badge was still reading 1.10.2 — it was not bumped in 1.11.0 or 1.11.1, so the header disagreed with the file name for three builds. Only the header text reads it. */
+const APP_VERSION='8.8.1';/* v1.11.2: the badge was still reading 1.10.2 — it was not bumped in 1.11.0 or 1.11.1, so the header disagreed with the file name for three builds. Only the header text reads it. */
 const APP_BUILD=119;
 const GAME_LABEL={SV:'Scarlet / Violet',SWSH:'Sword / Shield',BDSP:'BDSP',
   PLA:'Legends: Arceus',SM:'Sun / Moon',USUM:'Ultra Sun / Ultra Moon',
@@ -6732,7 +6798,7 @@ var DLC_PASS_SWSH={alakazam:1,slowbro:1,kangaskhan:1,starmie:1,tauros:1,azumaril
    Disk, so the Blueberry membership is accounted for and the Kitakami membership must be the
    Kantonian form. The label answers "which expansion do you need", and Kitakami is the cheaper
    of the two, so The Teal Mask is the correct minimum requirement either way.
-   FLAGGED FOR THE OWNER: this one was INFERRED, not confirmed by him. He confirmed Alolan Ninetales is
+   FLAGGED FOR THE OWNER: this one was INFERRED, not confirmed. The owner confirmed Alolan Ninetales is
    Scarlet-only, which the shipped data already said (VER_EX SV:'A'). If Kantonian Ninetales
    turns out to be Blueberry-only, this is a one-word change.
    Where a half is ambiguous the row says 'The Hidden Treasure of Area Zero' rather than
@@ -8179,7 +8245,14 @@ function scopedFilters(scope,{sourceToggle=false,compactHint=false,extra='',qMod
      every Pokemon that has a Mega AS its Mega, so a Speed or BST sort ranks the Mega's numbers,
      and it works with Merge Megas on. The label never changes, only its colour, so the button
      cannot move under the finger that pressed it. */
-  const megaBtn=`<button class="btn small ${f.megaView==='on'?'gold':'ghost'} sfMegaBtnV41" data-action="filterMegaView" data-scope="${scope}" title="${f.megaView==='on'?'Showing Megas in place of their base Pok\u00e9mon. Click to show the base forms again.':'Show every Pok\u00e9mon that has a Mega as its Mega, so sorting uses the Mega\u2019s stats'}">Mega</button>`;
+  /* 8.6.0 - The owner, on the Stat Chart: the Mega button "should really be a toggle between Base Mega and All
+     so Base shows no Megas, Mega shows megas but not their base, then All has both". The chart lists raw
+     roster rows (Megas separate), so three states make sense there; the other browsers fold Megas by the
+     Merge Megas setting and keep the one button. megaView: 'base' | 'on' (Mega) | '' (All, the default). */
+  if(scope==='statFilters'){const mv=f.megaView==='on'?'on':f.megaView==='base'?'base':'';
+    const segs=[['base','Base','No Megas, only the regular forms'],['on','Mega','Megas in place of their base Pok\u00e9mon; everything without a Mega stays'],['','All','Megas and their base forms, both listed']];
+    var megaBtn=`<span class="btSeg sm gold sfMegaBtnV41 sfMegaSegV86" role="group" aria-label="Megas">${segs.map(([v,l,t])=>`<button class="btSegBtn${mv===v?' on':''}" data-action="filterMegaView" data-scope="${scope}" data-v="${v||'all'}" title="${t}" aria-pressed="${mv===v}">${l}</button>`).join('')}</span>`;}
+  else var megaBtn=`<button class="btn small ${f.megaView==='on'?'gold':'ghost'} sfMegaBtnV41" data-action="filterMegaView" data-scope="${scope}" title="${f.megaView==='on'?'Showing Megas in place of their base Pok\u00e9mon. Click to show the base forms again.':'Show every Pok\u00e9mon that has a Mega as its Mega, so sorting uses the Mega\u2019s stats'}">Mega</button>`;
   return `<div class="scoutFilterShell sfRowV41${extra?' sfHasExtra':''}" data-filter-shell="${scope}">${qMode==='moves'?`<input class="sfMoveQ" placeholder="Moves or abilities, e.g. Fake Out, Intimidate" title="Shows what can learn every move and have every ability you list; separate them with commas" value="${esc(f.qm||'')}" data-fscope="${scope}" data-fkey="qm">`:`<input placeholder="Search name, tag, role..." value="${esc(f.q||'')}" data-fscope="${scope}" data-fkey="q">`}${megaBtn}<details class="filterDrawer" data-fdetails="${scope}" ${(S.filterOpen&&S.filterOpen[scope])?'open':''}><summary>Filters <span class="filterSummaryBadge" title="${esc(summary)}">${esc(summary)}</span></summary><div class="filterDrawerPanel">
       <div class="fGroup"><div class="fGroupHead typeHeadV56">Type <span class="tiny">${f.typeMode==='or'?'pick up to 3: any of them':'pick up to 2: both types'}</span>
           <span class="typeModeV56" role="group" aria-label="How picked types combine"><button class="${f.typeMode==='or'?'':'on'}" data-action="filterTypeMode" data-scope="${scope}" data-mode="and" title="Two picks mean a dual type with both">And</button><button class="${f.typeMode==='or'?'on':''}" data-action="filterTypeMode" data-scope="${scope}" data-mode="or" title="Up to three picks; a Pok\u00e9mon with any of them">Or</button></span></div>
@@ -8329,6 +8402,12 @@ document.addEventListener('change',e=>{
   if(a==='mvAccSel'){S.mvAcc=Number(e.target.value)||0;renderKeepFocus();return;}
   if(a==='cmpMod'){S.cmpMod=e.target.value;save();renderKeepFocus();return;}
   if(a==='slDmgWeather'){S.slDmgWeather=e.target.value;renderKeepFocus();return;}
+  if(a==='dmgX'){const sd=e.target.dataset.side,k=e.target.dataset.k,X=dmgX(),id=sd==='atk'?S.slDmgAtk:S.slDmgDef;   /* 8.8.0 */
+    if(!X[sd]||X[sd].id!==id)X[sd]={id};let v=e.target.value;if(k==='hp'){v=Math.max(1,Math.min(100,Math.round(+v||100)));if(v>=100)v=null;}
+    if(v==null||v==='')delete X[sd][k];else X[sd][k]=v;renderKeepFocus();return;}
+  if(a==='dmgXF'){dmgX().f[e.target.dataset.k]=!!e.target.checked;if(!e.target.checked)delete dmgX().f[e.target.dataset.k];renderKeepFocus();return;}
+  if(a==='dmgStgSet'){const st=dmgStagesOf(e.target.dataset.side),k=e.target.dataset.k,v=+e.target.value||0;if(v)st[k]=v;else delete st[k];save();renderKeepFocus();return;}
+  if(a==='dmgVsN'){S.slDmgVsN=+e.target.value||30;renderKeepFocus();return;}
   if(a==='slDmgTerrain'){S.slDmgTerrain=e.target.value;renderKeepFocus();return;}
   if(a==='slDmgOppSpread'){S.slDmgOppSpread=e.target.value;save();renderKeepFocus();return;}
   if(a==='slDmgHPPct'){const v=Math.max(1,Math.min(100,Math.round(+e.target.value)||100));
@@ -11164,9 +11243,9 @@ function speedAtSp(id,sp){
   if(toId(st.item||'')==='choicescarf')v=Math.floor(v*1.5);
   return v;
 }
-function solveSpeed(atkId,defId,oppPreset){
-  const tS=oppPreset?presetStats(defId,oppPreset):null;
-  const target=tS?tS[5]:displayStats(defId)[5];
+function solveSpeed(atkId,defId,oppPreset,defSet){
+  const tS=oppPreset&&!defSet?presetStats(defId,oppPreset):null;
+  const target=tS?tS[5]:displayStats(defId,defSet||undefined)[5];   /* 8.8.0: a picked build on the defender counts */
   const st=getSet(atkId),base=(st.sp||[0,0,0,0,0,0]),other=base.reduce((a,v,i)=>a+(i===5?0:(+v||0)),0);
   for(let s=0;s<=32;s++)if(speedAtSp(atkId,s)>target)return{sp:s,target,now:+base[5]||0,other,free:66-other};
   return{sp:null,target,now:+base[5]||0,other,free:66-other,max:speedAtSp(atkId,32)};
@@ -11175,7 +11254,7 @@ function solverHTML(atkId,defId,mv,opts,oppPreset){
   const A=BY_ID[atkId],D=BY_ID[defId];
   /* 4.8.0 - The owner: "the spread solver can just stay expanded". No open button, no Close. */
   const chip=(S.slSolveSR?rockChip(D):0)+(S.slSolveSand?sandChip(D):0);
-  const sv=solveSurvive(atkId,defId,mv,opts,chip),ko=solveKO(atkId,defId,mv,opts),spd=solveSpeed(atkId,defId,oppPreset);
+  const sv=solveSurvive(atkId,defId,mv,opts,chip),ko=solveKO(atkId,defId,mv,opts),spd=solveSpeed(atkId,defId,oppPreset,opts&&opts.defSet);
   const apply=(id,pairs,fits)=>fits?`<button class="btn small" data-action="solverApply" data-id="${id}" data-set="${pairs.map(p=>p.join(':')).join(',')}">Apply</button>`:'';
   const svLine=!sv?'':sv.now&&!chip?`<b>${esc(D.name)}</b> already survives ${esc(mv)} as built.`
     :sv.best?`<b>${esc(D.name)}</b> survives${chip?' after '+[S.slSolveSR?'Stealth Rock':'',S.slSolveSand?'sand':''].filter(Boolean).join(' and '):''} with <b>${sv.best.hp} HP + ${sv.best.d} ${sv.stat}</b> (${sv.best.total} points; ${sv.free} free after the rest of the set). ${sv.fits?apply(defId,[[0,sv.best.hp],[sv.di,sv.best.d]],true):'<span class="tiny bad">does not fit the 66</span>'}`
@@ -11385,7 +11464,7 @@ function teamPage(){
                "Who learns it" over a list filtered by an ability. Same wording as the panel. */
             return !n&&a?'Who has it':((n+(a?1:0))>1?'Who does all of it':'Who learns it');})()}</p><div class="panelActions">${mvLearnActionsHTML()}</div></div>
           <div class="mvHostPane">${moveLearnPanel()}</div></div></div>`
-    : `<div class="builderBottom${wideLab?' wideLab':''}"><div class="panel statsPanel"><div class="panelHead"><p class="label">Stats Lab</p>${statLabTabBar()}</div>${statLab()}</div>
+    : `<div class="builderBottom${wideLab?' wideLab':''}"><div class="panel statsPanel${S.slExpand?' slExpandedV87':''}"><div class="panelHead"><p class="label">Stats Lab</p>${statLabTabBar()}<button class="btn small ghost slExpBtnV87" data-action="slExpand" title="${S.slExpand?'Back to the page (Esc)':'Open the Stats Lab in a bigger window'}">${S.slExpand?'\u2715 Close':'\u2922 Expand'}</button></div>${statLab()}</div>
   <div class="panel analysisPanel"><div class="panelHead"><p class="label">Live analysis</p><div class="tabs">${analysisTabs.map(([k,l])=>`<button class="${S.tab===k?'on':''}" data-action="tab" data-tab="${k}">${l}</button>`).join('')}</div></div><div class="analysisScroll">${analysisBody()}</div></div></div>`}`;
 }
 
@@ -12363,6 +12442,165 @@ function dmgStagesOf(side){if(!S.slDmgStg){S.slDmgStg={atk:{},def:{}};
     if(a){S.slDmgStg.atk.atk=a;S.slDmgStg.atk.spa=a;}if(d){S.slDmgStg.def.def=d;S.slDmgStg.def.spd=d;}if(as)S.slDmgStg.atk.spe=as;if(ds)S.slDmgStg.def.spe=ds;}
   return S.slDmgStg[side]||(S.slDmgStg[side]={});}
 function dmgStgStatOf(side){const v=(S.slDmgStgStat||{})[side];return ['atk','def','spa','spd','spe'].includes(v)?v:(side==='atk'?'atk':'def');}
+/* 8.7.0 - The owner: "people use way bigger [damage calcs] that have competitive builds built in to pick from".
+   Smogon publishes curated Champions sets (named builds: SP, nature, item, ability, moves) at pkmn.github.io,
+   one file per format; read through this site's relay, kept a week in localStorage. A picked set is a
+   per-side OVERRIDE for the calc only (S.slDmgSet[side], tied to that Pokemon's id): it never writes the
+   saved build unless "Copy to my build" is pressed. A set holding a Mega Stone switches that side to the Mega. */
+var _cdSets={};
+const SETS_FILE={doubles:'championsvgc2026',singles:'championsbattlestadiumsingles'};
+function smogonSetsFmt(){return appFormat()==='singles'?'singles':'doubles';}
+function smogonSets(){
+  const f=smogonSetsFmt(),c=_cdSets[f];
+  if(c&&c.data)return c.data;
+  if(c&&(c.loading||c.failed))return null;
+  let stale=null;
+  try{const j=JSON.parse(localStorage.getItem('cdSets.'+f)||'null');if(j&&j.data){stale=j;if(Date.now()-j.at<7*864e5){_cdSets[f]=j;return j.data;}}}catch(e){deckWarn('smogonSets cache',e);}
+  _cdSets[f]={loading:true};
+  const url='https://pkmn.github.io/smogon/data/sets/'+SETS_FILE[f]+'.json';
+  fetch(CDEnv.site+'/api/fetch?u='+encodeURIComponent(url)).then(r=>r.ok?r.json():Promise.reject(new Error('HTTP '+r.status)))
+    .then(data=>{const j={at:Date.now(),data};_cdSets[f]=j;try{localStorage.setItem('cdSets.'+f,JSON.stringify(j));}catch(e){deckWarn('smogonSets store',e);}})
+    .catch(e=>{deckWarn('smogonSets',e);_cdSets[f]=stale||{failed:true};})
+    .finally(()=>{if(S.page==='team'&&S.slTab==='damage')renderKeepFocus();});
+  return null;
+}
+const _first=x=>Array.isArray(x)?x[0]:x;
+function megaIdForStone(item){const st=String(item||'');return Object.keys(MEGA_STONE).find(k=>MEGA_STONE[k]===st&&BY_ID[k])||null;}
+/* every set for this Pokemon's family that this app can run: its own, its base's, its Megas' */
+/* 8.8.0 - The owner: "use the data from meta analyzer to have like general builds and presets to fill in for Pokemon".
+   /data/builds.json is built on every deploy from Champions Meta's snapshot (deploy/mcp/build-data.mjs): per base
+   species, tournament builds (one per common item, top cut, Doubles), the in-game ladder's most common picks and
+   Showdown's usage spread. Read once per session, the last copy kept in localStorage for offline use. */
+var _cdBuilds=null;
+function metaBuilds(){
+  if(_cdBuilds&&_cdBuilds.data)return _cdBuilds.data;
+  if(_cdBuilds)return null;
+  _cdBuilds={loading:true};
+  fetch(CDEnv.site+'/data/builds.json').then(r=>r.ok?r.json():Promise.reject(new Error('HTTP '+r.status)))
+    .then(data=>{_cdBuilds={data};try{localStorage.setItem('cdBuilds',JSON.stringify(data));}catch(e){deckWarn('metaBuilds store',e);}})
+    .catch(e=>{deckWarn('metaBuilds',e);let old=null;try{old=JSON.parse(localStorage.getItem('cdBuilds')||'null');}catch(x){/* none kept */}_cdBuilds=old?{data:old}:{failed:true};})
+    .finally(()=>{if(S.page==='team'&&S.slTab==='damage')renderKeepFocus();});
+  return null;
+}
+const BUILD_GRP={tour:'Tournament builds (top cut)',ladder:'In-game ladder',sd:'Showdown usage',smogon:'Smogon sets'};
+/* every build for this Pokemon's family this app can run: meta builds first, then Smogon's sets */
+function setsFor(id){
+  const m=BY_ID[id];if(!m)return [];
+  const base=(m.mg&&altBaseId(id))||id,out=[];
+  const megaAb=t=>(BY_ID[t].mg&&BY_ID[t].ab&&BY_ID[t].ab[0])||'';
+  const fmtKey=appFormat()==='singles'?'Singles':'Doubles',mb=metaBuilds();
+  for(const b of ((mb&&mb.b&&mb.b[fmtKey])||{})[base]||[]){
+    if(!BY_ID[b.id])continue;const nat=reverseNature(b.nature||'');
+    const extra=b.src==='tour'?` · ${b.share}% of ${b.of}`:b.src==='sd'&&b.share?` · ${b.share}% usage`:'';
+    out.push({grp:b.src,k:b.src+'|'+b.label+'|'+b.id,id:b.id,label:b.label+extra,from:BUILD_GRP[b.src],sp:b.sp.map(v=>Math.max(0,Math.min(32,+v||0))),plus:nat.plus,minus:nat.minus,
+      nature:b.nature,item:b.item||'',setAbility:b.ability||'',ability:megaAb(b.id)||b.ability||'',moves:(b.moves||[]).filter(Boolean).slice(0,4),spNote:b.spFrom?`SP from ${b.spFrom}`:''});}
+  const data=smogonSets();
+  if(data){const ids=[base,...Object.keys(MEGA_STONE).filter(k=>BY_ID[k]&&altBaseId(k)===base)];
+    for(const sid of ids){const nm=(BY_ID[sid]||{}).name;const sets=nm&&data[nm];if(!sets)continue;
+      for(const [label,x] of Object.entries(sets)){
+        const ev=_first(x.evs)||{},nat=reverseNature(_first(x.nature)||''),item=_first(x.item)||'';
+        const target=megaIdForStone(item)||sid;
+        if(!BY_ID[target])continue;
+        out.push({grp:'smogon',k:'smogon|'+nm+'|'+label,id:target,label,from:'Smogon',sp:STAT_KEYS.map(k=>Math.max(0,Math.min(32,+ev[k]||0))),plus:nat.plus,minus:nat.minus,
+          nature:_first(x.nature)||'',item,setAbility:_first(x.ability)||'',ability:megaAb(target)||_first(x.ability)||'',moves:(x.moves||[]).map(_first).filter(Boolean).slice(0,4)});}}}
+  return out;
+}
+/* the build a searched-for Pokemon gets by default: its top tournament build, else the ladder's */
+function topMetaBuild(id){const l=setsFor(id);return l.find(x=>x.grp==='tour')||l.find(x=>x.grp==='ladder')||null;}
+function dmgOv(side){const o=(S.slDmgSet||{})[side];const id=side==='atk'?S.slDmgAtk:S.slDmgDef;return o&&o.id===id?o:null;}
+/* 8.8.1 - The owner: "I'd rather the Pokemon presets be like a dropdown arrow next to their name after they're selected and have
+   little stat box summaries for each one instead of being a thing in the middle". The name's arrow opens this list over the
+   card: My build first, then each group, every build a card with its six Level 50 stats (SP, alignment and item counted). */
+function dmgPresetPopHTML(id,side,ov){
+  const list=setsFor(id),mine=getSet(id),busy=(_cdBuilds&&_cdBuilds.loading)||((_cdSets[smogonSetsFmt()]||{}).loading);
+  const stats=(sid,set)=>{const v=displayStats(sid,set||undefined),st=set||getSet(sid);
+    return `<span class="dpcStatsV89">${STAT_KEYS.map((k,i)=>`<span class="${k===st.plus?'up':k===st.minus?'dn':''}"><em>${STAT_SHORT[k]}</em>${v[i]}</span>`).join('')}</span>`;};
+  const card=(x,i)=>`<button class="dpcV89${(x?ov&&ov.k===x.k:!ov)?' on':''}" data-action="dmgPresetPick" data-side="${side}" data-i="${x?i:''}">
+      <span class="dpcTopV89"><b>${esc(x?x.label:'My build')}</b>${x&&x.id!==id?`<span class="tiny">\u2192 ${esc(BY_ID[x.id].name)}</span>`:''}</span>
+      <span class="tiny">${esc((x?x.item:mine.item)||'no item')} \u00b7 ${esc((x?x.ability:mine.ability)||'-')} \u00b7 ${esc(x?(x.nature||'neutral'):((NATURE_NAME[mine.plus]||{})[mine.minus]||'neutral'))}</span>
+      ${stats(x?x.id:id,x)}
+      <span class="tiny dpcMovesV89">${esc(((x?x.moves:mine.moves)||[]).filter(Boolean).join(' \u00b7 ')||'no moves set')}</span></button>`;
+  const groups=['tour','ladder','sd','smogon'].map(g=>{const items=list.map((x,i)=>[x,i]).filter(([x])=>x.grp===g);if(!items.length)return '';
+    return `<div class="dpcGrpV89">${esc(g==='smogon'?`Smogon ${smogonSetsFmt()} sets`:BUILD_GRP[g])}</div><div class="dpcGridV89">${items.map(([x,i])=>card(x,i)).join('')}</div>`;}).join('');
+  return `<div class="dpcShadeV89" data-action="dmgPresetClose"></div><div class="dpcPopV89 ${side}" style="top:${(S._dmgPresetAt||{}).top||80}px;left:${(S._dmgPresetAt||{}).left||8}px" role="dialog" aria-label="Builds for ${esc(BY_ID[id].name)}">
+    <div class="dpcGridV89">${card(null,0)}</div>${groups||`<div class="tiny" style="padding:6px 2px">${busy?'Loading builds\u2026':'No common builds for '+esc(BY_ID[id].name)+' yet.'}</div>`}</div>`;
+}
+function dmgApplyPreset(side,i){
+  const id=side==='atk'?S.slDmgAtk:S.slDmgDef;S.slDmgSet=S.slDmgSet||{};
+  const x=i===''||i==null?null:setsFor(id)[+i];
+  if(!x)delete S.slDmgSet[side];
+  else{S.slDmgSet[side]=x;if(side==='atk'){S.slDmgAtk=x.id;S.slDmgMove=x.moves.find(n=>((moveInfo(n)||{}).category)!=='Status')||x.moves[0]||'';}else S.slDmgDef=x.id;}
+}
+function dmgOvSummaryHTML(ov,side){
+  const sp=ov.sp.map((v,i)=>v?`${v} ${STAT_SHORT[STAT_KEYS[i]]}`:'').filter(Boolean).join(' / ')||'no SP';
+  return `<div class="dmgOvV87"><div class="tiny"><b>${esc(ov.label)}</b> (${esc(ov.from)})</div>
+    <div class="tiny">${esc(ov.item||'no item')} · ${esc(ov.ability||'-')} · ${esc(ov.nature||'neutral')} · ${esc(sp)}${ov.spNote?` <span style="opacity:.7">(${esc(ov.spNote)})</span>`:''}</div>
+    <div class="tiny">${ov.moves.map(esc).join(' · ')}</div>
+    <div class="dmgOvBtnsV87"><button class="btn small ghost" data-action="slDmgSetClear" data-side="${side}" title="Back to your saved build">Use my build</button><button class="btn small" data-action="slDmgSetCopy" data-side="${side}" title="Write this build into your saved build for ${esc(BY_ID[ov.id].name)} (Ctrl+Z undoes)">Copy to my build</button></div></div>`;
+}
+/* 8.8.0 - The owner: "compare it to some of the better and more feature rich damage calculators and see how much you can
+   flesh out the expanded view". What the big calcs (Showdown's, Pikalytics', the Champions ones) have that this tab
+   lacked, added to the expanded view only, so the page-sized tab stays as it was:
+     each side: ability, status, current HP and all five stat stages at once
+     field: Reflect, Light Screen, Aurora Veil and Friend Guard on the defender's side, Gravity
+     the full calc line and all 16 damage rolls, with Copy
+     vs the meta: the attacker into the top 30 of the ladder on their common builds, or the reverse
+   S.slDmgX = {atk:{id,ab,status,hp}, def:{...}, f:{reflect,lscreen,veil,fguard,gravity}}; a side's entry counts only
+   while that side still shows the same Pokemon. */
+function dmgX(){if(!S.slDmgX||typeof S.slDmgX!=='object')S.slDmgX={};['atk','def','f'].forEach(k=>{if(!S.slDmgX[k]||typeof S.slDmgX[k]!=='object')S.slDmgX[k]={};});return S.slDmgX;}
+function dmgXSide(side){const o=dmgX()[side],id=side==='atk'?S.slDmgAtk:S.slDmgDef;return o&&o.id===id?o:{};}
+/* the x option for a calc where `from` attacks the other side; field effects sit on the defender's side, so only atk -> def */
+function dmgXFor(from){const a=dmgXSide(from),d=dmgXSide(from==='atk'?'def':'atk');return {atk:a,def:d,f:from==='atk'?dmgX().f:{gravity:dmgX().f.gravity}};}
+const DMG_STATUS=[['','Healthy'],['brn','Burned'],['par','Paralyzed'],['psn','Poisoned'],['tox','Badly poisoned'],['slp','Asleep'],['frz','Frozen']];
+const DMG_FIELD=[['reflect','Reflect'],['lscreen','Light Screen'],['veil','Aurora Veil'],['fguard','Friend Guard'],['gravity','Gravity']];
+function dmgXActive(){const L=[];for(const sd of ['atk','def']){const o=dmgXSide(sd),nm=(BY_ID[sd==='atk'?S.slDmgAtk:S.slDmgDef]||{}).name||'';
+    if(o.ab)L.push(`${nm}: ${o.ab}`);if(o.status)L.push(`${nm} ${DMG_STATUS.find(x=>x[0]===o.status)[1].toLowerCase()}`);if(o.hp!=null&&+o.hp<100)L.push(`${nm} at ${o.hp}% HP`);}
+  for(const [k,l] of DMG_FIELD)if(dmgX().f[k])L.push(l);return L;}
+function dmgBattleHTML(id,side,ov){
+  const o=dmgXSide(side),m=BY_ID[id],abs=(m.ab||[]).filter(Boolean),cur=o.ab||(ov&&ov.ability)||getSet(id).ability||abs[0]||'';
+  const stg=dmgStagesOf(side);
+  return `<div class="dmgBattleV88"><div class="dmgBuildHead">In battle</div>
+    <div class="dmgBattleRowV88"><label class="tiny">Ability<select data-action="dmgX" data-side="${side}" data-k="ab">${abs.map(a=>`<option value="${esc(a)}" ${a===cur?'selected':''}>${esc(a)}</option>`).join('')}</select></label>
+      <label class="tiny">Status<select data-action="dmgX" data-side="${side}" data-k="status">${DMG_STATUS.map(([v,l])=>`<option value="${v}" ${(o.status||'')===v?'selected':''}>${l}</option>`).join('')}</select></label>
+      <label class="tiny">HP %<input type="number" min="1" max="100" value="${o.hp==null?100:o.hp}" data-action="dmgX" data-side="${side}" data-k="hp" aria-label="Current HP percent"></label></div>
+    <div class="dmgStgGridV88">${['atk','def','spa','spd','spe'].map(k=>`<label class="tiny">${STAT_SHORT[k]}<select data-action="dmgStgSet" data-side="${side}" data-k="${k}">${dmgStageOptions(+stg[k]||0)}</select></label>`).join('')}</div></div>`;
+}
+var _vsMemo={key:'',html:''};
+function vsMetaHTML(atkId,defId,atkOv,defOv,weather,terrain){
+  const mb=metaBuilds();
+  if(!mb)return `<div class="dmgVsV88"><div class="tiny">${_cdBuilds&&_cdBuilds.failed?'The meta builds could not be loaded.':'Loading the meta builds…'}</div></div>`;
+  const fmtKey=appFormat()==='singles'?'Singles':'Doubles',dir=S.slDmgVs==='in'?'in':'out',N=+S.slDmgVsN||30;
+  const key=JSON.stringify([atkId,defId,atkOv&&atkOv.k,defOv&&defOv.k,weather,terrain,fmtKey,dir,N,dmgX(),dmgStagesOf('atk'),dmgStagesOf('def'),dir==='out'?getSet(atkId):getSet(defId),S.format]);
+  if(_vsMemo.key===key)return _vsMemo.html;
+  const ids=(mb.top[fmtKey]||[]).slice(0,N);
+  const dmgMoves=(id,st)=>((st&&st.moves)||[]).filter(n=>n&&(moveInfo(n)||{}).category&&(moveInfo(n)||{}).category!=='Status').slice(0,4);
+  const rows=[];
+  for(const base of ids){
+    const b=topMetaBuild(base)||setsFor(base)[0];if(!b||!BY_ID[b.id])continue;
+    const meId=dir==='out'?atkId:defId;if(b.id===meId)continue;
+    const mineSet=dir==='out'?(atkOv||getSet(atkId)):null;
+    let moves=dir==='out'?dmgMoves(atkId,mineSet):dmgMoves(b.id,b);
+    if(!moves.length&&dir==='out')moves=topMovesFor(atkId,16).map(x=>x.name).filter(n=>((moveInfo(n)||{}).category||'Status')!=='Status').slice(0,4);   /* no moves built yet: the same fallback as the move lists */
+    let best=null;
+    for(const mv of moves){
+      const r=dir==='out'?dmgVs(atkId,b.id,mv,{weather,terrain,oppId:'__none__',atkSet:atkOv||null,defSet:b,atkBoosts:dmgStagesOf('atk'),x:{atk:dmgXSide('atk'),def:{},f:{}}})
+                       :dmgVs(b.id,defId,mv,{weather,terrain,oppId:'__none__',atkSet:b,defSet:defOv||null,defBoosts:dmgStagesOf('def'),x:{atk:{},def:dmgXSide('def'),f:dmgX().f}});
+      if(r&&(!best||r.max>best.r.max))best={r,mv};}
+    const mySpe=dir==='out'?displayStats(atkId,atkOv||undefined)[5]:displayStats(defId,defOv||undefined)[5],theirSpe=displayStats(b.id,b)[5];
+    rows.push({b,best,mySpe,theirSpe});
+  }
+  rows.sort((x,y)=>((y.best&&y.best.r.pctMax)||0)-((x.best&&x.best.r.pctMax)||0));
+  const me=BY_ID[dir==='out'?atkId:defId];
+  const body=rows.map(({b,best,mySpe,theirSpe})=>{const m=BY_ID[b.id],r=best&&best.r;
+    const cls=!r||r.eff===0?'good':dir==='out'?(r.ko===1?'good':r.ko===2?'':'bad'):(r.ko===1?'bad':r.ko===2?'':'good');
+    const spd=mySpe>theirSpe?'<span class="good">faster</span>':mySpe<theirSpe?'<span class="bad">slower</span>':'<span>tie</span>';
+    return `<tr data-action="dmgVsPick" data-id="${b.id}" data-k="${esc(b.k)}" title="Open this matchup"><td><img alt="" loading="lazy" src="${spriteSm(m)}" onerror="this.style.visibility='hidden'"> <b>${esc(m.name)}</b></td><td class="tiny">${esc(b.item||'no item')} · ${esc(b.nature||'')}</td><td>${r?esc(best.mv):'-'}</td><td class="${cls}"><b>${!r?'no damaging move':r.eff===0?'immune':`${r.pctMin}-${r.pctMax}%`}</b></td><td class="tiny">${r&&r.eff!==0?esc(r.koText):''}</td><td class="tiny">${spd} (${mySpe} vs ${theirSpe})</td></tr>`;}).join('');
+  const html=`<div class="dmgVsV88"><div class="dmgVsHeadV88"><b>Vs the meta</b><span class="btSeg sm"><button class="btSegBtn${dir==='out'?' on':''}" data-action="dmgVsDir" data-v="out">${esc(BY_ID[atkId].name)} into them</button><button class="btSegBtn${dir==='in'?' on':''}" data-action="dmgVsDir" data-v="in">Them into ${esc(BY_ID[defId].name)}</button></span>
+      <select data-action="dmgVsN" title="How many of the ladder's top Pokémon">${[15,30,60].map(n=>`<option value="${n}" ${n===N?'selected':''}>Top ${n}</option>`).join('')}</select>
+      <span class="tiny">${fmtKey} ladder ${esc(String(mb.ladderAt||'').slice(0,10))}, each on its top tournament or ladder build; best of ${dir==='out'?`${esc(me.name)}'s`:'their'} damaging moves. Weather, terrain and ${dir==='out'?`${esc(me.name)}'s`:'your'} side's settings apply. Click a row to open it.</span></div>
+    <div class="tableWrap"><table class="dmgVsTableV88"><thead><tr><th>Pokémon</th><th>Build</th><th>Best move</th><th>Damage</th><th>KO</th><th>Speed (${esc(me.name)})</th></tr></thead><tbody>${body||'<tr><td colspan="6" class="tiny">No ladder data for this format.</td></tr>'}</tbody></table></div></div>`;
+  _vsMemo={key,html};return html;
+}
 function dmgSideHTML(id,side,team,searchHTML,label){
   const m=id?BY_ID[id]:null;
   /* Run 5.6: the 3x2 tag grid is replaced by the same small sprite boxes used
@@ -12370,27 +12608,26 @@ function dmgSideHTML(id,side,team,searchHTML,label){
   const chips=`<div class="spritePickRow">${team.map(x=>`<button class="spritePickBox ${x.id===id?'on':''}" data-action="${side==='atk'?'slDmgAtk':'slDmgDef'}" data-id="${x.id}" data-tip-label="${esc(x.name)}" title="${esc(x.name)}"><img alt="${esc((x)&&(x).name||'')}" loading="lazy" src="${spriteSm(x)}" onerror="this.style.visibility='hidden'"></button>`).join('')||'<span class="tiny">No team yet — use search</span>'}</div>`;
   const head=`<div class="dmgSideHead"><div class="tiny">${esc(label)}</div>${chips}<div class="dmgSearchSlot">${searchHTML}</div></div>`;
   if(!m)return `<div class="dmgSide">${head}<div class="dmgCard"><div class="smallText">Nothing selected yet. Pick from your team above, or search the pool.</div></div></div>`;
-  const st=getSet(id),bs=displayStats(id),tot=spTotal(st);
+  const ov=dmgOv(side),st=ov||getSet(id),bs=displayStats(id,ov||undefined),tot=spTotal(st);
   /* 4.8.0 - The owner: "the stat sliders are too small to be usable, it would be better if the stats
      were boxes showing each exact stat with a smaller box to it's right giving a place to type a
      number". One box per stat: the number the game would show (build, item, and this side's
      stage in gold), with the Stat Points beside it to type. Still the Pokemon's current build. */
   const stg=dmgStagesOf(side);
   const boxes=STAT_KEYS.map((k,i)=>{const n=k==='hp'?0:(+stg[k]||0);const v=n?Math.floor(bs[i]*stageMult(n)):bs[i];const nat=k===st.plus?' natUp':k===st.minus?' natDown':'';
-    return `<div class="dmgStatV50"><div class="dmgBoxV48${nat}${n?' staged':''}"><span class="dmgBoxKey">${STAT_SHORT[k]}${n?`<em>${n>0?'+':''}${n}</em>`:''}</span><b class="dmgBoxVal">${v}</b></div><label class="dmgAddV50" title="Stat Points, 0 to 32"><span>+</span><input class="dmgBoxSp" type="text" inputmode="numeric" pattern="[0-9]*" maxlength="2" autocomplete="off" value="${st.sp[i]}" data-action="dmgSP" data-id="${id}" data-i="${i}" aria-label="${STAT_SHORT[k]} Stat Points"></label></div>`;}).join('');
+    return `<div class="dmgStatV50"><div class="dmgBoxV48${nat}${n?' staged':''}"><span class="dmgBoxKey">${STAT_SHORT[k]}${n?`<em>${n>0?'+':''}${n}</em>`:''}</span><b class="dmgBoxVal">${v}</b></div><label class="dmgAddV50" title="Stat Points, 0 to 32"><span>+</span><input class="dmgBoxSp" type="text" inputmode="numeric" pattern="[0-9]*" maxlength="2" autocomplete="off" value="${st.sp[i]}" data-action="dmgSP" data-id="${id}" data-i="${i}" aria-label="${STAT_SHORT[k]} Stat Points"${ov?' readonly':''}></label></div>`;}).join('');
   const stageKey=side==='atk'?'slDmgAtkStage':'slDmgDefStage';
   const stageLabel=side==='atk'?'Attack stage':'Defense stage';
   return `<div class="dmgSide">${head}
-    <div class="dmgCard">
-      <div class="dmgCardHead"><img alt="${esc((m)&&(m).name||'')}" loading="lazy" src="${spriteBig(m)}" onerror="this.style.visibility='hidden'"><div class="dmgCardNameV48"><b>${esc(m.name)}</b><div class="chipBar">${m.t.map(t=>typeBadge(t,true)).join('')}</div></div><button class="btn small dmgInfoV48" data-action="detail" data-id="${id}" title="Full info: edit the build">Info</button></div>
+    <div class="dmgCard dmgCardV89">${S._dmgPresetOpen===side?dmgPresetPopHTML(id,side,ov):''}
+      <div class="dmgCardHead"><img alt="${esc((m)&&(m).name||'')}" loading="lazy" src="${spriteBig(m)}" onerror="this.style.visibility='hidden'"><div class="dmgCardNameV48"><div class="dmgNameRowV89"><b>${esc(m.name)}</b><button class="dmgPresetBtnV89${S._dmgPresetOpen===side?' on':''}" data-action="dmgPresetOpen" data-side="${side}" title="Builds for ${esc(m.name)}: tournaments, the ladder, Showdown and Smogon" aria-expanded="${S._dmgPresetOpen===side}">${esc(ov?ov.label.split(' \u00b7 ')[0]:'My build')} \u25be</button></div><div class="chipBar">${m.t.map(t=>typeBadge(t,true)).join('')}</div></div><button class="btn small dmgInfoV48" data-action="detail" data-id="${id}" title="Full info: edit the build">Info</button></div>
       <div class="dmgBoxGridV48" id="dmgStatLine-${side}">${boxes}</div>
       <div class="tiny dmgBoxNoteV48">Stat Points: <b class="${tot>66?'over':''}">${tot}</b> / 66</div>
     </div>
     <div class="dmgBuild">
       <div class="dmgBuildHead">Build</div>
-      ${natureComboHTML(id)}
-      ${itemComboHTML(id)}
-      <div class="dmgStageRowV48"><span class="tiny">Stat stage</span><select data-action="dmgStgStat" data-side="${side}" aria-label="Stat">${['atk','def','spa','spd','spe'].map(x=>`<option value="${x}" ${x===dmgStgStatOf(side)?'selected':''}>${STAT_SHORT[x]}${+stg[x]?' \u2022':''}</option>`).join('')}</select><select data-action="dmgStgN" data-side="${side}" aria-label="Stages">${dmgStageOptions(+stg[dmgStgStatOf(side)]||0)}</select></div>
+      ${ov?dmgOvSummaryHTML(ov,side):natureComboHTML(id)+itemComboHTML(id)}
+      ${S.slExpand?dmgBattleHTML(id,side,ov):`<div class="dmgStageRowV48"><span class="tiny">Stat stage</span><select data-action="dmgStgStat" data-side="${side}" aria-label="Stat">${['atk','def','spa','spd','spe'].map(x=>`<option value="${x}" ${x===dmgStgStatOf(side)?'selected':''}>${STAT_SHORT[x]}${+stg[x]?' \u2022':''}</option>`).join('')}</select><select data-action="dmgStgN" data-side="${side}" aria-label="Stages">${dmgStageOptions(+stg[dmgStgStatOf(side)]||0)}</select></div>`}
     </div>
     <!--dmgExtra-->
   </div>`;
@@ -12684,7 +12921,7 @@ function statLab(){
   else if(S.slTab==='damage'){
     if(!S.slDmgAtk||!BY_ID[S.slDmgAtk])S.slDmgAtk=(team[0]&&team[0].id)||null;
     const atkId=S.slDmgAtk,A=BY_ID[atkId];
-    const atkSet=atkId?getSet(atkId):{moves:[]};
+    const atkOv=dmgOv('atk'),atkSet=atkOv||(atkId?getSet(atkId):{moves:[]});   /* 8.7.0: a picked Smogon set stands in for the build */
     const picked=(atkSet.moves||[]).filter(Boolean);
     const moveOpts=picked.length?picked:(atkId?topMovesFor(atkId,12).map(x=>x.name):[]);
     /* 2.6.0 - The owner: "I put Flamethrower on and it said it didn't have that move." The engine was
@@ -12699,7 +12936,7 @@ function statLab(){
     /* Chunk N: the pre-selected move buttons were redundant with the search and
        often mis-picked (Alakazam offered Giga Impact). Removed; the search is the
        single way to choose, and it now ranks by real usage. */
-    const src=picked.length?`Using the ${picked.length} move${picked.length>1?'s':''} you built.`:`No moves set yet — showing top learnable moves.`;
+    const src=atkOv?`Using the moves of the Smogon set \u201c${esc(atkOv.label)}\u201d.`:picked.length?`Using the ${picked.length} move${picked.length>1?'s':''} you built.`:`No moves set yet — showing top learnable moves.`;
     const atkQ=(S._openField==='dmg-atk'?(S._openFieldQuery||''):'').trim().toLowerCase();
     const atkResults=S._openField==='dmg-atk'?comboPool().filter(m=>(!atkQ||m.name.toLowerCase().includes(atkQ))).sort((a,b)=>fmtRank(a)-fmtRank(b)||a.name.localeCompare(b.name)).slice(0,40):[];
     const atkRows=atkResults.map(m=>`<button class="searchSelectRow slCompareResultRow" data-action="comboPick" data-target="slDmgAtk" data-value="${m.id}"><img alt="${esc((m)&&(m).name||'')}" loading="lazy" src="${spriteSm(m)}" onerror="this.style.visibility='hidden'"><span>${esc(m.name)}</span></button>`).join('')||'<div class="tiny" style="padding:8px">No matches.</div>';
@@ -12723,11 +12960,12 @@ function statLab(){
     const atkSide=dmgSideHTML(atkId,'atk',team,atkSearch,'Attacker — from your team, or search');
     const defSearchList=comboSelectHTML('dmg-def','Search any Pokémon…',defRows,'<span class="tiny">🔍 Search any Pokémon…</span>');
     const defSide=dmgSideHTML(defId,'def',team,defSearchList,'Defender — from your team, or search');
-    const dmgOptsNow={crit:critOn,singleTarget:oneTgtOn,weather,terrain,hpPct,oppId:defId,oppPreset,screen:screenOn,helpingHand:hhOn,atkStatused:atkStatOn,atkBurned:burnOn,defNotFullHP:defDamagedOn,atkStage:+(dmgStagesOf('atk')[((moveInfo(mv)||{}).category==='Special')?'spa':'atk']||0),defStage:+(dmgStagesOf('def')[((moveInfo(mv)||{}).category==='Special')?'spd':'def']||0),atkBoosts:dmgStagesOf('atk'),defBoosts:dmgStagesOf('def')};
+    const _defOv=dmgOv('def');
+    const dmgOptsNow={x:dmgXFor('atk'),atkSet:atkOv||null,defSet:_defOv||null,crit:critOn,singleTarget:oneTgtOn,weather,terrain,hpPct,oppId:defId,oppPreset:_defOv?'':oppPreset,screen:screenOn,helpingHand:hhOn,atkStatused:atkStatOn,atkBurned:burnOn,defNotFullHP:defDamagedOn,atkStage:+(dmgStagesOf('atk')[((moveInfo(mv)||{}).category==='Special')?'spa':'atk']||0),defStage:+(dmgStagesOf('def')[((moveInfo(mv)||{}).category==='Special')?'spd':'def']||0),atkBoosts:dmgStagesOf('atk'),defBoosts:dmgStagesOf('def')};
     const d=A&&D&&mv?dmgVs(atkId,defId,mv,dmgOptsNow):null;
-    const aSpe=atkId?Math.floor(displayStats(atkId)[5]*stageMult(+dmgStagesOf('atk').spe||0)):0,dSpe=D?Math.floor(displayStats(defId)[5]*stageMult(+dmgStagesOf('def').spe||0)):0;   /* 4.2.0: Speed stages */
+    const aSpe=atkId?Math.floor(displayStats(atkId,atkOv||undefined)[5]*stageMult(+dmgStagesOf('atk').spe||0)):0,dSpe=D?Math.floor(displayStats(defId,_defOv||undefined)[5]*stageMult(+dmgStagesOf('def').spe||0)):0;   /* 4.2.0: Speed stages */
     const speedRead=D?(aSpe>dSpe?`<b style="color:#5bd47b">${esc(A.name)} outspeeds</b> (${aSpe} vs ${dSpe})`:aSpe<dSpe?`<b style="color:#f0656b">${esc(D.name)} outspeeds</b> (${dSpe} vs ${aSpe})`:`<b style="color:var(--gold)">Speed tie</b> (${aSpe} vs ${dSpe})`):'';
-    const atkAbilityId=toId(atkSet.ability||''),defAbilityId=D?toId(getSet(defId).ability||''):'';
+    const atkAbilityId=toId(atkSet.ability||''),defAbilityId=D?toId((dmgOv('def')||getSet(defId)).ability||''):'';
     /* 1.20.0 — name the spread rather than making the reader trust "What people run". If the
        app is going to substitute somebody else's build for yours, it should say whose.
        Placed HERE, not beside `oppPreset`, because `D` is declared further down and reaching it
@@ -12751,7 +12989,7 @@ function statLab(){
     const notChamp=mvIdSel&&!champMoveKnown(mvIdSel);
     const conditionControls=`<div class="dmgConditions">
         <label class="tiny">Weather<select data-action="slDmgWeather"><option value="none" ${weather==='none'?'selected':''}>None</option><option value="rain" ${weather==='rain'?'selected':''}>Rain</option><option value="sun" ${weather==='sun'?'selected':''}>Sun</option><option value="sand" ${weather==='sand'?'selected':''}>Sand</option><option value="snow" ${weather==='snow'?'selected':''}>Snow</option></select></label>
-        <label class="tiny">${esc(D.name)} spread<select data-action="slDmgOppSpread" title="You do not know their spread. Check against what people actually run, or a corner of the format, instead of against your own set.">${SPREAD_PRESETS.map(([v,l])=>`<option value="${v}" ${oppPreset===v?'selected':''}>${esc(l)}</option>`).join('')}</select>${realNote?`<span class="tiny" style="opacity:.75">${realNote}</span>`:''}</label>
+        ${_defOv?'':`<label class="tiny">${esc(D.name)} spread<select data-action="slDmgOppSpread" title="You do not know their spread. Check against what people actually run, or a corner of the format, instead of against your own set.">${SPREAD_PRESETS.map(([v,l])=>`<option value="${v}" ${oppPreset===v?'selected':''}>${esc(l)}</option>`).join('')}</select>${realNote?`<span class="tiny" style="opacity:.75">${realNote}</span>`:''}</label>`}
         <label class="tiny">Terrain<select data-action="slDmgTerrain"><option value="none" ${terrain==='none'?'selected':''}>None</option><option value="electric" ${terrain==='electric'?'selected':''}>Electric</option><option value="grassy" ${terrain==='grassy'?'selected':''}>Grassy</option><option value="psychic" ${terrain==='psychic'?'selected':''}>Psychic</option><option value="misty" ${terrain==='misty'?'selected':''}>Misty</option></select></label>
         ${hpNeeded?`<label class="tiny">${hpNeeded==='user'?esc(A.name):esc(D.name)} current HP<input type="range" min="1" max="100" value="${hpPct}" aria-label="Target HP percent" data-action="slDmgHPPct" style="width:110px"> <b>${hpPct}%</b></label>`:''}
         ${spreadMove?`<label class="dmgSpreadToggle"><input type="checkbox" data-action="slDmgOneTarget" ${oneTgtOn?'checked':''}> Only one target left (drops the spread ×0.75)</label>`:''}
@@ -12784,7 +13022,8 @@ function statLab(){
        discovered. */
     const bothWays=(()=>{
       if(!A||!D)return {atk:'',def:''};
-      const fourOf=id=>{const st=getSet(id),picked=(st.moves||[]).filter(Boolean);
+      const ovOf=id=>id===atkId?atkOv:id===defId?_defOv:null;
+      const fourOf=id=>{const st=ovOf(id)||getSet(id),picked=(st.moves||[]).filter(Boolean);
         if(picked.length)return picked.slice(0,4);
         /* Fallback only. A matrix of Protect, Endure and Helping Hand is a matrix of
            "status", which answers nothing — and it is what the unfiltered ranking returns
@@ -12798,7 +13037,7 @@ function statLab(){
         const chip=inf.type?`<span class="miniType" style="background:${typeFill(inf.type)}">${esc(inf.type)}</span>`:'';
         const head=`<span class="tiny">${selected?'▸ ':''}${esc(inf.name||name)}</span>${chip}`;
         if(inf.category==='Status')return `<div class="dmgOutcomeCell">${head}<span class="tiny">status</span></div>`;
-        const r=dmgVs(from,to,name,{weather,terrain,oppId:defId,oppPreset});
+        const r=dmgVs(from,to,name,{weather,terrain,oppId:defId,oppPreset:_defOv?'':oppPreset,atkSet:ovOf(from),defSet:ovOf(to),x:dmgXFor(from===atkId?'atk':'def')});
         if(!r)return `<div class="dmgOutcomeCell">${head}<span class="tiny">no numbers</span></div>`;
         if(r.eff===0)return `<div class="dmgOutcomeCell">${head}<b class="good">immune</b></div>`;
         return `<div class="dmgOutcomeCell">${head}<b class="${r.ko===1?'bad':r.ko<=3?'':'good'}">${r.pctMin}-${r.pctMax}%</b><span class="tiny">${r.koText}</span>${r.eff!==1?`<span class="tiny">${r.eff}×</span>`:''}${r.note?`<span class="tiny">${esc(r.note)}</span>`:''}</div>`;
@@ -12813,7 +13052,13 @@ function statLab(){
       return {atk:`<div class="dmgResult dmgSideMovesV48">${side(atkId,defId,`${esc(A.name)}'s moves into ${esc(D.name)}`)}${note}</div>`,
               def:`<div class="dmgResult dmgSideMovesV48">${side(defId,atkId,`${esc(D.name)}'s moves into ${esc(A.name)}`)}${note}</div>`};
     })();
-    const resultBlock=(A&&D)?`${outcomeBar}<div class="dmgResult">${conditionControls}</div>${(mv&&d&&d.max>0)?solverHTML(atkId,defId,mv,dmgOptsNow,oppPreset):''}<div class="dmgSwapRowV48"><button class="btn small ghost" data-action="slDmgSwap" title="Make the defender the attacker and the attacker the defender">\u21c4 Swap sides</button></div>`:'';
+    /* 8.8.0: the expanded view's extras (see vsMetaHTML); the page-sized tab only lists what is switched on */
+    const EXP=!!S.slExpand,xOn=dmgXActive();
+    const xField=EXP&&A&&D?`<div class="dmgXFieldV88"><span class="tiny">${esc(D.name)}'s side and the field</span>${DMG_FIELD.map(([k,l])=>`<label class="dmgSpreadToggle"><input type="checkbox" data-action="dmgXF" data-k="${k}" ${dmgX().f[k]?'checked':''}> ${l}</label>`).join('')}</div>`
+      :(!EXP&&xOn.length?`<div class="tiny dmgXOnV88">Also applied (set in the bigger view): ${xOn.map(esc).join(' \u00b7 ')} <a href="#" data-action="dmgXClear">clear</a></div>`:'');
+    const _rolls=d&&Array.isArray(d.rolls)?(Array.isArray(d.rolls[0])?d.rolls.map(h=>'('+h.join(', ')+')').join(' + '):d.rolls.join(', ')):'';
+    const xDetail=EXP&&d&&d.max>0?`<div class="dmgDetailV88"><div class="dmgBuildHead">Calc <button class="btn small ghost" data-action="dmgCopyDesc" data-text="${esc(d.desc||'')}" title="Copy the calc line">Copy</button></div><div class="dmgDescV88">${esc(d.desc||'')}</div><div class="tiny">Damage rolls (of ${d.hp} HP)</div><div class="dmgRollsV88">${esc(_rolls)}</div></div>`:'';
+    const resultBlock=(A&&D)?`${outcomeBar}${xDetail}<div class="dmgResult">${conditionControls}${xField}</div>${(mv&&d&&d.max>0)?solverHTML(atkId,defId,mv,dmgOptsNow,oppPreset):''}<div class="dmgSwapRowV48"><button class="btn small ghost" data-action="slDmgSwap" title="Make the defender the attacker and the attacker the defender">\u21c4 Swap sides</button></div>`:'';
     /* Run 9 + Run 5.2/5.3: three columns at full width — attacker, a middle
        column carrying move / weather / modifiers / outcome, then defender.
        Run 5's original wording asked for the move search and outcome to stack
@@ -12827,7 +13072,7 @@ function statLab(){
           ${resultBlock}
         </div>
         ${defSide.replace('<!--dmgExtra-->',bothWays.def||'')}
-      </div></div>`;}
+      </div>${EXP&&A&&D?vsMetaHTML(atkId,defId,atkOv,_defOv,weather,terrain):''}</div>`;}
   else if(S.slTab==='benchmarks'){const G=(title,cap,vals)=>`<div class="sectionCard"><h4>${title} <span class="tiny">${cap}</span></h4><div class="refGrid">${vals.map(([n,l])=>`<div class="refTile"><b>${n}</b><span>${l}</span></div>`).join('')}</div></div>`;
     const maxRow=STAT_KEYS.map(k=>{const i=STAT_KEYS.indexOf(k);const legal=ROSTER.filter(m=>m.championsLegal!==false);const bestBase=Math.max(...legal.map(m=>m.s[i]));return [calcCols(bestBase,k,{sp:32,align:k==='hp'?'neu':'pos'}).main,STAT_SHORT[k]];});
     body=G('General strong stats','a quick “is this competitive?” read',[[90,'HP'],[110,'ATK'],[90,'DEF'],[110,'SPA'],[90,'SPD'],[100,'SPE']])
@@ -13876,6 +14121,11 @@ function undoLast(){
   const snap=_undoSnap,label=_undoLabel;_undoSnap=null;
   try{const p=JSON.parse(snap);S={...S,...p};}catch(e){deckWarn('undoLast',e);toast('Undo failed — the snapshot was unreadable.');return false;}
   save();render();try{if(tlOpen())openTeamList(true);}catch(e){deckWarn('undo team list',e);}toast(`Undid: ${label}.`);return true;}
+document.addEventListener('keydown',e=>{   /* 8.7.0: Esc closes the expanded Stats Lab when no window is open above it */
+  if(e.key==='Escape'&&S._dmgPresetOpen&&!document.querySelector('.modal.on,.drawer.on')){S._dmgPresetOpen=null;renderKeepFocus();return;}   /* 8.8.1: the build list first */
+  if(e.key!=='Escape'||!S.slExpand||document.querySelector('.modal.on,.drawer.on'))return;
+  const t=e.target,tag=(t&&t.tagName||'').toLowerCase();if(tag==='input'||tag==='textarea')return;
+  S.slExpand=false;renderKeepFocus();});
 document.addEventListener('keydown',e=>{
   if(!(e.key==='z'||e.key==='Z')||!(e.ctrlKey||e.metaKey)||e.shiftKey||e.altKey)return;
   /* never steal undo from a field the person is typing in */
@@ -14813,7 +15063,8 @@ function segRetarget(b){
     if(S.bt&&typeof btDraft==='function'){const d=btDraft();
       if(d.format!==S.format&&!d.youBrought.length&&!d.oppBrought.length)d.format=S.format;}
     save();render();return;}
-  if(a==='statView'){S.statView=b.dataset.v==='full'?'full':'single';save();render();return;}
+  /* 8.6.0 - The owner: the Single/Full toggle should "switch on any click on either side" */
+  if(a==='statView'){S.statView=statView()==='full'?'single':'full';save();render();return;}
   if(a==='statPin'){const id=b.dataset.id,p=statPins();
     const at=p.indexOf(id);
     if(at>=0)p.splice(at,1);
@@ -14869,7 +15120,7 @@ function segRetarget(b){
      suites drive it directly and it is one line to wire up again if a shortcut is ever wanted
      somewhere it belongs. */
   if(a==='togMergeMegas'){S.mergeMegas=!S.mergeMegas;save();render();return;}
-  if(a==='filterMegaView'){const f=ensureFilterDefaults(b.dataset.scope);f.megaView=f.megaView==='on'?'':'on';save();renderKeepFocus();return;}
+  if(a==='filterMegaView'){const f=ensureFilterDefaults(b.dataset.scope);f.megaView=b.dataset.v?(b.dataset.v==='all'?'':b.dataset.v):(f.megaView==='on'?'':'on');save();renderKeepFocus();return;}
   if(a==='filterMegas'){const f=ensureFilterDefaults(b.dataset.scope);
     /* cycles inherit -> on -> off -> inherit, so a browser can opt out as well as in */
     f.megas=f.megas==='on'?'off':f.megas==='off'?'':'on';save();renderKeepFocus();return;}
@@ -14909,6 +15160,25 @@ function segRetarget(b){
   if(a==='slStageClear'){S.slStages={};save();renderKeepFocus();return;}
   if(a==='slTsStat'){S.slTsStat=b.dataset.k;renderKeepFocus();return;}
   if(a==='slDmgAtk'){S.slDmgAtk=b.dataset.id;S.slDmgMove='';renderKeepFocus();return;}
+  if(a==='dmgPresetOpen'){S._dmgPresetOpen=S._dmgPresetOpen===b.dataset.side?null:b.dataset.side;
+    /* placed from the button on screen and kept inside the window, so it is never cut off by the panel's scroll box */
+    const r=b.getBoundingClientRect(),W=Math.min(560,innerWidth*0.9),H=Math.min(520,innerHeight*0.7);
+    S._dmgPresetAt={top:Math.round(Math.max(8,Math.min(r.bottom+6,innerHeight-H-8))),left:Math.round(Math.max(8,Math.min(b.dataset.side==='def'?r.right-W:r.left,innerWidth-W-8)))};
+    renderKeepFocus();return;}
+  if(a==='dmgPresetClose'){S._dmgPresetOpen=null;renderKeepFocus();return;}
+  if(a==='dmgPresetPick'){dmgApplyPreset(b.dataset.side,b.dataset.i);S._dmgPresetOpen=null;renderKeepFocus();return;}
+  if(a==='dmgXClear'){S.slDmgX={};renderKeepFocus();return;}
+  if(a==='dmgCopyDesc'){const t=b.dataset.text||'';(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(()=>toast('Copied the calc line.')).catch(()=>toast('Copy failed; select the text instead.'));return;}
+  if(a==='dmgVsDir'){S.slDmgVs=b.dataset.v==='in'?'in':'out';renderKeepFocus();return;}
+  if(a==='dmgVsPick'){const id=b.dataset.id,k=b.dataset.k,side=S.slDmgVs==='in'?'atk':'def';const x=setsFor(id).find(y=>y.k===k)||topMetaBuild(id);
+    S.slDmgSet=S.slDmgSet||{};if(side==='atk'){S.slDmgAtk=id;S.slDmgMove=x?(x.moves.find(n=>((moveInfo(n)||{}).category)!=='Status')||''):'';}else S.slDmgDef=id;
+    if(x)S.slDmgSet[side]=x;else delete S.slDmgSet[side];renderKeepFocus();return;}
+  if(a==='slDmgSetClear'){if(S.slDmgSet)delete S.slDmgSet[b.dataset.side];renderKeepFocus();return;}
+  if(a==='slDmgSetCopy'){const ov=dmgOv(b.dataset.side);if(!ov)return;pushUndo('copying '+ov.label);   /* 8.7.0: the only path from a Smogon set into a saved build */
+    const st=getSet(ov.id);st.sp=ov.sp.slice();st.plus=ov.plus;st.minus=ov.minus;if(ov.item)st.item=ov.item;if(ov.setAbility||ov.ability)st.ability=ov.setAbility||ov.ability;
+    if(ov.moves.length)st.moves=[...ov.moves,'','','',''].slice(0,4);
+    delete S.slDmgSet[b.dataset.side];save();renderKeepFocus();toast(`Copied “${ov.label}” into ${BY_ID[ov.id].name}'s build. Ctrl+Z undoes.`,2600);return;}
+  if(a==='slExpand'){S.slExpand=!S.slExpand;renderKeepFocus();return;}
   /* 1.32.0 — The owner: "I can't actually change the Pokemon on the right side." There was no
      handler. dmgSideHTML emits data-action="slDmgDef" for the defender's team chips and
      only the attacker's was ever wired, so every click on the right half did nothing. The
@@ -14930,7 +15200,7 @@ function segRetarget(b){
   if(a==='auditJobClear'){S.auditJob='';save();auditRefresh();return;}
   if(a==='auditTheme'){S.teamTheme=b.dataset.v||'';save();auditRefresh();return;}
   if(a==='slSolveToggle'){S.slSolveOpen=!S.slSolveOpen;renderKeepFocus();return;}
-  if(a==='slDmgSwap'){const x=S.slDmgAtk;S.slDmgAtk=S.slDmgDef;S.slDmgDef=x;dmgStagesOf('atk');const g=S.slDmgStg;S.slDmgStg={atk:g.def||{},def:g.atk||{}};
+  if(a==='slDmgSwap'){const x=S.slDmgAtk;S.slDmgAtk=S.slDmgDef;S.slDmgDef=x;if(S.slDmgSet)S.slDmgSet={atk:S.slDmgSet.def,def:S.slDmgSet.atk};{const X=dmgX();S.slDmgX={atk:X.def,def:X.atk,f:X.f};}dmgStagesOf('atk');const g=S.slDmgStg;S.slDmgStg={atk:g.def||{},def:g.atk||{}};
     const ss=S.slDmgStgStat||{};S.slDmgStgStat={atk:ss.def,def:ss.atk};S.slDmgMove='';save();renderKeepFocus();return;}
   if(a==='slSolveSR'){S.slSolveSR=!S.slSolveSR;renderKeepFocus();return;}
   if(a==='slSolveSand'){S.slSolveSand=!S.slSolveSand;renderKeepFocus();return;}
@@ -14997,8 +15267,12 @@ function segRetarget(b){
      because moveSlotPick was already on the click dispatcher. */
   if(a==='comboPick'){
     const tgt=b.dataset.target,val=b.dataset.value;
-    if(tgt==='slDmgAtk'){S.slDmgAtk=val;S.slDmgMove='';}
-    else if(tgt==='slDmgDef'){S.slDmgDef=val;}
+    if(tgt==='slDmgAtk'||tgt==='slDmgDef'){const side=tgt==='slDmgAtk'?'atk':'def';
+      if(side==='atk'){S.slDmgAtk=val;S.slDmgMove='';}else S.slDmgDef=val;
+      /* 8.8.0: a Pokemon searched for (not one of yours) arrives with its top tournament or ladder build */
+      const tb=!(S.team||[]).includes(val)&&S.slDmgAutoMeta!==false?topMetaBuild(val):null;
+      if(tb){S.slDmgSet=S.slDmgSet||{};S.slDmgSet[side]=tb;if(side==='atk'){S.slDmgAtk=tb.id;S.slDmgMove=tb.moves.find(n=>((moveInfo(n)||{}).category)!=='Status')||tb.moves[0]||'';}else S.slDmgDef=tb.id;}
+      else if(S.slDmgSet)delete S.slDmgSet[side];}
     else if(tgt==='slAnchor'){S.slAnchor=val;}
     else if(tgt==='cmpRight'){S.cmpRight=val;}
     else if(tgt==='slDmgMove'){S.slDmgMove=val;}
@@ -16062,7 +16336,7 @@ function boxExportJSON(){
 /* Applying them is shared, because three importers need identical behaviour and the box
    one previously had none at all. Additive on purpose: importing a box merges into yours,
    so wiping labels you already had would be a surprise nobody asked for. */
-/* 1.30.0 — THE BUG THE OWNER PROVED WITH A FILE. His export carried champOnly correctly and the
+/* 1.30.0 — THE BUG THE OWNER PROVED WITH A FILE. The export carried champOnly correctly and the
    import dropped it, because BOTH box import paths — the pasted-text button and the file
    picker — call parseImport() directly and never reach loadAnyJson(). The branch added in
    1.28.0 was dead code from the day it shipped: it lived in a function the box importer does
@@ -17034,27 +17308,31 @@ function dmgVs(atkId,defId,moveName,opts={}){
 function dmgVsEngine(atkId,defId,moveName,moveId,info,opts){
   const{weather='none',terrain='none',screen=false,helpingHand=false,atkStage=0,defStage=0,
     atkStatused=false,atkBurned=false,defNotFullHP=false,hpPct=100,oppId='',oppPreset='',
-    crit=false,singleTarget=false,atkSet=null,defSet=null,atkBoosts=null,defBoosts=null}=opts;
+    crit=false,singleTarget=false,atkSet:atkSet0=null,defSet:defSet0=null,atkBoosts=null,defBoosts=null,x=null}=opts;
+  /* 8.8.0: the expanded calc's per-side battle state (ability, status, current HP) and field extras, all optional */
+  const xa=(x&&x.atk)||{},xd=(x&&x.def)||{},xf=(x&&x.f)||{};
+  const atkSet=xa.ab?Object.assign({},atkSet0||{},{ability:xa.ab}):atkSet0,defSet=xd.ab?Object.assign({},defSet0||{},{ability:xd.ab}):defSet0;
   const S_=champEngine(),g=champGen();
   const A=BY_ID[atkId],D=BY_ID[defId];if(!A||!D)return null;
   const aPre=(oppPreset&&oppId===atkId)?oppPreset:'',dPre=(oppPreset&&oppId===defId)?oppPreset:'';
   const frac=Math.max(1,Math.min(100,+hpPct||100))/100;
-  const status=atkBurned?'brn':atkStatused?'psn':'';
+  const status=xa.status||(atkBurned?'brn':atkStatused?'psn':'');
   /* HP is read from a throwaway build so the fraction is of the right maximum. */
   let aHP=null,dHP=null;
   if(SC_HP_USER.has(moveId)&&frac<1)aHP=Math.round(scMon(atkId,{preset:aPre,setOv:atkSet}).maxHP()*frac);
   const dMax=scMon(defId,{preset:dPre,side:'def',setOv:defSet}).maxHP();
   if(SC_HP_TARGET.has(moveId)&&frac<1)dHP=Math.round(dMax*frac);
   else if(defNotFullHP)dHP=dMax-1;
+  if(xd.hp!=null&&+xd.hp<100&&dHP==null)dHP=Math.max(1,Math.round(dMax*(+xd.hp)/100));
   const P=scMon(atkId,{preset:aPre,boost:+atkStage||0,side:'atk',status,curHP:aHP,setOv:atkSet,boosts:atkBoosts});
-  const Q=scMon(defId,{preset:dPre,boost:+defStage||0,side:'def',curHP:dHP,setOv:defSet,boosts:defBoosts});
+  const Q=scMon(defId,{preset:dPre,boost:+defStage||0,side:'def',status:xd.status||'',curHP:dHP,setOv:defSet,boosts:defBoosts});
   const physical=info.category==='Physical';
   const doubles=appFormat()!=='singles';
   const F=new S_.Field({gameType:doubles?'Doubles':'Singles',
     weather:weather&&weather!=='none'?weather[0].toUpperCase()+weather.slice(1):undefined,
     terrain:terrain&&terrain!=='none'?terrain[0].toUpperCase()+terrain.slice(1):undefined,
     attackerSide:{isHelpingHand:!!helpingHand},
-    defenderSide:{isReflect:!!screen&&physical,isLightScreen:!!screen&&!physical}});
+    defenderSide:{isReflect:(!!screen&&physical)||!!xf.reflect,isLightScreen:(!!screen&&!physical)||!!xf.lscreen,isAuroraVeil:!!xf.veil,isFriendGuard:!!xf.fguard},isGravity:!!xf.gravity});
   const mvData=g.moves.get(moveId);
   const mOpt={ability:P.ability,item:P.item,species:P.name,isCrit:!!crit};
   if(singleTarget)mOpt.overrides={target:'normal'};
@@ -17088,7 +17366,8 @@ function dmgVsEngine(atkId,defId,moveName,moveId,info,opts){
   const hitNote=hitsLo?(hitsLo===hitsHi?`\u00d7${hitsHi} hits`:`\u00d7${hitsLo}-${hitsHi} hits`)
     :(mvRes.hits>1?`\u00d7${mvRes.hits} hits`:'');
   const ko=koCount(max,hp);
-  return{min,max,hits,hp,eff,stab,ko,koText:koLabel(ko),
+  let rolls=null,desc='';try{const d=rLo.damage;rolls=Array.isArray(d)?(Array.isArray(d[0])?d.map(h=>h.slice()):d.slice()):[d];desc=rLo.desc();}catch(e){/* no text for this one */}
+  return{min,max,hits,hp,eff,stab,ko,koText:koLabel(ko),rolls,desc,
     pctMin:+(min/hp*100).toFixed(1),pctMax:+(max/hp*100).toFixed(1),
     move:mvData.name,category:mvRes.category,type:mvRes.type,bp,
     note:[bp!==(info.basePower||0)?`base power ${bp} in this matchup`:'',
@@ -19363,6 +19642,7 @@ function statFilterList(){
      separate by default". The chart lists raw roster rows, Megas already included, so the swap
      here is only the removal: a base with a legal Mega leaves, and its Megas stay. */
   if(sf.megaView==='on'){const mv=megaViewMap();list=list.filter(m=>!mv[m.id]);}
+  else if(sf.megaView==='base')list=list.filter(m=>!m.mg);   /* 8.6.0 */
   return list;
 }
 /* v1.8.0: this used to pull starred rows to the top. The owner changed his mind and he is right —
@@ -19384,7 +19664,7 @@ function statFullRows(){
   const sc=S.stats.sortColFull||'bst', dir=S.stats.sortDirFull||'desc';
   rows.sort((a,b)=>{
     if(sc==='name')return dir==='asc'?a.m.name.localeCompare(b.m.name):b.m.name.localeCompare(a.m.name);
-    const av=sc==='bst'?a.bst:((a.trip[sc]||{}).nat??0), bv=sc==='bst'?b.bst:((b.trip[sc]||{}).nat??0);
+    const av=sc==='bst'?a.bst:((a.trip[sc]||{}).base??0), bv=sc==='bst'?b.bst:((b.trip[sc]||{}).base??0);   /* 8.6.0: base, the bold figure */
     if(av===bv)return a.m.name.localeCompare(b.m.name);
     return dir==='asc'?av-bv:bv-av;
   });
@@ -19462,7 +19742,9 @@ function statsFullPage(){
   const rows=statFullRows(), sc=S.stats.sortColFull||'bst', dir=S.stats.sortDirFull||'desc';
   const cols=[{k:'name',l:'Pokémon'}].concat(STAT_KEYS.map(k=>({k,l:STAT_SHORT[k]||k}))).concat([{k:'bst',l:'BST'}]);
   const head=cols.map(c=>`<th data-action="statSortFull" data-col="${c.k}" class="${c.k===sc?'sortOn '+dir:''}"${c.k==='name'?'':' style="text-align:right"'}>${esc(c.l)}</th>`).join('')+'<th></th>';
-  const best={}; STAT_KEYS.forEach(k=>best[k]=Math.max(1,...rows.map(r=>r.trip[k].nat)));
+  /* 8.6.0 - The owner: Full mode "should highlight the base stats instead of the invested stats". The base
+     (Level 50, 0 SP) figure is the bold one, the gold best-in-column mark and the column sort. */
+  const best={}; STAT_KEYS.forEach(k=>best[k]=Math.max(1,...rows.map(r=>r.trip[k].base)));
   const pins=new Set(statPins());
   const body=rows.length?rows.map((r,i)=>{
     const m=r.m,tc=C[m.t[0]]||'#38b8c7';
@@ -19471,11 +19753,11 @@ function statsFullPage(){
     return `<tr class="trow ${pins.has(m.id)?'starRow':''}" data-id="${m.id}" style="--rowType:${tc}">
       <td class="nameCell"><div class="nameInner"><div class="statRank">#${i+1}</div><img alt="${esc((m)&&(m).name||'')}" class="statSprite" loading="lazy" decoding="async" src="${spriteBig(m)}" onerror="this.onerror=null;this.src='${spriteSm(m)}'"><div><div class="statName">${esc(m.name)}${m.mg?'<span class="megaTag">MEGA</span>':''}</div><span class="tstack">${(m.t||[]).map(t=>typeBadge(t,true)).join('')}${mr.map(x=>`<span class="tagChip">${esc(x)}</span>`).join('')}${mu?`<span class="chip">${esc(usageShown(m).replace(' in ',' '))}</span>`:''}</span></div></div></td>
       ${STAT_KEYS.map(k=>{const t=r.trip[k];
-        return `<td class="fullCell${t.nat===best[k]?' bestCell':''}"><span class="fBase">${t.base}</span><span class="fSep">/</span><span class="fMax">${t.max}</span><span class="fSep">/</span><b>${t.nat}</b></td>`;}).join('')}
+        return `<td class="fullCell${t.base===best[k]?' bestCell':''}"><b>${t.base}</b><span class="fSep">/</span><span class="fMax">${t.max}</span><span class="fSep">/</span><span class="fMax">${t.nat}</span></td>`;}).join('')}
       <td class="fullCell bstCell"><b>${r.bst}</b></td>
       <td class="rowBtns">${statPinBtn(m.id)}<button class="btn small" data-action="detail" data-id="${m.id}">Info</button></td></tr>`;
   }).join(''):`<tr><td colspan="9"><div class="empty">Nothing matches that filter.</div></td></tr>`;
-  return `<div class="deckBox statDeck"><div class="deckHead"><p class="label">All six stats — ${rows.length} shown</p><span class="tiny">Each cell reads <b>base</b> / max points / <b>+ alignment</b>, at 32 SP. Items live on the compare card. Click a column to sort.</span></div><div class="deckBody tableWrap"><table class="statFullTable"><thead><tr>${head}</tr></thead><tbody>${body}</tbody></table></div></div>`;
+  return `<div class="deckBox statDeck"><div class="deckHead"><p class="label">All six stats — ${rows.length} shown</p><span class="tiny">Each cell reads <b>base</b> (Level 50, 0 SP) / max points / + alignment, at 32 SP. Items live on the compare card. Click a column to sort.</span></div><div class="deckBody tableWrap"><table class="statFullTable"><thead><tr>${head}</tr></thead><tbody>${body}</tbody></table></div></div>`;
 }
 /* 1.38.0 - THE RENDER REWRITE, part two: the Stat Chart body is PATCHED, not re-parsed.
    ================================================================================
@@ -19624,37 +19906,17 @@ const maxMain=Math.max(1,...rows.map(r=>r.c[barKey]));
   paintRegions('stats',[
     `<div class="deckHeadline"><h2>Stat Chart</h2><p>Every stat across the roster, in the same Level 50 numbers the Champions editor shows. Click any column to sort.</p></div>`,
     `  <div class="statBar">
-    ${statView()==='full'?'':`<div class="statTabs">${[['hp','HP'],['atk','Attack'],['def','Defense'],['spa','Sp. Atk'],['spd','Sp. Def'],['spe','Speed']].map(([k,l])=>`<button class="${st.stat===k?'on':''}" data-action="statStat" data-stat="${k}">${l}</button>`).join('')}</div>`}
-    ${statView()==='full'?'':`<div class="statAsmInline">
-      <span class="lv50Chip" title="Champions runs at Level 50">Lv50</span>
-      <!-- 1.14.0: the free investment field lives here as well as on Speed and Stats.
-           the owner could not find any of the 1.12.0 Stat Chart work, because the Speed and Stats
-           tab returns an add-your-team placeholder on an empty team and the Table tab is
-           where he actually reads the roster. A control nobody can reach is a control that
-           does not exist. Three preset options became 0 to 32, driving the same S.stats.sp
-           the presets did, so nothing downstream changed. Backticks are forbidden in here:
-           this comment sits inside a template literal, and the first draft of it broke the
-           whole file. -->
-      <!-- 1.27.0: THE SLIDER IS GONE. 1.26.0 measured it and defended it, because the
-           column beside it was mislabelled and hiding what it actually did. With that
-           fixed the owner looked again and still did not want it: "I'd actually rather it just
-           not have the slider and have the relevant stats for maxed and min investments."
-           He is right, and the reason is that a roster TABLE compares many Pokemon at one
-           setting; exploring one Pokemon across settings is the Stats Lab's job and the Lab
-           still has the field. Every value the slider and the alignment select could reach
-           at their ends is a permanent column now, so nothing is lost and nothing needs a
-           click. S.stats.sp and .align stay in state and still drive the Lab.
-           Backticks are forbidden in here: this comment sits inside a template literal and
-           the first draft of one broke the whole file. -->
-      <span class="tiny">Max 32 SP and min 0 SP, both alignments</span>
-      ${st.stat==='spe'?`<button class="lv50Chip ${S.slTsTR?'on':''}" data-action="slTsTR" title="Trick Room — reverses the order, slowest first">Trick Room</button>`:''}
-    </div>`}
     <div class="statBarRight">
       <input class="statFilterInput" placeholder="Filter: name, type, role, or spe&gt;120…" value="${esc(st.q)}" data-action="statFilter">
       <button class="ftog ${S.statBoxOnly?'on':''}" data-action="statBoxOnly" title="Only Pokémon in your box">Box only</button>
       <div class="statFilterSlot">${scopedFilters('statFilters')}</div>
       <div class="btSeg" title="Single reads one stat in depth; Full compares all six at once">${[['single','Single'],['full','Full']].map(([v,l])=>`<button class="btSegBtn${statView()===v?' on':''}" data-action="statView" data-v="${v}">${l}</button>`).join('')}</div>
     </div>
+    ${statView()==='full'?'':`<div class="statTabs">${[['hp','HP'],['atk','Attack'],['def','Defense'],['spa','Sp. Atk'],['spd','Sp. Def'],['spe','Speed']].map(([k,l])=>`<button class="${st.stat===k?'on':''}" data-action="statStat" data-stat="${k}">${l}</button>`).join('')}</div>`}
+    ${/* 8.6.0 - The owner: "remove the Lvl 50 and 'Max 32 SP and min 0 SP, both alignments'", and the stat
+         buttons go on the right side of the other controls, not pinned to the far end. The column heads
+         already say Max 32 and Min 0, and the page headline says Level 50. Trick Room stays, after them. */
+      (statView()!=='full'&&st.stat==='spe')?`<button class="lv50Chip ${S.slTsTR?'on':''}" data-action="slTsTR" title="Trick Room \u2014 reverses the order, slowest first">Trick Room</button>`:''}
   </div>`,
     `${statPins().length?starStrip:teamStrip}`,
     statView()==='full'?statsFullPage():`<div class="deckBox statDeck" id="statDeck"></div>`]);

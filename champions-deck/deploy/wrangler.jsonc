@@ -21,7 +21,7 @@
     // The script runs first only for /api/* and the page addresses (so it can forward old addresses to the domain).
     // Everything else (pictures, data, scripts) is a static file: free and unlimited. Free plan: 100,000 script
     // runs a day; past that these paths answer 429 until midnight UTC, and nothing is ever billed.
-    "run_worker_first": ["/api/*", "/", "/index.html", "/mobile", "/mobile.html", "/meta", "/meta.html",
+    "run_worker_first": ["/api/*", "/mcp", "/", "/index.html", "/mobile", "/mobile.html", "/meta", "/meta.html",
       "/home", "/home.html", "/about", "/about.html", "/privacy", "/privacy.html",
       "/extract", "/extract/", "/extract/index.html", "/extract/app.html"]
   },

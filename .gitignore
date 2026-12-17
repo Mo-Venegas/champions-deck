@@ -3,6 +3,7 @@ champions-deck/deploy/site/
 champions-deck/deploy/site-dev/
 champions-deck/deploy/.wrangler/
 champions-deck/deploy/dev.local.json
+champions-deck/deploy/mcp/gen/
 match-extractor/data/
 match-extractor/exports/
 match-extractor/config.json
