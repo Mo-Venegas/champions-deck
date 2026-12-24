@@ -1,7 +1,7 @@
 /* ===== Boot =====
    APP_VERSION and the file name move together (Champions Deck's rule): a feature bumps the
    minor digit, a fix the third. "Save a copy" keeps the version; it only refreshes the data. */
-const APP_VERSION = '4.1.1';
+const APP_VERSION = '4.1.2';
 
 async function mxBoot() {
   mxRestore();

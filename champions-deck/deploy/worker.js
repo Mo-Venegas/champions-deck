@@ -39,7 +39,10 @@ const PREFETCH = [
 ];
 const UA = 'ChampionsDeck/7 (+https://champions-deck.com/about)';
 
-const cors = h => { h.set('Access-Control-Allow-Origin', '*'); h.set('Access-Control-Expose-Headers', 'X-Relay'); h.set('X-Robots-Tag', 'noindex'); return h; };   /* 2026-12-17: /api answers are not pages; keeps them out of Search Console */
+/* 2026-12-21 (hardening review): every /api answer is data, never a page. sandbox + nosniff mean a relayed HTML page opened
+   directly can't run scripts as this site (it could otherwise read the apps' storage); fetch() in the apps is unaffected. */
+const cors = h => { h.set('Access-Control-Allow-Origin', '*'); h.set('Access-Control-Expose-Headers', 'X-Relay'); h.set('X-Robots-Tag', 'noindex');
+  h.set('X-Content-Type-Options', 'nosniff'); h.set('Content-Security-Policy', "sandbox; default-src 'none'"); return h; };   /* 2026-12-17: /api answers are not pages; keeps them out of Search Console */
 const say = (status, msg) => new Response(msg, { status, headers: cors(new Headers({ 'content-type': 'text/plain; charset=utf-8' })) });
 
 async function relay(request, env, ctx) {
@@ -47,6 +50,9 @@ async function relay(request, env, ctx) {
   let url;
   try { url = new URL(target); } catch { return say(400, 'u must be a full URL'); }
   if (url.protocol !== 'https:' || !(url.host in HOSTS)) return say(403, 'not an allowed source: ' + url.host);
+  /* 2026-12-21: GitHub raw is anyone's files; the apps only read PokeAPI's sprites there */
+  if (url.host === 'raw.githubusercontent.com' && !url.pathname.startsWith('/PokeAPI/sprites/')) return say(403, 'not an allowed path');
+  if (url.username || url.password) return say(400, 'no credentials in u');
   const ttl = HOSTS[url.host];
   const cache = caches.default;
   const key = new Request('https://relay.cache/' + url.href);
@@ -59,6 +65,8 @@ async function relay(request, env, ctx) {
   try {
     res = await fetch(url.href, { headers: { 'user-agent': UA, accept: request.headers.get('accept') || '*/*' }, cf: { cacheTtl: ttl } });
   } catch (e) { res = null; }
+  /* 2026-12-21: nothing the apps read is near this size; refuse instead of buffering it */
+  if (res && res.ok && +(res.headers.get('content-length') || 0) > 25e6) return say(413, 'too large');
   if (res && res.ok) {
     const body = await res.arrayBuffer();
     const headers = cors(new Headers({ 'content-type': res.headers.get('content-type') || 'application/octet-stream',
@@ -88,6 +96,34 @@ function forward(url, env) {
   const h = url.hostname;
   const moved = h.endsWith('.workers.dev') || h === 'www.' + HOME || (h === HOME && url.protocol === 'http:');
   return moved ? Response.redirect('https://' + HOME + url.pathname + url.search, 301) : null;
+}
+
+/* 2026-12-21 (hardening review, plans/site-hardening-2026-12-21.md): the page addresses' answers get the security headers
+   and a canonical address as a Link header (Google reads it like the <link> tag), so copies such as ?stay=1 and
+   /extract/app count as the one page. /extract/app is the app screen behind /extract/: never a search result. */
+const MOVED = { '/desktop': '/', '/index.html': '/', '/mobile.html': '/mobile', '/meta.html': '/meta', '/home.html': '/home',
+  '/about.html': '/about', '/privacy.html': '/privacy', '/extract': '/extract/', '/extract/index.html': '/extract/', '/extract/app.html': '/extract/app' };
+const CANON = { '/': '/', '/mobile': '/mobile', '/meta': '/meta', '/home': '/home', '/about': '/about', '/privacy': '/privacy',
+  '/extract/': '/extract/', '/extract/app': '/extract/' };
+const SECURITY = {
+  'Strict-Transport-Security': 'max-age=31536000; includeSubDomains',
+  'X-Content-Type-Options': 'nosniff',
+  'Referrer-Policy': 'strict-origin-when-cross-origin',
+  'X-Frame-Options': 'SAMEORIGIN',
+  'Content-Security-Policy': "frame-ancestors 'self'; object-src 'none'; base-uri 'self'",
+  'Permissions-Policy': 'camera=(self), microphone=(self), display-capture=(self), geolocation=(), payment=(), usb=(), serial=(), bluetooth=()',
+  'Cross-Origin-Opener-Policy': 'same-origin-allow-popups',
+};
+function page(res, pathname, env) {
+  if (!res.ok || !(res.headers.get('content-type') || '').includes('text/html')) return res;
+  const out = new Response(res.body, res);
+  for (const [k, v] of Object.entries(SECURITY)) if (!(env.DEV_KEY && k === 'Strict-Transport-Security')) out.headers.set(k, v);
+  const c = CANON[pathname];
+  if (c && !env.DEV_KEY) out.headers.set('Link', `<https://${HOME}${c}>; rel="canonical"`);
+  if (pathname === '/extract/app') out.headers.set('X-Robots-Tag', 'noindex');
+  /* Not no-transform (tried 2026-12-21 to stop Cloudflare injecting its Web Analytics snippet): it also stops
+     Cloudflare compressing the page, and the Deck went from 4.9 to 8.8 MB. The snippet is switched off in the dashboard. */
+  return out;
 }
 
 /* A private test copy (DEV_KEY set as a Worker secret on that copy only; prod has none, so this does nothing
@@ -121,7 +157,11 @@ export default {
       return new Response(JSON.stringify({ worker: 'champions-deck', relayHosts: Object.keys(HOSTS), lastCron: last }), { headers: cors(new Headers({ 'content-type': 'application/json' })) });
     }
     if (pathname.startsWith('/api/')) return say(404, 'no such api');
-    return env.ASSETS.fetch(request);
+    /* 2026-12-21: old and file-style page addresses move for good (301; the asset handler's own answer is a temporary 307),
+       and /desktop (the phone app's link to the desktop) is the Deck */
+    const to = MOVED[pathname];
+    if (to) return Response.redirect(new URL(to + url0.search, url0).href, 301);
+    return page(await env.ASSETS.fetch(request), pathname, env);
   },
   async scheduled(event, env, ctx) {
     const done = [];

@@ -4,6 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Champions Match Extract</title>
+<!-- 2026-12-21 (hardening review): what search results and shared links show -->
+<meta name="description" content="Turn your Pokémon Champions recordings, screenshots and Showdown replays into game logs and team records, in your browser, with no uploads.">
+<link rel="canonical" href="https://champions-deck.com/extract/">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Champions Deck"><meta property="og:url" content="https://champions-deck.com/extract/">
+<meta property="og:title" content="Champions Match Extract"><meta property="og:description" content="Turn your Pokémon Champions recordings, screenshots and Showdown replays into game logs and team records, in your browser, with no uploads.">
+<meta property="og:image" content="https://champions-deck.com/og-image.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Champions Deck team builder">
+<meta name="twitter:card" content="summary_large_image">
 <style>
   html{background:#091116;color:#f4f9ff;font:16px/1.6 'Plus Jakarta Sans',system-ui,sans-serif}
   main{max-width:60ch;margin:12vh auto;padding:0 16px}
@@ -14,7 +22,11 @@
 <body>
 <main>
 <h1>Champions Match Extract</h1>
+<!-- 2026-12-21: real words that stay on the page. Search engines can't start the service worker, and a page that
+     only said "Could not start" was read as an error page (Search Console: Soft 404). -->
+<p>Turn your Pokémon Champions battles into records. Drop in recordings, screenshots or Showdown's downloaded replays: Match Extract reads the teams, picks and results in your browser, with no uploads, and sends them to Champions Deck as battle records and replays.</p>
 <p id="msg">Starting…</p>
+<p><a href="/home">Champions Hub</a> · <a href="/">Champions Deck</a> · <a href="/meta">Champions Meta</a> · <a href="/privacy">Privacy</a></p>
 </main>
 <script>
 /* The app answers its own data requests in this browser through a service worker (sw.js). It has to
@@ -35,7 +47,7 @@
       const reg = await navigator.serviceWorker.register('/extract/sw.js?b=__CME_BUILD__', { scope: '/extract/' });
       await settle(reg.installing || reg.waiting);
       await navigator.serviceWorker.ready;
-      location.replace('/extract/app.html' + location.hash);
+      location.replace('/extract/app' + location.hash);
       return;
     } catch (e) { err = e; if (i < 2) { msg('Starting… (trying again)'); await new Promise(r => setTimeout(r, 800 * (i + 1))); } }
   }

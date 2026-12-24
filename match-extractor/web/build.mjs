@@ -56,7 +56,8 @@ let html = fs.readFileSync(path.join(OUT, 'index.html'), 'utf8');
    worker that was running, so the first visit after a release ran the old code. Now the release id (BUILD, stamped in
    below) is in the worker's address and here: under an older worker the page goes back through index.html once,
    which installs the new worker before opening the app (sessionStorage stops it from looping). */
-html = html.replace('<head>', `<head>\n<script>window.CME_WEB=true;(function(){var B='__CME_BUILD__',sw=navigator.serviceWorker,c=sw&&sw.controller;if(!c){location.replace('/extract/'+location.hash);return}if(c.scriptURL.indexOf('b='+B)<0){try{if(sessionStorage.getItem('cmeBuild')===B)return;sessionStorage.setItem('cmeBuild',B)}catch(e){return}location.replace('/extract/'+location.hash)}})();</script>`);
+/* 2026-12-21: the app screen is not a search result; /extract/ is the page (Search Console counted the two as duplicates) */
+html = html.replace('<head>', `<head>\n<meta name="robots" content="noindex"><link rel="canonical" href="https://champions-deck.com/extract/">\n<script>window.CME_WEB=true;(function(){var B='__CME_BUILD__',sw=navigator.serviceWorker,c=sw&&sw.controller;if(!c){location.replace('/extract/'+location.hash);return}if(c.scriptURL.indexOf('b='+B)<0){try{if(sessionStorage.getItem('cmeBuild')===B)return;sessionStorage.setItem('cmeBuild',B)}catch(e){return}location.replace('/extract/'+location.hash)}})();</script>`);
 /* 0.7.0: the suite's shared modules, the same files the other apps build in: CDEnv (dev or prod, so the dev
    site keeps its Drive files under Champions_Deck/dev/) and CDTheme (the Theme menu, one choice for every app) */
 for (const f of ['CDEnv.js', 'CDTheme.js']) copy(path.join(ROOT, '..', 'shared', f), path.join(OUT, 'js', 'shared', f));

@@ -1,0 +1,7 @@
+# Champions Deck: free fan tools for Pokémon Champions. Pages are welcome in search.
+# /api/ answers are data with a noindex header; crawlers may fetch them so pages render.
+User-agent: *
+Allow: /
+Disallow: /mcp
+
+Sitemap: https://champions-deck.com/sitemap.xml

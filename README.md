@@ -10,7 +10,7 @@ Three free tools for **Pokémon Champions** players, live at **[champions-deck.c
 
 ![Champions Deck](champions-deck/site-pages/hub-deck-1.jpg)
 
-Versions in this copy: Deck 8.8.1, Meta 4.1.1.
+Versions in this copy: Deck 8.8.3, Meta 4.1.2.
 
 ## Try it
 

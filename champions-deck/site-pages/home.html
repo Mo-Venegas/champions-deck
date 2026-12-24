@@ -4,6 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Champions Hub</title>
+<!-- 2026-12-21 (hardening review): what search results and shared links show -->
+<meta name="description" content="Free fan tools for Pokémon Champions: Champions Deck (team builder), Champions Meta (meta analysis) and Match Extract (your battles into records).">
+<link rel="canonical" href="https://champions-deck.com/home">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Champions Deck"><meta property="og:url" content="https://champions-deck.com/home">
+<meta property="og:title" content="Champions Hub: free tools for Pokémon Champions"><meta property="og:description" content="Free fan tools for Pokémon Champions: Champions Deck (team builder), Champions Meta (meta analysis) and Match Extract (your battles into records).">
+<meta property="og:image" content="https://champions-deck.com/og-image.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Champions Deck team builder">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#091116">
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Cpolygon points='256,56 429.2,156 429.2,356 256,456 82.8,356 82.8,156' fill='%230b1f33'/%3E%3Cpolyline points='429.2,156 256,56 82.8,156 82.8,356 256,456 429.2,356' fill='none' stroke='%2318b4c4' stroke-width='30'/%3E%3Cpolygon points='256,158.6 346.4,220.5 346.4,291.5 256,351.1' fill='%23f2b538'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="/site.css">
@@ -108,7 +116,7 @@ main.home { max-width: 2000px; min-height: 100%; display: flex; flex-direction: 
 </article>
 </div>
 
-<div class="foot"><a href="/about">About and credits</a><a href="/privacy">Privacy</a><a href="/data/champions-latest.json">Data pack (JSON)</a><span>Unofficial fan tools, not affiliated with Nintendo, Creatures, Game Freak or The Pokémon Company.</span></div>
+<div class="foot"><a href="/about">About and credits</a><a href="/privacy">Privacy</a><a href="/data/champions-latest.json" rel="nofollow">Data pack (JSON)</a><span>Unofficial fan tools, not affiliated with Nintendo, Creatures, Game Freak or The Pokémon Company.</span></div>
 </main>
 <script>
 /* 7.6.0: each app's pages, Home first (pictures made by the release from the built apps: hub-<app>-<n>.jpg) */
@@ -121,13 +129,18 @@ for (const el of document.querySelectorAll('.shot[data-app]')) {
   const app = el.dataset.app, names = HUB_SHOTS[app], open = document.createElement('a');
   open.className = 'open'; open.href = el.dataset.href;   /* 2026-12-11 (the owner): apps open in this tab; Ctrl or middle click for a new one */
   open.setAttribute('aria-label', 'Open ' + el.closest('.card').querySelector('.name').textContent);
-  open.innerHTML = names.map((n, i) => `<img src="/hub-${app}-${i + 1}.jpg" alt="${n}" ${i ? 'loading="lazy"' : ''} class="${i ? '' : 'on'}">`).join('');
+  /* 2026-12-21: the pages behind the first one load only when they're next to the one showing (lazy loading can't tell:
+     they all sit in the same visible box, so all 15 pictures, 2.6 MB, downloaded at once) */
+  open.innerHTML = names.map((n, i) => `<img ${i ? 'data-src' : 'src'}="/hub-${app}-${i + 1}.jpg" alt="${n}" width="1600" height="900" decoding="async" class="${i ? '' : 'on'}">`).join('');
   el.prepend(open);
   el.insertAdjacentHTML('beforeend', `<button class="arw l" type="button" aria-label="Previous page">‹</button><button class="arw r" type="button" aria-label="Next page">›</button><span class="cap"><span class="nm">${names[0]}</span><i>${names.map((n, i) => `<b class="${i ? '' : 'on'}"></b>`).join('')}</i></span>`);
   el.classList.add('first');
   let at = 0; const imgs = open.querySelectorAll('img'), dots = el.querySelectorAll('.cap i b');
+  const near = im => { if (im.dataset.src && !im.getAttribute('src')) im.src = im.dataset.src; };
+  el.addEventListener('pointerenter', () => { near(imgs[1]); near(imgs[imgs.length - 1]); }, { once: true });
+  addEventListener('load', () => setTimeout(() => { near(imgs[1]); near(imgs[imgs.length - 1]); }, 1500), { once: true });
   const go = d => { at = (at + d + names.length) % names.length;
-    imgs.forEach((im, i) => { im.classList.toggle('on', i === at); if (Math.abs(i - at) <= 1) im.loading = 'eager'; });
+    imgs.forEach((im, i) => { im.classList.toggle('on', i === at); if (Math.abs(i - at) <= 1 || Math.abs(i - at) === names.length - 1) near(im); });
     dots.forEach((b, i) => b.classList.toggle('on', i === at)); el.querySelector('.nm').textContent = names[at]; el.classList.toggle('first', at === 0); };
   el.querySelector('.arw.l').onclick = () => go(-1); el.querySelector('.arw.r').onclick = () => go(1);
   el.addEventListener('keydown', e => { if (e.key === 'ArrowLeft') { go(-1); e.preventDefault(); } if (e.key === 'ArrowRight') { go(1); e.preventDefault(); } });

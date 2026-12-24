@@ -23,7 +23,7 @@
     // runs a day; past that these paths answer 429 until midnight UTC, and nothing is ever billed.
     "run_worker_first": ["/api/*", "/mcp", "/", "/index.html", "/mobile", "/mobile.html", "/meta", "/meta.html",
       "/home", "/home.html", "/about", "/about.html", "/privacy", "/privacy.html",
-      "/extract", "/extract/", "/extract/index.html", "/extract/app.html"]
+      "/extract", "/extract/", "/extract/index.html", "/extract/app.html", "/extract/app", "/desktop"]
   },
   // last good copies of the relay's index lists (free plan: stops at its limits, never bills)
   "kv_namespaces": [{ "binding": "KEEP", "id": "<your KV namespace id: npx wrangler kv namespace create KEEP>" }],

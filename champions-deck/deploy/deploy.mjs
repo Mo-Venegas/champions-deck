@@ -123,6 +123,10 @@ function buildSite(dir, p) {
   /* 2026-12-17: the common builds the Deck's damage tab offers (built by the same script) */
   mkdirSync(join(dir, 'data'), { recursive: true });
   copyFileSync(join(HERE, 'mcp', 'gen', 'builds.json'), join(dir, 'data', 'builds.json'));
+  /* 2026-12-21 (hardening review): where to report a security problem (RFC 9116; Expires is required, a year ahead) */
+  mkdirSync(join(dir, '.well-known'), { recursive: true });
+  const exp = new Date(Date.now() + 365 * 864e5).toISOString().slice(0, 10) + 'T00:00:00.000Z';
+  writeFileSync(join(dir, '.well-known', 'security.txt'), `Contact: mailto:momagician123@gmail.com\nExpires: ${exp}\nPreferred-Languages: en\nCanonical: https://champions-deck.com/.well-known/security.txt\nPolicy: https://github.com/Mo-Venegas/champions-deck/blob/main/SECURITY.md\n`);
   /* v7: Match Extract on the website, built from match-extractor/ into /extract/. */
   execSync(`node "${join(HERE, '..', '..', 'match-extractor', 'web', 'build.mjs')}" --out "${join(dir, 'extract')}"`, { stdio: 'inherit' });
 }
@@ -147,7 +151,9 @@ if (cmd === 'check') {
   if (!opt('skip-dev-check') && d !== same(p)) fail('dev is not serving this set yet (' + d + '); run dev first');
   buildSite(SITE, p);
   /* 2026-12-17: the data pack and the Extract download info are files, not pages: keep them out of search results */
-  writeFileSync(join(SITE, '_headers'), '/data/*\n  X-Robots-Tag: noindex\n  Access-Control-Allow-Origin: *\n/extract.json\n  X-Robots-Tag: noindex\n');
+  /* 2026-12-21: the security headers on every static file too (the page addresses get them from worker.js) */
+  writeFileSync(join(SITE, '_headers'), '/*\n  Strict-Transport-Security: max-age=31536000; includeSubDomains\n  X-Content-Type-Options: nosniff\n  Referrer-Policy: strict-origin-when-cross-origin\n  X-Frame-Options: SAMEORIGIN\n  Content-Security-Policy: frame-ancestors \'self\'; object-src \'none\'; base-uri \'self\'\n'
+    + '/data/*\n  X-Robots-Tag: noindex\n  Access-Control-Allow-Origin: *\n/extract.json\n  X-Robots-Tag: noindex\n/.well-known/*\n  X-Robots-Tag: noindex\n');
   execSync('npx wrangler deploy', { cwd: HERE, stdio: 'inherit' });
   const s = await liveState(PROD_URL, p, 8);
   if (s.includes('differs') || s.includes('unreachable')) fail('prod did not verify: ' + s);
